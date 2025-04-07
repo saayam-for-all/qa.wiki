@@ -49,7 +49,7 @@ Vijayanth & Oscar
 
 ### Training & Learning:
 
-#### Participants:
+- Participants:
 
 - Saurabh is learning React under Oscar’s mentorship. Already proficient in testing and automation.
 
