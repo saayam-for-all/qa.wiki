@@ -49,13 +49,13 @@ Vijayanth & Oscar
 
 ### Training & Learning:
 
-# Participants:
+#### Participants:
 
 - Saurabh is learning React under Oscar’s mentorship. Already proficient in testing and automation.
 
 - Pratik, with 3 years of manual QA experience, is also working closely with Oscar to learn automation.
 
-- Plan: Continue mentorship and focus on upskilling current volunteers rather than onboarding new ones.
+### Plan: Continue mentorship and focus on upskilling current volunteers rather than onboarding new ones.
 
 ### Challenges/Blockers:
 
