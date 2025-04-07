@@ -37,7 +37,7 @@ Vijayanth & Oscar
 
 ### Topics Discussed:
 
-- Project Name: Snapshot Testing
+- Task Name: Snapshot Testing
 
 - Lead: Oscar
 
