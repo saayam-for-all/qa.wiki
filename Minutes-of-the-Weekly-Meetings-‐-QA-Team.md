@@ -90,15 +90,15 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 </details>
 
-Sure! Here's the compiled and formatted meeting minutes based on your notes:
 
 ---
 
 <details>  
-<summary>Meeting - 04/07/2025</summary>  
+<summary>Meeting - 04/14/2025</summary>  
 
 ### Date & Time:  
-- 04/07/2025 | 11:30 AM PST  
+- 04/14/2025 | 11:30 AM PST
+  
 
 ### Meeting Lead:  
 - Vijayanth  
