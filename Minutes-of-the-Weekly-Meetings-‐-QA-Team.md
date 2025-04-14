@@ -144,7 +144,7 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 ### Decisions Made:  
 * Continue training and mentoring both new and existing volunteers.  
 * Akhil to begin contributing to test automation using the existing framework.  
-* Conduct a **poll** to identify active members and enable better pairing.  
+* Screening to identify active members and drop the dormant/non contributing volunteers.  
 * Created a **WhatsApp group** dedicated to QA training and collaboration.  
 * Improve task structure and visibility on GitHub to avoid confusion.  
 
