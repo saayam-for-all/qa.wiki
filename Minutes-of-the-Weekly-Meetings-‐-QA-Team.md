@@ -90,5 +90,66 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 </details>
 
+Sure! Here's the compiled and formatted meeting minutes based on your notes:
+
 ---
+
+<details>  
+<summary>Meeting - 04/07/2025</summary>  
+
+### Date & Time:  
+- 04/07/2025 | 11:30 AM PST  
+
+### Meeting Lead:  
+- Vijayanth  
+
+### Attendees:  
+- Saurabh  
+- Anmol
+- Akhil
+- Roshini  
+
+### Topics Discussed:  
+
+1. **Task Name:** Snapshot Testing  
+   - **Lead:** Oscar (absent)  
+   - **Progress:** Work on snapshot testing is ongoing. Leif is expected to begin exploring a new area once recovered from illness.  
+   - **Challenges/Blockers:** Oscar was unable to join the meeting. Leif is currently recovering.  
+   - **Next Steps:** Continue with current testing tasks and reassign if needed in Oscar’s absence.  
+
+2. **New Onboarding & Training**  
+   - **New Members:**  
+     - **Anmol**, **Roshini**, and **Akhil** have recently joined and require training.  
+   - **Experience:**  
+     - Akhil has experience in manual testing, black-box testing, and regression.  
+     - Akhil confirmed he can start contributing immediately, as the current framework uses Selenium along with Jest, Cypress, and React Testing Library.  
+   - **Plan:** Begin training sessions tailored for the new volunteers, focusing on tools and current project frameworks.  
+
+3. **Training & Learning**  
+   - **Participants:**  
+     - Saurabh continues to learn React under mentorship. Proficient in testing and automation.  
+     - Pratik is learning automation, transitioning from manual testing under Oscar’s guidance.  
+   - **Strategy:** Focus remains on upskilling current and newly onboarded volunteers.  
+
+4. **Collaboration & Coordination**  
+   - **Challenges/Blockers:**  
+     - Lack of coordination and clarity in GitHub task assignments.  
+     - Limited collaboration due to different time zones.  
+   - **Suggestions:**  
+     - Encourage pair programming.  
+     - Conduct a **poll** to determine active volunteers for effective scheduling and collaboration.  
+   - **Action Item:**  
+     - A **QA-Training WhatsApp group** has been created to assist with quick communication, onboarding, and support.  
+
+### Decisions Made:  
+* Continue training and mentoring both new and existing volunteers.  
+* Akhil to begin contributing to test automation using the existing framework.  
+* Conduct a **poll** to identify active members and enable better pairing.  
+* Created a **WhatsApp group** dedicated to QA training and collaboration.  
+* Improve task structure and visibility on GitHub to avoid confusion.  
+
+</details>
+
+---
+
 
