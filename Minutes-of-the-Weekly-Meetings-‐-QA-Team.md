@@ -176,13 +176,13 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 - Leif is currently unavailable and will be out of action for a while.
 
 ### Topics Discussed:
-#1. Testing 0.5 MVP Release#
+**1. Testing 0.5 MVP Release Webpages**
 
 - Plan: Begin testing the 0.5 MVP release web pages, as related issues are being closed on the Kanban board.
 
 - Status: No blockers reported at this time.
 
-#2. Volunteer Attendance & Engagement#
+**2. Volunteer Attendance & Engagement**
 
 - Volunteers were informed in advance about the updated meeting schedule.
 
@@ -190,7 +190,7 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 - A new task was created in the QA repo, assigned to Oscar, Vijayanth, and Rao, to monitor volunteer dormancy and activity.
 
-#3. Training & Resource Allocation#
+**3. Training & Resource Allocation**
 
 - Suggestion: Oscar will continue mentoring existing volunteers to ensure consistent progress.
 
