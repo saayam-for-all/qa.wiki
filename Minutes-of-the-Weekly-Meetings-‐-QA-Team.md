@@ -10,7 +10,7 @@ The minutes of each meeting will be documented and uploaded to the respective re
 
 **Guidelines for Documentation:**
 
-Date & Time: Monday (Weekly) - 11:30 AM PST - Pacific Time (USA)
+Date & Time: Friday (Weekly) - 11:30 AM PST - Pacific Time (USA)
 
 Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 
@@ -151,67 +151,74 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 </details>
 
-<details> <summary>Meeting - 05/09/2025</summary>
-Date & Time:
-05/09/2025 | 11:30 AM PDT
+---
 
-Meeting Lead:
-Vijayanth Bonda
+<details> 
 
-Attendees:
-Vijayanth Bonda
+<summary>Meeting - 05/09/2025</summary>
 
-Shivi Sahai
+### Date & Time:
+- 05/09/2025 | 11:30 AM PDT
 
-Oscar
+### Meeting Lead:
+-Vijayanth Bonda
 
-Announcements:
-A new Project Manager, Shivi Sahai, has joined the team.
+### Attendees:
+- Vijayanth Bonda
 
-Leif is currently unavailable and will be out of action for a while.
+- Shivi Sahai
 
-Topics Discussed:
-Testing 0.5 MVP Release
+- Oscar
 
-Plan: Begin testing the 0.5 MVP release web pages, as some related issues have been closed on the Kanban board.
+### Announcements:
+- A new Project Manager, Shivi Sahai, has joined the team.
 
-Status: No blockers reported at this time.
+- Leif is currently unavailable and will be out of action for a while.
 
-Volunteer Attendance & Engagement
+### Topics Discussed:
+1. Testing 0.5 MVP Release
 
-Volunteers were informed in advance about the updated meeting schedule.
+- Plan: Begin testing the 0.5 MVP release web pages, as related issues are being closed on the Kanban board.
 
-However, attendees from the previous week — Saurabh, Pratik, Akhil, Anmol, and Roshini — were absent this week.
+- Status: No blockers reported at this time.
 
-A new task was created in the QA repo and assigned to Oscar, Vijayanth, and Rao to monitor volunteer dormancy and activity.
+2. Volunteer Attendance & Engagement
 
-Training & Resource Allocation
+- Volunteers were informed in advance about the updated meeting schedule.
 
-Suggestion: Oscar will continue training the current set of volunteers to build consistency.
+- However, previous week’s attendees — Saurabh, Pratik, Akhil, Anmol, and Roshini — were absent this week.
 
-Oscar's Status: Actively working on Docker deployment for the testing environment.
+- A new task was created in the QA repo, assigned to Oscar, Vijayanth, and Rao, to monitor volunteer dormancy and activity.
 
-He recommended pair programming to share the workload, as he is currently the sole contributor in the QA/testing domain.
+3. Training & Resource Allocation
 
-Plan for the Week:
-Initiate testing of the 0.5 MVP web pages.
+- Suggestion: Oscar will continue mentoring existing volunteers to ensure consistent progress.
 
-Encourage more volunteer participation in QA efforts.
+- Oscar’s Status: Working on Docker deployment for the testing environment.
 
-Follow up with absent volunteers regarding availability.
+- Recommendation: Initiate pair programming to share workload, as Oscar is currently the sole QA/testing contributor.
 
-Continue mentorship and hands-on training.
+### Plan for the Week:
 
-Introduce pair programming to foster collaboration and reduce bottlenecks.
+- Begin testing MVP 0.5 web pages.
 
-Decisions Made:
-Begin focused testing on MVP 0.5 pages.
+- Encourage more volunteer involvement in QA activities.
 
-Continue upskilling current volunteers rather than onboarding new ones immediately.
+- Follow up with absent volunteers on availability.
 
-Monitor volunteer engagement through the new QA repo task.
+- Continue focused mentorship for active members.
 
-Support Oscar through pair programming to distribute QA workload effectively.
+- Implement pair programming to enhance collaboration.
+
+### Decisions Made:
+
+- Start QA testing on 0.5 MVP pages.
+
+- Continue upskilling existing volunteers before onboarding new ones.
+
+- Monitor volunteer activity using the new QA task.
+
+- Support Oscar via pair programming to ease workload and improve testing velocity.
 
 </details>
 
