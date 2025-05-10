@@ -94,6 +94,7 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 ---
 
 <details>  
+
 <summary>Meeting - 04/14/2025</summary>  
 
 ### Date & Time:  
@@ -147,6 +148,70 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 * Screening to identify active members and drop the dormant/non contributing volunteers.  
 * Created a **WhatsApp group** dedicated to QA training and collaboration.  
 * Improve task structure and visibility on GitHub to avoid confusion.  
+
+</details>
+
+<details> <summary>Meeting - 05/09/2025</summary>
+Date & Time:
+05/09/2025 | 11:30 AM PDT
+
+Meeting Lead:
+Vijayanth Bonda
+
+Attendees:
+Vijayanth Bonda
+
+Shivi Sahai
+
+Oscar
+
+Announcements:
+A new Project Manager, Shivi Sahai, has joined the team.
+
+Leif is currently unavailable and will be out of action for a while.
+
+Topics Discussed:
+Testing 0.5 MVP Release
+
+Plan: Begin testing the 0.5 MVP release web pages, as some related issues have been closed on the Kanban board.
+
+Status: No blockers reported at this time.
+
+Volunteer Attendance & Engagement
+
+Volunteers were informed in advance about the updated meeting schedule.
+
+However, attendees from the previous week — Saurabh, Pratik, Akhil, Anmol, and Roshini — were absent this week.
+
+A new task was created in the QA repo and assigned to Oscar, Vijayanth, and Rao to monitor volunteer dormancy and activity.
+
+Training & Resource Allocation
+
+Suggestion: Oscar will continue training the current set of volunteers to build consistency.
+
+Oscar's Status: Actively working on Docker deployment for the testing environment.
+
+He recommended pair programming to share the workload, as he is currently the sole contributor in the QA/testing domain.
+
+Plan for the Week:
+Initiate testing of the 0.5 MVP web pages.
+
+Encourage more volunteer participation in QA efforts.
+
+Follow up with absent volunteers regarding availability.
+
+Continue mentorship and hands-on training.
+
+Introduce pair programming to foster collaboration and reduce bottlenecks.
+
+Decisions Made:
+Begin focused testing on MVP 0.5 pages.
+
+Continue upskilling current volunteers rather than onboarding new ones immediately.
+
+Monitor volunteer engagement through the new QA repo task.
+
+Support Oscar through pair programming to distribute QA workload effectively.
 
 </details>
 
