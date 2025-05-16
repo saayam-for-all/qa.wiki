@@ -224,4 +224,83 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 ---
 
+<details> 
+
+<summary>Meeting - 05/16/2025</summary>
+
+### Date & Time:
+- 05/16/2025 | 11:30 AM PDT
+
+### Meeting Lead:
+- Vijayanth Bonda & Oscar
+
+### Attendees:
+
+- Oscar
+
+- Saketh
+
+- Akhil
+
+- Pratik
+
+- Saurabh
+
+- Anmol
+
+- Surya Teja
+
+### Topics Discussed:
+
+**Testing Progress:**
+
+- Saketh tested the top navigation bar, confirmed it is functioning correctly.
+
+- Identified issues with Terms and Conditions and Privacy Policy buttons in the bottom navbar.
+
+- A TEST matrix has been built to track and validate issues.
+
+**Volunteer Skill Assessment & Task Readiness:**
+
+- Saurabh is currently learning Jest and Selenium.
+
+- Surya Teja has prior experience with Playwright (JavaScript) and Selenium; ready to be assigned tasks.
+
+- Akhil is confident with manual testing, now preparing to start automation.
+
+- Pratik requires guidance on automation testing.
+
+**Training & Tools Familiarity:**
+
+- Volunteers need to improve familiarity with VS Code and Git.
+
+- Emphasis on improving scripting skills for effective automation work.
+
+- Oscar is actively assessing volunteer capabilities and conducting training sessions.
+
+**Communication & Collaboration:**
+
+- Shared the WhatsApp group link for streamlined QA training communication.
+
+### Plan for the Week:
+
+- Assign Surya Teja to a suitable QA automation task
+
+- Support Akhil and Pratik with automation training
+
+- Encourage volunteers to improve Git and scripting proficiency
+
+- Continue structured QA training and follow-ups through the WhatsApp group
+
+### Decisions Made:
+
+- Use the test matrix to validate current UI components
+
+- Prioritize scripting and tool familiarity in training
+
+- Leverage experienced volunteers like Surya for faster task execution
+
+- Use the WhatsApp group for better communication and onboarding support
+
+</details>
 
