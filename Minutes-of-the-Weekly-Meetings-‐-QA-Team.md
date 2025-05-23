@@ -355,7 +355,11 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 - Shared the WhatsApp group link for streamlined QA training communication.
 
+- Roshini was removed from the task due to inactivity.
+
 ### Plan for the Week:
+
+- Rao suggested to create a KanBan board for issue tracking.
 
 - Assign Saurabh to a suitable QA automation task
 
