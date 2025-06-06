@@ -305,6 +305,7 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 </details>
 
 ---
+
 <details> 
 
 <summary>Meeting - 05/23/2025</summary>
@@ -378,5 +379,101 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 - Prioritize scripting and tool familiarity in training
 
 - Use the WhatsApp group for better communication and onboarding support
+
+</details>
+
+---
+
+<details>
+
+<summary>Meeting - 05/30/2025</summary>
+
+### Date & Time:
+- 05/30/2025 | 11:30 AM PDT
+
+### Meeting Lead:
+- Shivi Sahai & Vijayanth Bonda
+
+### Attendees:
+
+- Leif
+
+- Oscar
+
+- Vijayanth
+
+- Shivi
+
+- Akhil
+
+- Roshini
+
+- Saketh
+
+- Surya Teja
+
+- Ajay
+
+### Topics Discussed:
+
+**Automation Testing & Frameworks:**
+
+- Discussed the need for robust automation across multiple browsers using Selenium and Playwright.
+
+- Emphasis on end-to-end (E2E) testing over relying solely on frontend testing (Suggested by Oscar and Leif).
+
+**Requirement Gathering:**
+
+- Leif highlighted the importance of gathering testing requirements from Frontend and WebApp teams to understand their pain points.
+
+- Oscar suggested reaching out to respective teams for better collaboration.
+
+**Code Coverage & Prioritization:**
+
+- Leif is working on generating code coverage reports for the web application.
+
+- Priority is given to areas with least coverage.
+
+**Accessibility Testing:**
+
+- Rao advised integrating accessibility tests into the QA process to improve user experience.
+
+**Volunteer Updates:**
+
+- Surya Teja: Familiar with Playwright, setting up his workspace, and coordinating with Oscar. Suggested follow-up with Ganesh.
+
+- Akhil: Pending task assignment.
+
+- Ajay: Comfortable with Selenium. Previously contributed to the Frontend team and now coordinating with Oscar to write test cases.
+
+**Team Communication & Documentation:**
+
+- Recommended that Leif and Oscar document their progress regularly for team visibility.
+
+- Roshini left the scrum meeting abruptly while discussing Issue #2 and did not provide a clear explanation.
+
+### Plan for the Week:
+
+- Assist Surya in completing workspace setup and begin contributing.
+
+- Assign Akhil a task in line with his interests and skills.
+
+- Support Ajay in writing Selenium-based test cases.
+
+- Continue collaboration with Frontend and WebApp teams for requirement gathering.
+
+- Improve team familiarity with Playwright, Selenium, and test documentation.
+
+- Promote communication through the WhatsApp group and document QA workflows.
+
+### Decisions Made:
+
+- Focus on end-to-end automation over UI-only testing.
+
+- Prioritize code coverage and accessibility testing.
+
+- Maintain active communication via WhatsApp group.
+
+- Encourage consistent documentation and tracking.
 
 </details>
