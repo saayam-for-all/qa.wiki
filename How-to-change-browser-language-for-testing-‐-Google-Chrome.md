@@ -19,5 +19,5 @@
 
 # Step 5. Search for the desired language and click on add
 
-__### Note: [Currently our app supports only these listed languages ](https://github.com/saayam-for-all/docs/wiki/Coding-Standards-and-Languages-Supported)____
+### __Note: [Currently our app supports only these listed languages ](https://github.com/saayam-for-all/docs/wiki/Coding-Standards-and-Languages-Supported)__
 
