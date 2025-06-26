@@ -21,3 +21,23 @@
 
 ### __Note: [Currently our app supports only these listed languages ](https://github.com/saayam-for-all/docs/wiki/Coding-Standards-and-Languages-Supported)__
 
+<img width="1001" alt="Screenshot 2025-06-26 at 12 03 41 AM" src="https://github.com/user-attachments/assets/e56227dd-daf5-4270-9a5d-70dbfb2f37dc" />
+
+# Step 6. Click on the 3 dots next to the newly added language and click move to top
+
+![image](https://github.com/user-attachments/assets/ed054031-0b23-4eca-81ad-4904363a3aa5)
+
+# Step 7. The new language should be on the top of the list
+
+![image](https://github.com/user-attachments/assets/1f51798c-9a04-4c30-b93e-8e0b3ccf8390)
+
+# Step 8. Launch https://test-saayam.netlify.app/
+
+# Step 9. Our page should be displayed in the selected language
+
+<img width="1508" alt="Screenshot 2025-06-26 at 12 17 47 AM" src="https://github.com/user-attachments/assets/0d7634df-b110-4e62-bf09-af7faee577b3" />
+
+
+
+
+
