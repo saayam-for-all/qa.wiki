@@ -511,9 +511,9 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 **Automation Testing & frameworks:**
 
-•	Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
-•	Evaluation of tools is ongoing; the final decision will depend on script performance.
-•	Ajay is leading Selenium automation efforts; Oscar is spearheading Playwright-based testing. Both are finalizing the automation branch setup.
+- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
+- Evaluation of tools is ongoing; the final decision will depend on script performance.
+- Ajay is leading Selenium automation efforts; Oscar is spearheading Playwright-based testing. Both are finalizing the automation branch setup.
 
 **Code Coverage & Prioritization:**
 
