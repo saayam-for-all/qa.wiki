@@ -517,46 +517,46 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 **Code Coverage & Prioritization:**
 
-•	Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
-•	The team is prioritizing testing for areas with minimal coverage.
+- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
+- The team is prioritizing testing for areas with minimal coverage.
 
 
 **Bug Reporting:**
 
-•	Ajay reported two bugs and is currently validating fixes through testing.
+- Ajay reported two bugs and is currently validating fixes through testing.
 
 
 **Volunteer Updates:**
 
-•	Saketh: Focusing on API testing using Postman.
-•	Surya Teja: Automating the Landing Page using Playwright.
-•	Janhavi: Testing language support and training modules, gaining hands-on Selenium experience, and collaborating with Ajay on script writing.
-•	Mirza: Undergoing training and building foundational understanding of testing principles.
+- Saketh: Focusing on API testing using Postman.
+- Surya Teja: Automating the Landing Page using Playwright.
+- Janhavi: Testing language support and training modules, gaining hands-on Selenium experience, and collaborating with Ajay on script writing.
+- Mirza: Undergoing training and building foundational understanding of testing principles.
 
 
 **Team Communication & Documentation:**
 
-•	Ajay will update Issue #12 with all relevant automation information.
-•	Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
+- Ajay will update Issue #12 with all relevant automation information.
+- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
 
 ### Plan for the Week:
 
-•	Finalize the automation branch (Ajay for Selenium, Oscar for Playwright).
-•	Complete code coverage reports and publish them in the wiki (Leif).
-•	Prioritize and test modules with low coverage.
-•	Begin API testing using Postman (Saketh).
-•	Automate the Landing Page in Playwright (Surya Teja).
-•	Collaborate on Selenium scripting and continue testing for language support (Janhavi).
-•	Update Issue #12 with automation progress and details (Ajay).
-•	Continue training and concept familiarization (Mirza).
-•	Promote collaboration and daily check-ins via WhatsApp.
-•	Ensure all QA workflows and findings are documented in the shared repository.
+- Finalize the automation branch (Ajay for Selenium, Oscar for Playwright).
+- Complete code coverage reports and publish them in the wiki (Leif).
+- Prioritize and test modules with low coverage.
+- Begin API testing using Postman (Saketh).
+- Automate the Landing Page in Playwright (Surya Teja).
+- Collaborate on Selenium scripting and continue testing for language support (Janhavi).
+- Update Issue #12 with automation progress and details (Ajay).
+- Continue training and concept familiarization (Mirza).
+- Promote collaboration and daily check-ins via WhatsApp.
+- Ensure all QA workflows and findings are documented in the shared repository.
 
 ### Decisions Made:
 
-•	Continue with end-to-end UI automation using both Playwright and Selenium.
-•	Focus on improving code coverage and accessibility testing.
-•	Strengthen communication using the WhatsApp group.
-•	Encourage detailed and consistent documentation practices.
+- Continue with end-to-end UI automation using both Playwright and Selenium.
+- Focus on improving code coverage and accessibility testing.
+- Strengthen communication using the WhatsApp group.
+- Encourage detailed and consistent documentation practices.
 
 </details>
