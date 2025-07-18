@@ -560,6 +560,7 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 - Encourage detailed and consistent documentation practices.
 
 </details>
+
 ---
 
 <details>
@@ -599,13 +600,13 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 **Volunteer Updates:**
 
- Leif – Completed code coverage documentation; will be conducting a demo next week and set up the pipeline for TestDev. Flagged an issue with an outdated Node.js version.
- Thrilok – Currently undergoing training.
- Saketh – Working with Postman APIs and gaining hands-on experience in API testing.
- Janhavi – Focused on training activities.
- Akhil – Learning test automation; collaborating with Mirza on documentation tasks.
- Surya – Developing a PoC using Playwright and Cucumber; plans to complete the Home Page PoC by next week.
- Bhairavi – Recently joined the team; onboarding in progress.
+ - Leif – Completed code coverage documentation; will be conducting a demo next week and set up the pipeline for TestDev. Flagged an issue with an outdated Node.js version.
+ - Thrilok – Currently undergoing training.
+ - Saketh – Working with Postman APIs and gaining hands-on experience in API testing.
+ - Janhavi – Focused on training activities.
+ - Akhil – Learning test automation; collaborating with Mirza on documentation tasks.
+ - Surya – Developing a PoC using Playwright and Cucumber; plans to complete the Home Page PoC by next week.
+ - Bhairavi – Recently joined the team; onboarding in progress.
 
 
 **Team Communication & Documentation:**
@@ -618,21 +619,21 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 ### Plan for the Week:
 
-•	Conduct a demo of the code coverage process and TestDev pipeline.
-•	Finalize and present the Playwright-Cucumber PoC for the Home Page.
-•	Continue training and onboarding for new and junior team members.
-•	Deepen hands-on work in API testing and automation tool learning.
-•	Update internal documentation and Issue 12 with the latest automation progress.
-•	Address technical issues such as the outdated Node.js version.
-•	Maintain strong communication via WhatsApp and ensure consistent QA documentation practices.
+- Conduct a demo of the code coverage process and TestDev pipeline.
+- Finalize and present the Playwright-Cucumber PoC for the Home Page.
+- Continue training and onboarding for new and junior team members.
+- Deepen hands-on work in API testing and automation tool learning.
+- Update internal documentation and Issue 12 with the latest automation progress.
+- Address technical issues such as the outdated Node.js version.
+- Maintain strong communication via WhatsApp and ensure consistent QA documentation practices.
 
 
 ### Decisions Made:
 
-•	Continue with end-to-end UI automation using both Playwright and Selenium.
-•	Focus on improving code coverage and accessibility testing.
-•	Strengthen communication using the WhatsApp group.
-•	Encourage detailed and consistent documentation practices.
+- Continue with end-to-end UI automation using both Playwright and Selenium.
+- Focus on improving code coverage and accessibility testing.
+- Strengthen communication using the WhatsApp group.
+- Encourage detailed and consistent documentation practices.
 
 
 </details>
