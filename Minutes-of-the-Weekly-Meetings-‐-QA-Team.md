@@ -560,3 +560,79 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 - Encourage detailed and consistent documentation practices.
 
 </details>
+---
+
+<details>
+
+<summary>Meeting - 07/18/2025</summary>
+
+### Date & Time:
+- 07/18/2025 | 11:30 AM PDT
+
+### Meeting Lead:
+- Shivi Sahai
+
+### Attendees:
+
+•	Leif
+•	Thrilok
+•	Saketh
+•	Janhavi 
+•	Akhil
+•	Surya
+•	Bhairavi
+
+
+
+### Topics Discussed:
+
+**Automation Testing & frameworks:**
+
+- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
+- Evaluation of tools is ongoing; the final decision will depend on script performance. Surya is working on a Playwright POC for Home Page using BDD and will be demonstrating it next week.
+
+**Code Coverage & Prioritization:**
+
+- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
+- The team is prioritizing testing for areas with minimal coverage.
+
+
+**Volunteer Updates:**
+
+ Leif – Completed code coverage documentation; will be conducting a demo next week and set up the pipeline for TestDev. Flagged an issue with an outdated Node.js version.
+ Thrilok – Currently undergoing training.
+ Saketh – Working with Postman APIs and gaining hands-on experience in API testing.
+ Janhavi – Focused on training activities.
+ Akhil – Learning test automation; collaborating with Mirza on documentation tasks.
+ Surya – Developing a PoC using Playwright and Cucumber; plans to complete the Home Page PoC by next week.
+ Bhairavi – Recently joined the team; onboarding in progress.
+
+
+**Team Communication & Documentation:**
+
+- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
+
+**Pending tasks:**
+
+- Ajay will be updating Issue 12 with automation updates.
+
+### Plan for the Week:
+
+•	Conduct a demo of the code coverage process and TestDev pipeline.
+•	Finalize and present the Playwright-Cucumber PoC for the Home Page.
+•	Continue training and onboarding for new and junior team members.
+•	Deepen hands-on work in API testing and automation tool learning.
+•	Update internal documentation and Issue 12 with the latest automation progress.
+•	Address technical issues such as the outdated Node.js version.
+•	Maintain strong communication via WhatsApp and ensure consistent QA documentation practices.
+
+
+### Decisions Made:
+
+•	Continue with end-to-end UI automation using both Playwright and Selenium.
+•	Focus on improving code coverage and accessibility testing.
+•	Strengthen communication using the WhatsApp group.
+•	Encourage detailed and consistent documentation practices.
+
+
+</details>
