@@ -17,9 +17,6 @@ Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
-
-<details>
-
 ---
 <details>
 
