@@ -17,6 +17,114 @@ Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
+---
+<details>
+
+<summary>Meeting - 07/25/2025</summary>
+
+### Date & Time:
+- 07/25/2025 | 11:30AM PST
+
+### Meeting Lead:
+Shivi Sahai
+
+### Attendees:
+- Ajay
+
+- Chandan
+
+- Thrilok
+
+- Surya
+
+- Janhavi
+
+- Leif
+
+- Saketh
+
+- Mirza
+
+### Topics Discussed:
+
+### Tasks: 
+
+- Ajay is working on the landing page (header and footer), demonstrated an automation test case using Selenium and pytest with the Page Object    Model, facing challenges due to team members being new to automation, and plans to encourage the team to adopt the Page Object Model approach.
+
+- Chandan has been assigned a subtask for automating the donate page, is new to automation, and plans to reach out to Ajay for support and attach the test case matrices by early next week.
+
+- Janhavi has created the test case matrix and is automating the login page, with no major blockers, and will continue automation based on the matrix.
+
+- Leif demonstrated a Codecov report showing 50% test coverage, is aiming to reach 90% coverage and needs to review the Codecov configuration, with plans to investigate adding functional coverage alongside Ajay.
+
+- Saketh has started automation work on the "Our Teams" page, with no blockers mentioned, and will continue the automation efforts.
+
+- Surya completed a Playwright proof of concept and sent the report to Oscar, is awaiting feedback, and plans to continue exploring Playwright based on that feedback.
+
+- Mirza is creating tutorials and documenting QA training, hasn't mentioned any blockers, and aims to complete and share the documentation next week.
+
+
+### Training & Learning:
+
+- Participants: Surya (Playwright), Thrilok(Selenium), Mirza (QA training), Ajay (Selenium demo)
+
+- Strategy: Hands-on POCs, creating training resources, shadowing automation work.
+
+
+### Collaboration & Coordinaton: 
+
+- Leif to collaborate with Ajay on Codecov config.
+
+- Surya to receive feedback from Oscar.
+
+- WhatsApp group to be used for async updates.
+
+
+### Challenges/Blockers:
+
+- Gaps in knowledge and experience in automation.
+
+- Missing test case matrices slowing progress.
+
+- Potential obsolescence of Selenium.
+
+
+### Suggestions:
+
+- Encourage team to adopt modern tools like Playwright.
+
+- Consider behavior-driven development using Cucumber.
+
+- Standardize automation approach via Page Object Model.
+
+
+### Action Item: 
+
+- Attach test case matrices to all manual testing tasks by early next week.
+
+- Reach out to Ajay for automation setup support.
+
+- Review the Codecov configuration with Ajay.
+
+- Update task progress via WhatsApp in case of absence (Surya).
+
+- Mirza to complete QA training documentation.
+
+- Investigate adding functional coverage to Codecov reports.
+
+
+### Decisions Made:
+
+- Continue using Selenium with the Page Object Model for consistency.
+
+- Team members to take ownership of test case matrix creation for their respective tasks.
+
+- Explore Playwright and other tools, but no migration decision made yet.
+
+- Use WhatsApp for updates due to possible member unavailability (Surya).
+
+
+</details>
 
 ---
 
