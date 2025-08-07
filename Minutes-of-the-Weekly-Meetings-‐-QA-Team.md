@@ -321,6 +321,8 @@ Shivi Sahai
 - Strengthen communication using the WhatsApp group.
 - Encourage detailed and consistent documentation practices.
 
+</details>
+
 ---
 <details>
 
@@ -400,6 +402,8 @@ Shivi Sahai
 - Focus on improving code coverage and accessibility testing.
 - Strengthen communication using the WhatsApp group.
 - Encourage detailed and consistent documentation practices.
+
+</details>
 
 ---
 <details>
@@ -572,7 +576,10 @@ Shivi Sahai
 - Use the WhatsApp group for better communication and onboarding support
 
 </details>
+
 ---
+<details>
+
 <summary>Meeting - 05/16/2025</summary>
 
 ### Date & Time:
@@ -850,7 +857,6 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 - Improve GitHub organization and promote pair working to enhance productivity and engagement.
 
 </details>
-
 
 ---
 
