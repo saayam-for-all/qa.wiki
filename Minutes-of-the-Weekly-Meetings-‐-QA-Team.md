@@ -786,8 +786,8 @@ Shivi Sahai
 * Improve task structure and visibility on GitHub to avoid confusion.  
 
 </details>
----
 
+---
 <details>
 
 <summary>Meeting - 04/07/2025</summary>
