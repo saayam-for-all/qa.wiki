@@ -401,8 +401,6 @@ Shivi Sahai
 - Strengthen communication using the WhatsApp group.
 - Encourage detailed and consistent documentation practices.
 
-</details>
-
 ---
 <details>
 
