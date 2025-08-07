@@ -249,371 +249,161 @@ Shivi Sahai
 </details>
 
 ---
-
 <details>
 
-<summary>Meeting - 04/07/2025</summary>
+<summary>Meeting - 07/18/2025</summary>
 
 ### Date & Time:
-- 04/07/2025 | 11:30AM PST
+- 07/18/2025 | 11:30 AM PDT
 
 ### Meeting Lead:
-Vijayanth & Oscar
-
-### Attendees:
-- Saurabh
-
-- Pratik
-
-### Topics Discussed:
-
-- Task Name: Snapshot Testing
-
-- Lead: Oscar
-
-- Progress: Oscar is currently working on snapshot testing. Leif is expected to start exploring a new area this week.
-
-- Challenges/Blockers: None reported.
-
-- Next Steps: Wrap up current testing tasks and decide next area of contribution next week.
-
-### Training & Learning:
-
-- Participants:
-
-- Saurabh is learning React under Oscar’s mentorship. Already proficient in testing and automation.
-
-- Pratik, with 3 years of manual QA experience, is also working closely with Oscar to learn automation.
-
-### Plan: 
-
-Continue mentorship and focus on upskilling current volunteers rather than onboarding new ones.
-
-### Challenges/Blockers:
-
-- Lack of coordination and collaboration tools.
-
-- Issues with GitHub organization and clarity around tasks.
-
-### Collaboration & Coordination
-
-Suggestions:
-
-- Introduce pair programming opportunities to enhance learning and collaboration.
-
-- Due to time zone differences, a poll will be created to identify active volunteers for better scheduling.
-
-
-### Action Item: 
-
-Oscar proposed creating a QA training WhatsApp group to streamline discussions and support.
-
-### Decisions Made:
-
-- Focus will remain on training and mentoring existing volunteers instead of onboarding new ones.
-
-- A poll will be conducted to identify active volunteers for pairing and collaboration.
-
-- A WhatsApp group will be created to facilitate QA training and day-to-day coordination.
-
-- Improve GitHub organization and promote pair working to enhance productivity and engagement.
-
-</details>
-
-
----
-
-<details>  
-
-<summary>Meeting - 04/14/2025</summary>  
-
-### Date & Time:  
-- 04/14/2025 | 11:30 AM PST
-  
-
-### Meeting Lead:  
-- Vijayanth  
-
-### Attendees:  
-- Saurabh  
-- Anmol
-- Akhil
-- Roshini  
-
-### Topics Discussed:  
-
-1. **Task Name:** Snapshot Testing  
-   - **Lead:** Oscar (absent)  
-   - **Progress:** Work on snapshot testing is ongoing. Leif is expected to begin exploring a new area once recovered from illness.  
-   - **Challenges/Blockers:** Oscar was unable to join the meeting. Leif is currently recovering.  
-   - **Next Steps:** Continue with current testing tasks and reassign if needed in Oscar’s absence.  
-
-2. **New Onboarding & Training**  
-   - **New Members:**  
-     - **Anmol**, **Roshini**, and **Akhil** have recently joined and require training.  
-   - **Experience:**  
-     - Akhil has experience in manual testing, black-box testing, and regression.  
-     - Akhil confirmed he can start contributing immediately, as the current framework uses Selenium along with Jest, Cypress, and React Testing Library.  
-   - **Plan:** Begin training sessions tailored for the new volunteers, focusing on tools and current project frameworks.  
-
-3. **Training & Learning**  
-   - **Participants:**  
-     - Saurabh continues to learn React under mentorship. Proficient in testing and automation.  
-     - Pratik is learning automation, transitioning from manual testing under Oscar’s guidance.  
-   - **Strategy:** Focus remains on upskilling current and newly onboarded volunteers.  
-
-4. **Collaboration & Coordination**  
-   - **Challenges/Blockers:**  
-     - Lack of coordination and clarity in GitHub task assignments.  
-     - Limited collaboration due to different time zones.  
-   - **Suggestions:**  
-     - Encourage pair programming.  
-     - Conduct a **poll** to determine active volunteers for effective scheduling and collaboration.  
-   - **Action Item:**  
-     - A **QA-Training WhatsApp group** has been created to assist with quick communication, onboarding, and support.  
-
-### Decisions Made:  
-* Continue training and mentoring both new and existing volunteers.  
-* Akhil to begin contributing to test automation using the existing framework.  
-* Screening to identify active members and drop the dormant/non contributing volunteers.  
-* Created a **WhatsApp group** dedicated to QA training and collaboration.  
-* Improve task structure and visibility on GitHub to avoid confusion.  
-
-</details>
-
----
-
-<details> 
-
-<summary>Meeting - 05/09/2025</summary>
-
-### Date & Time:
-- 05/09/2025 | 11:30 AM PDT
-
-### Meeting Lead:
-- Vijayanth Bonda
-
-### Attendees:
-- Vijayanth Bonda
-
 - Shivi Sahai
 
-- Oscar
+### Attendees:
 
-### Announcements:
-- A new Project Manager, Shivi Sahai, has joined the team.
+•	Leif
+•	Thrilok
+•	Saketh
+•	Janhavi 
+•	Akhil
+•	Surya
+•	Bhairavi
 
-- Leif is currently unavailable and will be out of action for a while.
+
 
 ### Topics Discussed:
-**1. Testing 0.5 MVP Release Webpages**
 
-- Plan: Begin testing the 0.5 MVP release web pages, as related issues are being closed on the Kanban board.
+**Automation Testing & frameworks:**
 
-- Status: No blockers reported at this time.
+- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
+- Evaluation of tools is ongoing; the final decision will depend on script performance. Surya is working on a Playwright POC for Home Page using BDD and will be demonstrating it next week.
 
-**2. Volunteer Attendance & Engagement**
+**Code Coverage & Prioritization:**
 
-- Volunteers were informed in advance about the updated meeting schedule.
+- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
+- The team is prioritizing testing for areas with minimal coverage.
 
-- However, previous week’s attendees — Saurabh, Pratik, Akhil, Anmol, and Roshini — were absent this week.
 
-- A new task was created in the QA repo, assigned to Oscar, Vijayanth, and Rao, to monitor volunteer dormancy and activity.
+**Volunteer Updates:**
 
-**3. Training & Resource Allocation**
+ - Leif – Completed code coverage documentation; will be conducting a demo next week and set up the pipeline for TestDev. Flagged an issue with an outdated Node.js version.
+ - Thrilok – Currently undergoing training.
+ - Saketh – Working with Postman APIs and gaining hands-on experience in API testing.
+ - Janhavi – Focused on training activities.
+ - Akhil – Learning test automation; collaborating with Mirza on documentation tasks.
+ - Surya – Developing a PoC using Playwright and Cucumber; plans to complete the Home Page PoC by next week.
+ - Bhairavi – Recently joined the team; onboarding in progress.
 
-- Suggestion: Oscar will continue mentoring existing volunteers to ensure consistent progress.
 
-- Oscar’s Status: Working on Docker deployment for the testing environment.
+**Team Communication & Documentation:**
 
-- Recommendation: Initiate pair programming to share workload, as Oscar is currently the sole QA/testing contributor.
+- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
+
+**Pending tasks:**
+
+- Ajay will be updating Issue 12 with automation updates.
 
 ### Plan for the Week:
 
-- Begin testing MVP 0.5 web pages.
+- Conduct a demo of the code coverage process and TestDev pipeline.
+- Finalize and present the Playwright-Cucumber PoC for the Home Page.
+- Continue training and onboarding for new and junior team members.
+- Deepen hands-on work in API testing and automation tool learning.
+- Update internal documentation and Issue 12 with the latest automation progress.
+- Address technical issues such as the outdated Node.js version.
+- Maintain strong communication via WhatsApp and ensure consistent QA documentation practices.
 
-- Encourage more volunteer involvement in QA activities.
-
-- Follow up with absent volunteers on availability.
-
-- Continue focused mentorship for active members.
-
-- Implement pair programming to enhance collaboration.
 
 ### Decisions Made:
 
-- Start QA testing on 0.5 MVP pages.
-
-- Continue upskilling existing volunteers before onboarding new ones.
-
-- Monitor volunteer activity using the new QA task.
-
-- Support Oscar via pair programming to ease workload and improve testing velocity.
-
-</details>
+- Continue with end-to-end UI automation using both Playwright and Selenium.
+- Focus on improving code coverage and accessibility testing.
+- Strengthen communication using the WhatsApp group.
+- Encourage detailed and consistent documentation practices.
 
 ---
+<details>
 
-<details> 
-
-<summary>Meeting - 05/16/2025</summary>
+<summary>Meeting - 07/11/2025</summary>
 
 ### Date & Time:
-- 05/16/2025 | 11:30 AM PDT
+- 07/11/2025 | 11:30 AM PDT
 
 ### Meeting Lead:
-- Vijayanth Bonda & Oscar
+- Shivi Sahai
 
 ### Attendees:
+
+- Leif
 
 - Oscar
 
 - Saketh
-
-- Akhil
-
-- Pratik
-
-- Saurabh
-
-- Anmol
 
 - Surya Teja
 
-### Topics Discussed:
+- Ajay
 
-**Testing Progress:**
+- Janhavi
 
-- Saketh tested the top navigation bar, confirmed it is functioning correctly.
-
-- Identified issues with Terms and Conditions and Privacy Policy buttons in the bottom navbar.
-
-- A TEST matrix has been built to track and validate issues.
-
-**Volunteer Skill Assessment & Task Readiness:**
-
-- Saurabh is currently learning Jest and Selenium.
-
-- Surya Teja has prior experience with Playwright (JavaScript) and Selenium; ready to be assigned tasks.
-
-- Akhil is confident with manual testing, now preparing to start automation.
-
-- Pratik requires guidance on automation testing.
-
-**Training & Tools Familiarity:**
-
-- Volunteers need to improve familiarity with VS Code and Git.
-
-- Emphasis on improving scripting skills for effective automation work.
-
-- Oscar is actively assessing volunteer capabilities and conducting training sessions.
-
-**Communication & Collaboration:**
-
-- Shared the WhatsApp group link for streamlined QA training communication.
-
-### Plan for the Week:
-
-- Assign Surya Teja to a suitable QA automation task
-
-- Support Akhil and Pratik with automation training
-
-- Encourage volunteers to improve Git and scripting proficiency
-
-- Continue structured QA training and follow-ups through the WhatsApp group
-
-### Decisions Made:
-
-- Use the test matrix to validate current UI components
-
-- Prioritize scripting and tool familiarity in training
-
-- Leverage experienced volunteers like Surya for faster task execution
-
-- Use the WhatsApp group for better communication and onboarding support
-
-</details>
-
----
-
-<details> 
-
-<summary>Meeting - 05/23/2025</summary>
-
-### Date & Time:
-- 05/23/2025 | 11:30 AM PDT
-
-### Meeting Lead:
-- Rao, Shivi Sahai & Vijayanth Bonda
-
-### Attendees:
-
-- Saketh
-
-- Pratik
-
-- Saurabh
+- Mirza
 
 
 ### Topics Discussed:
 
-**Testing Progress:**
+**Automation Testing & frameworks:**
 
-- Saketh tested the top navigation bar, confirmed it is functioning correctly. 
+- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
+- Evaluation of tools is ongoing; the final decision will depend on script performance.
+- Ajay is leading Selenium automation efforts; Oscar is spearheading Playwright-based testing. Both are finalizing the automation branch setup.
 
-- Identified issues with Terms and Conditions and Privacy Policy buttons in the bottom navbar. Will be working with the Dev & BA to discuss the issues he found in the Issue #4.
+**Code Coverage & Prioritization:**
 
-- A TEST matrix has been built to track and validate issues.
-
-- Saurabh will be working on creating the test matrix for the QA: Youtube integration task and will continue working on Issue #5.
-
-- Pratik will coordinate with Lakshmi and start working on Issue #7.
-
-**Volunteer Skill Assessment & Task Readiness:**
-
-- Saurabh is currently learning Jest and Selenium.
-
-- Pratik requires guidance on automation testing.
-
-**Training & Tools Familiarity:**
-
-- Volunteers need to improve familiarity with VS Code and Git.
-
-- Emphasis on improving scripting skills for effective automation work.
+- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
+- The team is prioritizing testing for areas with minimal coverage.
 
 
-**Communication & Collaboration:**
+**Bug Reporting:**
 
-- Shared the WhatsApp group link for streamlined QA training communication.
+- Ajay reported two bugs and is currently validating fixes through testing.
 
-- Roshini was removed from the task due to inactivity.
+
+**Volunteer Updates:**
+
+- Saketh: Focusing on API testing using Postman.
+- Surya Teja: Automating the Landing Page using Playwright.
+- Janhavi: Testing language support and training modules, gaining hands-on Selenium experience, and collaborating with Ajay on script writing.
+- Mirza: Undergoing training and building foundational understanding of testing principles.
+
+
+**Team Communication & Documentation:**
+
+- Ajay will update Issue #12 with all relevant automation information.
+- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
 
 ### Plan for the Week:
 
-- Rao suggested to create a KanBan board for issue tracking.
-
-- Assign Saurabh to a suitable QA automation task
-
-- Support Pratik with automation training
-
-- Encourage volunteers to improve Git and scripting proficiency
-
-- Continue structured QA training and follow-ups through the WhatsApp group
-
-- Filter the active QA members.
+- Finalize the automation branch (Ajay for Selenium, Oscar for Playwright).
+- Complete code coverage reports and publish them in the wiki (Leif).
+- Prioritize and test modules with low coverage.
+- Begin API testing using Postman (Saketh).
+- Automate the Landing Page in Playwright (Surya Teja).
+- Collaborate on Selenium scripting and continue testing for language support (Janhavi).
+- Update Issue #12 with automation progress and details (Ajay).
+- Continue training and concept familiarization (Mirza).
+- Promote collaboration and daily check-ins via WhatsApp.
+- Ensure all QA workflows and findings are documented in the shared repository.
 
 ### Decisions Made:
 
-- Use the test matrix to validate current UI components
-
-- Prioritize scripting and tool familiarity in training
-
-- Use the WhatsApp group for better communication and onboarding support
+- Continue with end-to-end UI automation using both Playwright and Selenium.
+- Focus on improving code coverage and accessibility testing.
+- Strengthen communication using the WhatsApp group.
+- Encourage detailed and consistent documentation practices.
 
 </details>
 
 ---
-
 <details>
 
 <summary>Meeting - 05/30/2025</summary>
@@ -709,161 +499,361 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 </details>
 
 ---
+<details> 
 
-<details>
-
-<summary>Meeting - 07/11/2025</summary>
+<summary>Meeting - 05/23/2025</summary>
 
 ### Date & Time:
-- 07/11/2025 | 11:30 AM PDT
+- 05/23/2025 | 11:30 AM PDT
 
 ### Meeting Lead:
-- Shivi Sahai
+- Rao, Shivi Sahai & Vijayanth Bonda
 
 ### Attendees:
 
-- Leif
+- Saketh
+
+- Pratik
+
+- Saurabh
+
+
+### Topics Discussed:
+
+**Testing Progress:**
+
+- Saketh tested the top navigation bar, confirmed it is functioning correctly. 
+
+- Identified issues with Terms and Conditions and Privacy Policy buttons in the bottom navbar. Will be working with the Dev & BA to discuss the issues he found in the Issue #4.
+
+- A TEST matrix has been built to track and validate issues.
+
+- Saurabh will be working on creating the test matrix for the QA: Youtube integration task and will continue working on Issue #5.
+
+- Pratik will coordinate with Lakshmi and start working on Issue #7.
+
+**Volunteer Skill Assessment & Task Readiness:**
+
+- Saurabh is currently learning Jest and Selenium.
+
+- Pratik requires guidance on automation testing.
+
+**Training & Tools Familiarity:**
+
+- Volunteers need to improve familiarity with VS Code and Git.
+
+- Emphasis on improving scripting skills for effective automation work.
+
+
+**Communication & Collaboration:**
+
+- Shared the WhatsApp group link for streamlined QA training communication.
+
+- Roshini was removed from the task due to inactivity.
+
+### Plan for the Week:
+
+- Rao suggested to create a KanBan board for issue tracking.
+
+- Assign Saurabh to a suitable QA automation task
+
+- Support Pratik with automation training
+
+- Encourage volunteers to improve Git and scripting proficiency
+
+- Continue structured QA training and follow-ups through the WhatsApp group
+
+- Filter the active QA members.
+
+### Decisions Made:
+
+- Use the test matrix to validate current UI components
+
+- Prioritize scripting and tool familiarity in training
+
+- Use the WhatsApp group for better communication and onboarding support
+
+</details>
+---
+<summary>Meeting - 05/16/2025</summary>
+
+### Date & Time:
+- 05/16/2025 | 11:30 AM PDT
+
+### Meeting Lead:
+- Vijayanth Bonda & Oscar
+
+### Attendees:
 
 - Oscar
 
 - Saketh
 
+- Akhil
+
+- Pratik
+
+- Saurabh
+
+- Anmol
+
 - Surya Teja
-
-- Ajay
-
-- Janhavi
-
-- Mirza
-
 
 ### Topics Discussed:
 
-**Automation Testing & frameworks:**
+**Testing Progress:**
 
-- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
-- Evaluation of tools is ongoing; the final decision will depend on script performance.
-- Ajay is leading Selenium automation efforts; Oscar is spearheading Playwright-based testing. Both are finalizing the automation branch setup.
+- Saketh tested the top navigation bar, confirmed it is functioning correctly.
 
-**Code Coverage & Prioritization:**
+- Identified issues with Terms and Conditions and Privacy Policy buttons in the bottom navbar.
 
-- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
-- The team is prioritizing testing for areas with minimal coverage.
+- A TEST matrix has been built to track and validate issues.
 
+**Volunteer Skill Assessment & Task Readiness:**
 
-**Bug Reporting:**
+- Saurabh is currently learning Jest and Selenium.
 
-- Ajay reported two bugs and is currently validating fixes through testing.
+- Surya Teja has prior experience with Playwright (JavaScript) and Selenium; ready to be assigned tasks.
 
+- Akhil is confident with manual testing, now preparing to start automation.
 
-**Volunteer Updates:**
+- Pratik requires guidance on automation testing.
 
-- Saketh: Focusing on API testing using Postman.
-- Surya Teja: Automating the Landing Page using Playwright.
-- Janhavi: Testing language support and training modules, gaining hands-on Selenium experience, and collaborating with Ajay on script writing.
-- Mirza: Undergoing training and building foundational understanding of testing principles.
+**Training & Tools Familiarity:**
 
+- Volunteers need to improve familiarity with VS Code and Git.
 
-**Team Communication & Documentation:**
+- Emphasis on improving scripting skills for effective automation work.
 
-- Ajay will update Issue #12 with all relevant automation information.
-- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
+- Oscar is actively assessing volunteer capabilities and conducting training sessions.
+
+**Communication & Collaboration:**
+
+- Shared the WhatsApp group link for streamlined QA training communication.
 
 ### Plan for the Week:
 
-- Finalize the automation branch (Ajay for Selenium, Oscar for Playwright).
-- Complete code coverage reports and publish them in the wiki (Leif).
-- Prioritize and test modules with low coverage.
-- Begin API testing using Postman (Saketh).
-- Automate the Landing Page in Playwright (Surya Teja).
-- Collaborate on Selenium scripting and continue testing for language support (Janhavi).
-- Update Issue #12 with automation progress and details (Ajay).
-- Continue training and concept familiarization (Mirza).
-- Promote collaboration and daily check-ins via WhatsApp.
-- Ensure all QA workflows and findings are documented in the shared repository.
+- Assign Surya Teja to a suitable QA automation task
+
+- Support Akhil and Pratik with automation training
+
+- Encourage volunteers to improve Git and scripting proficiency
+
+- Continue structured QA training and follow-ups through the WhatsApp group
 
 ### Decisions Made:
 
-- Continue with end-to-end UI automation using both Playwright and Selenium.
-- Focus on improving code coverage and accessibility testing.
-- Strengthen communication using the WhatsApp group.
-- Encourage detailed and consistent documentation practices.
+- Use the test matrix to validate current UI components
+
+- Prioritize scripting and tool familiarity in training
+
+- Leverage experienced volunteers like Surya for faster task execution
+
+- Use the WhatsApp group for better communication and onboarding support
 
 </details>
 
 ---
+<details> 
 
-<details>
-
-<summary>Meeting - 07/18/2025</summary>
+<summary>Meeting - 05/09/2025</summary>
 
 ### Date & Time:
-- 07/18/2025 | 11:30 AM PDT
+- 05/09/2025 | 11:30 AM PDT
 
 ### Meeting Lead:
-- Shivi Sahai
+- Vijayanth Bonda
 
 ### Attendees:
+- Vijayanth Bonda
 
-•	Leif
-•	Thrilok
-•	Saketh
-•	Janhavi 
-•	Akhil
-•	Surya
-•	Bhairavi
+- Shivi Sahai
 
+- Oscar
 
+### Announcements:
+- A new Project Manager, Shivi Sahai, has joined the team.
+
+- Leif is currently unavailable and will be out of action for a while.
 
 ### Topics Discussed:
+**1. Testing 0.5 MVP Release Webpages**
 
-**Automation Testing & frameworks:**
+- Plan: Begin testing the 0.5 MVP release web pages, as related issues are being closed on the Kanban board.
 
-- Emphasized the importance of strong automation testing across various browsers using Selenium and Playwright.
-- Evaluation of tools is ongoing; the final decision will depend on script performance. Surya is working on a Playwright POC for Home Page using BDD and will be demonstrating it next week.
+- Status: No blockers reported at this time.
 
-**Code Coverage & Prioritization:**
+**2. Volunteer Attendance & Engagement**
 
-- Leif is generating code coverage reports for the web app and documenting this process in the internal wiki.
-- The team is prioritizing testing for areas with minimal coverage.
+- Volunteers were informed in advance about the updated meeting schedule.
 
+- However, previous week’s attendees — Saurabh, Pratik, Akhil, Anmol, and Roshini — were absent this week.
 
-**Volunteer Updates:**
+- A new task was created in the QA repo, assigned to Oscar, Vijayanth, and Rao, to monitor volunteer dormancy and activity.
 
- - Leif – Completed code coverage documentation; will be conducting a demo next week and set up the pipeline for TestDev. Flagged an issue with an outdated Node.js version.
- - Thrilok – Currently undergoing training.
- - Saketh – Working with Postman APIs and gaining hands-on experience in API testing.
- - Janhavi – Focused on training activities.
- - Akhil – Learning test automation; collaborating with Mirza on documentation tasks.
- - Surya – Developing a PoC using Playwright and Cucumber; plans to complete the Home Page PoC by next week.
- - Bhairavi – Recently joined the team; onboarding in progress.
+**3. Training & Resource Allocation**
 
+- Suggestion: Oscar will continue mentoring existing volunteers to ensure consistent progress.
 
-**Team Communication & Documentation:**
+- Oscar’s Status: Working on Docker deployment for the testing environment.
 
-- Emphasis on documenting QA workflows and fostering active team communication via WhatsApp.
-
-**Pending tasks:**
-
-- Ajay will be updating Issue 12 with automation updates.
+- Recommendation: Initiate pair programming to share workload, as Oscar is currently the sole QA/testing contributor.
 
 ### Plan for the Week:
 
-- Conduct a demo of the code coverage process and TestDev pipeline.
-- Finalize and present the Playwright-Cucumber PoC for the Home Page.
-- Continue training and onboarding for new and junior team members.
-- Deepen hands-on work in API testing and automation tool learning.
-- Update internal documentation and Issue 12 with the latest automation progress.
-- Address technical issues such as the outdated Node.js version.
-- Maintain strong communication via WhatsApp and ensure consistent QA documentation practices.
+- Begin testing MVP 0.5 web pages.
 
+- Encourage more volunteer involvement in QA activities.
+
+- Follow up with absent volunteers on availability.
+
+- Continue focused mentorship for active members.
+
+- Implement pair programming to enhance collaboration.
 
 ### Decisions Made:
 
-- Continue with end-to-end UI automation using both Playwright and Selenium.
-- Focus on improving code coverage and accessibility testing.
-- Strengthen communication using the WhatsApp group.
-- Encourage detailed and consistent documentation practices.
+- Start QA testing on 0.5 MVP pages.
 
+- Continue upskilling existing volunteers before onboarding new ones.
+
+- Monitor volunteer activity using the new QA task.
+
+- Support Oscar via pair programming to ease workload and improve testing velocity.
+
+</details>
+
+---
+<details>  
+
+<summary>Meeting - 04/14/2025</summary>  
+
+### Date & Time:  
+- 04/14/2025 | 11:30 AM PST
+  
+
+### Meeting Lead:  
+- Vijayanth  
+
+### Attendees:  
+- Saurabh  
+- Anmol
+- Akhil
+- Roshini  
+
+### Topics Discussed:  
+
+1. **Task Name:** Snapshot Testing  
+   - **Lead:** Oscar (absent)  
+   - **Progress:** Work on snapshot testing is ongoing. Leif is expected to begin exploring a new area once recovered from illness.  
+   - **Challenges/Blockers:** Oscar was unable to join the meeting. Leif is currently recovering.  
+   - **Next Steps:** Continue with current testing tasks and reassign if needed in Oscar’s absence.  
+
+2. **New Onboarding & Training**  
+   - **New Members:**  
+     - **Anmol**, **Roshini**, and **Akhil** have recently joined and require training.  
+   - **Experience:**  
+     - Akhil has experience in manual testing, black-box testing, and regression.  
+     - Akhil confirmed he can start contributing immediately, as the current framework uses Selenium along with Jest, Cypress, and React Testing Library.  
+   - **Plan:** Begin training sessions tailored for the new volunteers, focusing on tools and current project frameworks.  
+
+3. **Training & Learning**  
+   - **Participants:**  
+     - Saurabh continues to learn React under mentorship. Proficient in testing and automation.  
+     - Pratik is learning automation, transitioning from manual testing under Oscar’s guidance.  
+   - **Strategy:** Focus remains on upskilling current and newly onboarded volunteers.  
+
+4. **Collaboration & Coordination**  
+   - **Challenges/Blockers:**  
+     - Lack of coordination and clarity in GitHub task assignments.  
+     - Limited collaboration due to different time zones.  
+   - **Suggestions:**  
+     - Encourage pair programming.  
+     - Conduct a **poll** to determine active volunteers for effective scheduling and collaboration.  
+   - **Action Item:**  
+     - A **QA-Training WhatsApp group** has been created to assist with quick communication, onboarding, and support.  
+
+### Decisions Made:  
+* Continue training and mentoring both new and existing volunteers.  
+* Akhil to begin contributing to test automation using the existing framework.  
+* Screening to identify active members and drop the dormant/non contributing volunteers.  
+* Created a **WhatsApp group** dedicated to QA training and collaboration.  
+* Improve task structure and visibility on GitHub to avoid confusion.  
+
+</details>
+---
+
+<details>
+
+<summary>Meeting - 04/07/2025</summary>
+
+### Date & Time:
+- 04/07/2025 | 11:30AM PST
+
+### Meeting Lead:
+Vijayanth & Oscar
+
+### Attendees:
+- Saurabh
+
+- Pratik
+
+### Topics Discussed:
+
+- Task Name: Snapshot Testing
+
+- Lead: Oscar
+
+- Progress: Oscar is currently working on snapshot testing. Leif is expected to start exploring a new area this week.
+
+- Challenges/Blockers: None reported.
+
+- Next Steps: Wrap up current testing tasks and decide next area of contribution next week.
+
+### Training & Learning:
+
+- Participants:
+
+- Saurabh is learning React under Oscar’s mentorship. Already proficient in testing and automation.
+
+- Pratik, with 3 years of manual QA experience, is also working closely with Oscar to learn automation.
+
+### Plan: 
+
+Continue mentorship and focus on upskilling current volunteers rather than onboarding new ones.
+
+### Challenges/Blockers:
+
+- Lack of coordination and collaboration tools.
+
+- Issues with GitHub organization and clarity around tasks.
+
+### Collaboration & Coordination
+
+Suggestions:
+
+- Introduce pair programming opportunities to enhance learning and collaboration.
+
+- Due to time zone differences, a poll will be created to identify active volunteers for better scheduling.
+
+
+### Action Item: 
+
+Oscar proposed creating a QA training WhatsApp group to streamline discussions and support.
+
+### Decisions Made:
+
+- Focus will remain on training and mentoring existing volunteers instead of onboarding new ones.
+
+- A poll will be conducted to identify active volunteers for pairing and collaboration.
+
+- A WhatsApp group will be created to facilitate QA training and day-to-day coordination.
+
+- Improve GitHub organization and promote pair working to enhance productivity and engagement.
+
+</details>
+
+
+---
 
 </details>
