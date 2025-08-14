@@ -129,6 +129,7 @@ Rao, Sharanya
 </details>
 
 ---
+<details>
 
 <summary>Meeting - 08/01/2025</summary>
 
