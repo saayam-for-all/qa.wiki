@@ -19,6 +19,117 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 08/08/2025</summary>
+
+### Date & Time:
+- 08/08/2025 | 11:30AM PST
+
+### Meeting Lead:
+Rao, Sharanya
+
+### Attendees:
+- Ajay
+
+- Janhavi
+
+- Thrilok
+
+- Harshitha
+
+- Oscar
+
+- Saketh
+
+- Mirza
+
+- Saurabh
+
+- Utkarsha
+
+### Topics Discussed:
+
+- Progress Updates – Team shares manual and automation testing progress, covering completion of test cases and matrices for static and dynamic pages.
+
+- Architecture Overview – System uses React for web and React Native for mobile, with QA ensuring cross-platform consistency.
+
+- Testing Focus – Manual and automation testing combined with negative, regression, UI testing, and modularized test cases.
+
+- Tools & Frameworks – Pytest + Selenium with Page Object Model, configurable settings, and HTML test reports.
+
+- CI/CD Integration – Plan to integrate automation tests with GitHub Actions, triggering on branch pushes and future nightly builds.
+
+- Reporting & Metrics – Code coverage and quality metrics to be added to DevSecOps dashboard, with a centralized QA matrix under consideration.
+
+### Tasks: 
+
+- Saurabh: Issue #5 and #8 – test matrices
+
+- Chandan: Completed Task #25 & #27, pushed changes
+
+- Saketh: Manual testing on Task #10 – now defect-free
+
+- Janvi: Working on login page automation and manual testing; created test case matrix
+
+- Harshita: Assigned to automate “Our Mission” page
+
+- Ajay: Finalizing regression suite; creating documentation
+
+- Oscar: Transitioning automation to Pytest, supporting integration
+
+### Training & Learning:
+
+- Emphasis on learning mobile app testing for broader industry relevance
+
+- Newcomers encouraged to follow examples and tutorials
+
+### Challenges/Blockers:
+
+- Lack of prior testing experience among some members
+
+- Pipeline integration still pending
+
+- Environment-specific configuration issues for URLs
+
+### Suggestions:
+
+- Combine sign-up and login testing under a common "User Registration" module
+
+- Assign page ownership in a central wiki for clarity
+
+- Allow parallel progress: junior members build tests while senior members focus on CI/CD integration
+
+- Before future releases, QA to be notified for sanity checks
+
+
+### Action Item: 
+
+- Ajay to complete regression suite and documentation before leaving
+
+- Oscar to continue with CI/CD integration using Pytest
+
+- All test code to be moved to main web app repository
+
+- QA matrices to be integrated into DevSecOps dashboard
+
+- Team to finalize stable login functionality for automation
+
+
+### Decisions Made:
+
+- Pytest + Selenium will be the official automation framework
+
+- Sign-up and login automation will be combined under one issue/module
+
+- Regression suite to be treated as a stable test set, reusable even if tools/frameworks change later
+
+- QA team will work on code coverage reporting and pipeline integration
+
+- Going forward, QA team to be involved in sanity testing before production releases
+
+</details>
+
+---
+
 <summary>Meeting - 08/01/2025</summary>
 
 ### Date & Time:
