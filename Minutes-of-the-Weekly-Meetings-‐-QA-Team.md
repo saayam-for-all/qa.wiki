@@ -19,6 +19,214 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 08/15/2025</summary>
+
+### Date & Time:
+- 08/15/2025 | 11:30AM PST
+
+### Meeting Lead:
+Sharanya, Ajay
+
+### Attendees:
+- Akhil
+
+- Janhavi
+
+- Thrilok
+
+- Leif
+
+- Surya
+
+### Topics Discussed:
+
+- Progress updates on regression suite, signup page, manual testing, cross-browser testing, Selenium usage, and code coverage reports.
+
+- Collaboration on creating test case matrices and automation tasks.
+
+- Code reviews and documentation for test coverage setup.
+
+### Tasks: 
+
+- Ajay compiling regression suite (handover next week).
+
+- Janhavi working on signup page (needs code review).
+
+- Team to create test case matrix for signup, login, and dashboard modules, then split and automate scenarios.
+
+- Surya testing on Edge and Safari; preparing test metrics.
+
+- Akhil focusing on manual testing and picking up Selenium tasks.
+
+- Leif completed code coverage report, PR raised, documentation in progress.
+
+### Training & Learning:
+
+- Surya and Akhil exploring Selenium (new to the tool).
+
+- Team aligning on Pytest + Selenium stack.
+
+### Challenges/Blockers:
+
+- No new features currently for testing.
+
+- Some team members lack prior Selenium experience.
+
+- Signup page test case matrix not yet created.
+
+### Suggestions:
+
+- Ajay suggested everyone contribute to signup workflows due to complexity and volume of scenarios.
+
+- Split test cases among the team for balanced workload.
+
+- Use sub-tasks for user dashboard testing if not already created.
+
+
+### Action Item: 
+
+- Create test case matrix for signup page → split scenarios among team.
+
+- Start working on login and dashboard workflows.
+
+- Ajay to review Leif’s code coverage PR.
+
+- Leif to finish documentation for setting up coverage reports.
+
+
+### Decisions Made:
+
+- Team will use Pytest + Selenium going forward.
+
+- Signup, login, and dashboard pages are current priority focus areas.
+
+</details>
+
+---
+<details>
+
+<summary>Meeting - 08/01/2025</summary>
+
+### Date & Time:
+- 08/01/2025 | 11:30AM PST
+
+### Meeting Lead:
+Ajay, Sharanya
+
+### Attendees:
+- Leif
+
+- Chandan
+
+- Thrilok
+
+- Bhairavi
+
+- Oscar
+
+- Saketh
+
+- Mirza
+
+### Topics Discussed:
+
+- Completion of 0.5 MVP by August 15th
+
+- Transition from Cypress/Node-based tools to Pytest for automation
+
+- Manual and automated testing progress and assignments
+
+- QA training updates
+
+- CI/CD pipeline and test repo organization
+
+- React Native testing preparation
+
+### Tasks: 
+
+- Automate all assigned pages using Pytest
+
+- Complete manual testing and prepare a report for Rao by next Friday
+
+- Move test code from QA repo to web app repo
+
+- Merge pipeline branch after automation is done
+
+- Document and sign off tested pages
+
+- Begin React Native testing
+
+### Training & Learning:
+
+- Bhairavi completed QA training and set up Cypress (redirected to learn Selenium and Pytest)
+
+- Thrilok is learning Selenium and performing manual testing
+
+- Mirza is updating training materials for Selenium and Pytest
+
+- Documentation for Selenium setup is available and to be enhanced
+
+
+### Collaboration & Coordinaton: 
+
+- Ajay assigned one page each to team members for automation
+
+- Team agreed to switch fully to Pytest due to success and better integration
+
+- Encouraged team-wide testing of full website functionality
+
+- Emphasis on syncing code and avoiding duplication between QA and web app repos
+
+
+### Challenges/Blockers:
+
+- Ongoing debate about proper location for test code (QA repo vs. web app repo)
+
+- Leif is on vacation and will delay merging PR for code coverage
+
+- React Native testing has not yet been started
+
+
+### Suggestions:
+
+- Move all automation-specific code to the web app repo after all pages are automated
+
+- Change Web Driver configuration to support cross-browser testing
+
+- Create a document for team members to sign off on tested pages for better accountability
+
+
+### Action Item: 
+
+- Complete automation of all assigned pages before next Friday
+
+- Prepare and submit manual testing report to Rao
+
+- Begin moving test cases to the web app repo post-automation
+
+- Finalize and release updated Selenium and Pytest training materials
+
+- Start React Native testing process
+
+- Merge pipeline branch once automation is finalized
+
+- Delay PR merge for code coverage until Leif’s return
+
+
+### Decisions Made:
+
+- Officially switched to Pytest for all automation tasks
+
+- Complete MVP 0.5 and related testing/reporting by August 15th
+
+- All test code will be moved to the web app repo post-automation
+
+- Selenium and Pytest will be the standard tools for test automation training
+
+</details>
+
+---
+
 <summary>Meeting - 08/08/2025</summary>
 
 ### Date & Time:
