@@ -19,10 +19,10 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
-<summary>Meeting - 08/15/2025</summary>
+<summary>Meeting - 08/22/2025</summary>
 
 ### Date & Time:
-- 08/15/2025 | 11:30AM PST
+- 08/22/2025 | 11:30AM PST
 
 ### Meeting Lead:
 Sharanya
@@ -39,31 +39,44 @@ Sharanya
 
 ### Topics Discussed:
 
-- 
+- Introductions of new QA members (Sai Divya, Shriya, Harita).
+- Status updates on stable branch and automation (headless mode, runner file changes).
+- Manual and automation testing progress for login, sign-up, dashboard, and profile pages.
+- Test case matrix creation and assignment of test cases.
+- Pending automation tasks for web app and future plan for mobile app automation.
+- PR merges, code reviews, and coordination with DevSecOps team.
+- Training requirements for new QA members.
+- Issue with activation email not being received after sign-up.
 
 ### Tasks: 
 
-- 
-### Training & Learning:
-
-- 
+- Trilok: Continue manual testing, contribute to Dashboard testing.
+- Janhavi: Upload Signup page test case matrix and share.
+- Saket: Connect with DevOps (Rakesh) regarding runner file and pipeline integration.Assist with code review and stabilizing branch.
+- Divya: Work with Janhavi on sign-up page automation and test cases.
+- Uthkarsha: Start with Issue #28 (OUr Mission page testing) after being reassigned.
+- Harita: Begin QA training (Issue #2 in GitHub).
 
 ### Challenges/Blockers:
 
-- 
+- Delay or missing activation email after sign-up.
+- Pending connection with DevOps for pipeline integration. 
+
 ### Suggestions:
 
-- 
+- Use disposable emails for activation testing if corporate emails fail.
+- Reuse maximum automation code from web app for upcoming mobile app automation. 
 
 
 ### Action Item: 
 
-- 
-
+- Sharanya to reassign tasks (manual testing for mobileapp after testing for webapp is doner).
+- Saket to reach out to DevOps (Rakesh) for pipeline integration.
+- Janhavi to share completed Signup test case matrix.
 
 ### Decisions Made:
 
-- 
+- Prioritize finishing all web app automation before moving to mobile app automation.
 
 </details>
 
