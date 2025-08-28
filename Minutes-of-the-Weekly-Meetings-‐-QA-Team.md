@@ -81,6 +81,7 @@ Sharanya
 </details>
 
 ---
+<details>
 
 <summary>Meeting - 08/15/2025</summary>
 
