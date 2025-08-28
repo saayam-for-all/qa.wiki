@@ -25,6 +25,56 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 - 08/15/2025 | 11:30AM PST
 
 ### Meeting Lead:
+Sharanya
+
+### Attendees:
+- Saketh
+- Mayur
+- Janhavi
+- Thrilok
+- Shriya
+- Harita
+- Utkarsha
+- Sai Divya
+
+### Topics Discussed:
+
+- 
+
+### Tasks: 
+
+- 
+### Training & Learning:
+
+- 
+
+### Challenges/Blockers:
+
+- 
+### Suggestions:
+
+- 
+
+
+### Action Item: 
+
+- 
+
+
+### Decisions Made:
+
+- 
+
+</details>
+
+---
+
+<summary>Meeting - 08/15/2025</summary>
+
+### Date & Time:
+- 08/15/2025 | 11:30AM PST
+
+### Meeting Lead:
 Sharanya, Ajay
 
 ### Attendees:
