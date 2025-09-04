@@ -19,6 +19,80 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 08/29/2025</summary>
+
+### Date & Time:
+- 08/29/2025 | 11:30AM PST
+
+### Meeting Lead:
+Sharanya, Shivi
+
+### Attendees:
+- Saketh
+- Mayur
+- Janhavi
+- Vishnu
+- Sai Divya
+- Oscar
+- Leif
+- Mirza
+
+### Topics Discussed:
+
+- Introduction and welcome to new QA team members
+- Updates on signup page automation and related tasks (Issue #30).
+- Status of other web app pages (login, contact form, donate, team page, etc.).
+- Collaboration with DevSecOps team and pipeline integration.
+- Creation of subtasks for mobile app automation and possibility of reusing test cases.
+- Codecov PR review and CI/CD pipeline setup.
+- Training tasks for new QA volunteers.
+- Discussion on QA leads responsibilities and collaboration with development teams.
+- Tools for automation: PyTest + Selenium (decision against Playwright for now).
+
+### Tasks: 
+
+- Saket, Janvi, and Divya dividing and working on 24 signup test cases (Issue #30).
+- Mirza working on contact form automation (Issue #24).
+- Divya & Janvi updating test case matrix to Issue #30.
+- Oscar implementing pipeline for end-to-end tests.
+- Saket to collaborate with Oscar on setting up the mobile testing environment.
+- Codecov PR review to be done by Oscar (via GitHub).
+- Lief finalizing Codecov integration before taking leave.
+- Mirza managing training task for onboarding new QA members.
+
+### Challenges/Blockers:
+
+- Delay in completing page automation despite resources being available.
+- Complexity in setting up mobile testing environment.
+- Lack of clarity on QA lead responsibilities and need for more leads.
+
+### Suggestions:
+
+- Reuse web app test cases for mobile app automation to avoid rework.
+- Assign mobile app tasks to the same members handling web pages for consistency.
+- Saket to learn and research mobile environment setup with Oscar’s guidance.
+- Encourage team members to volunteer for QA lead role to improve collaboration.
+
+
+### Action Item: 
+
+- Saket to shift focus on mobile environment setup with Oscar; Janvi and Divya to take over his signup test cases.
+- Sharanya and Mayur to create and assign mobile app subtasks aligned with current web app tasks.
+- Oscar to review Codecov PR and related documentation.
+- Mirza to continue maintaining and updating training task.
+
+
+### Decisions Made:
+
+- Continue automation with PyTest + Selenium instead of Playwright.
+- Move forward with parallel work on web and mobile app automation where feasible.
+- Oscar confirmed as an additional QA lead to support coordination and communication along and will guide Mirza in this.
+
+</details>
+
+---
+<details>
+
 <summary>Meeting - 08/22/2025</summary>
 
 ### Date & Time:
