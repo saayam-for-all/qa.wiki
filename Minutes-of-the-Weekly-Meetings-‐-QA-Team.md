@@ -19,6 +19,82 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 09/05/2025</summary>
+
+### Date & Time:
+- 09/05/2025 | 11:30AM PST
+
+### Meeting Lead:
+Sharanya
+
+### Attendees:
+- Aravind
+- Thrilok
+- Shreya
+- Janhavi
+- Mirza
+- Vishnu
+- Sangeetha
+- Yashwanth
+- Saketh
+- Mayur
+
+### Topics Discussed:
+
+- Onboarding of new members (Aravind, Yashwanth, Shreya, Vishnu)
+- Training tasks and allocation of QA tasks
+- Test case matrix updates and automation progress
+- Mobile automation suite updates and PR review
+- Clarification on landing page, YouTube integration, and other completed automation tasks
+- Coordination with DevSecOps for upcoming QA tasks and communication gaps
+- Kanban board for QA team and updates to QA team page
+
+### Tasks: 
+
+- Yashwanth, Aravind → Complete training tasks, then connect with Sangeetha for mobile automation tasks.
+- Thrilok → Finalize test case matrix and start automation process.
+- Shreya & Vishnu → To receive new QA tasks from Sangeetha.
+- Saketh → Raised PR for mobile automation; pending review by Janhavi.
+- Janhavi → Reviewing Saketh’s PR and continuing automation for assigned pages.
+- Mirza & Mayur → Coordinate with DevSecOps (Sai Reddy) to collect upcoming QA tasks.
+
+
+### Challenges/Blockers:
+
+- Delay in assigning tasks due to pending responses from Dev leads (Sangeetha waiting).
+- Confusion over ownership of consolidated QA task information (between PM, DevSecOps, and Anisha).
+- Lack of clarity on whether old automation tasks (landing page, login, signup, etc.) can be closed.
+- Uncertainty around the purpose and current status of QA Kanban board.
+
+### Suggestions:
+
+- Create a WhatsApp/Group Chat for faster coordination with DevSecOps.
+- Ensure all team members respond within 24 hours to avoid communication delays.
+- Close completed tasks (landing, login, signup, donation pages, etc.) after confirming with JV.
+- Use Kanban board actively for QA tracking if it’s not just a demo version.
+
+
+### Action Item: 
+
+- Sangeetha → Assign tasks to Shreya and Vishnu once Dev leads respond; also guide Yashwanth after training.
+- Janhavi → Review Saketh’s PR and merge if valid.
+- Mirza & Mayur → Work with DevSecOps to finalize upcoming QA tasks and update Sharanya.
+- Team → Update QA metrics page with latest progress and ensure comments on all open issues.
+- All Members → Reply within 24 hours on updates to maintain progress.
+
+
+### Decisions Made:
+
+- Shreya and Vishnu are ready for task allocation.
+- Completed pages (landing, login, signup, donate, etc.) should be closed after confirmation.
+- A consolidated communication group with DevSecOps will be created to avoid confusion.
+- Kanban board to be revisited and aligned with QA team needs.
+
+</details>
+
+---
+<details> 
+
 <summary>Meeting - 08/29/2025</summary>
 
 ### Date & Time:
