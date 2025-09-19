@@ -19,6 +19,80 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 09/12/2025</summary>
+
+### Date & Time:
+- 09/12/2025 | 11:30AM PST
+
+### Meeting Lead:
+Sharanya
+
+### Attendees:
+- Thrilok
+- Abhinay
+- Janhavi
+- Vishnu
+- Yashwanth
+- Saketh
+- Mayur
+
+### Topics Discussed:
+
+- Introduction of Abhinay (new team lead, primarily from Web App team, interested in contributing to QA).
+- Overview of QA activities and current automation framework (PyTest + Selenium).
+- Updates on completed/ongoing automation tasks (static pages, sign-up page, dashboard page).
+- Mobile automation test cases and future scope (volunteer flow, help request page, dashboard, etc.).
+- Task assignments and pending issue creation for new members (Yashwanth).
+- DevSecOps integration tasks (Playwright framework testing request).
+- Kanban board management and updates.
+- PR reviews and issue closure updates.
+
+### Tasks: 
+
+- Abhinay → Go through codebase, continue training tasks, connect with Saketh/Janmi for QA overview.
+- Saketh → Reviewed PRs (sign-up, dashboard), continue work on dashboard automation, explore mobile automation flows.
+- Thrilok → Automating dashboard page; will move to another mobile page task once dashboard is stable.
+- Janhavi → Take up new Playwright-related testing task from DevSecOps.
+- Yashwanth → Completed training; will receive a new issue/task from Sharanya.
+- Mayur → Update Kanban board with all issues/tasks once Sharanya shares issue links.
+- Sharanya → Assign new task to Yashwanth, share GitHub issue links with Mayur for Kanban updates, coordinate with DevSecOps on Playwright testing requirements.
+
+
+### Challenges/Blockers:
+
+- Backend APIs (dashboard, volunteer flows) not yet implemented → limiting automation coverage.
+- Confusion regarding Playwright framework task ownership (DevSecOps vs QA).
+- Sangeetha leaving → pending handover of training/task allocation responsibility.
+- Lack of clarity on Kanban board ownership and updates.
+
+### Suggestions:
+
+- Automate whatever functionality is already available on frontend pages; revisit backend flows once APIs are ready.
+- Create and assign issues promptly on GitHub for clear tracking before Kanban board updates.
+
+### Action Item: 
+
+- Sharanya → Create and assign issue for Yashwanth by tomorrow; clarify DevSecOps Playwright task; share GitHub issue links with Mayur.
+- Mayur → Update Kanban board with all current issues and tasks.
+- Janhavi → Start working on DevSecOps Playwright testing task.
+- Thrilok → Continue assisting on dashboard, then move to a new mobile app automation page.
+- Saketh → Continue dashboard automation, assist Abhinay with overview.
+- Abhinay → Continue onboarding, connect with team for QA context.
+
+
+### Decisions Made:
+
+- Abhinay formally introduced as new team lead, will support both Web and QA teams.
+- Dashboard automation will proceed with available functionality (frontend only for now).
+- Playwright testing task from DevSecOps assigned to Janhavi.
+- Yashwanth to receive first formal QA task post-training.
+- Mayur to take responsibility for Kanban board updates based on GitHub issue assignments.
+
+</details>
+
+---
+<details> 
+
 <summary>Meeting - 09/05/2025</summary>
 
 ### Date & Time:
