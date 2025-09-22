@@ -19,6 +19,91 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 09/19/2025</summary>
+
+### Date & Time:
+- 09/19/2025 | 11:30AM PST
+
+### Meeting Lead:
+Rao, Sharanya
+
+### Attendees:
+- Thrilok
+- Abhinay
+- Anagha
+- Vishnu
+- Yashwanth
+- Saketh
+- Mayur
+- Aravind
+- Sai Divya
+
+### Topics Discussed:
+
+- Team introductions and current work areas (Automation, Manual Testing, Training).
+- Selenium with PyTest selected as automation tool.
+- Pipeline setup for running Selenium tests automatically during code check-ins.
+- Firefox browser pipeline failures and fixes in progress.
+- QA importance for both Web (React) and Mobile (React Native) apps.
+- CI/CD pipeline structure (Dev → QA → Staging → Prod).
+- Code coverage and SonarQube for measurement.
+- White box vs Black box testing concepts.
+- Backend testing methods using Postman and Curl.
+- Microservices vs Monolithic architectures and QA’s role.
+- Error messages, HTTP codes (200, 400, 500), and consistency in UI.
+- Internationalization (i18n), Localization (l10n), and Accessibility (a11y) testing explained with examples.
+- Cross-browser testing (Chrome, Firefox, Safari) as QA responsibility.
+- Importance of maintaining QA ownership across repositories.
+- Progress tracking: coverage % per branch, repo-wise ownership, active participation.
+
+### Tasks: 
+
+- Saketh → Fix Firefox pipeline failures.
+- Abhinay → Re-run Firefox pipeline once fixes are done.
+- QA team → Explore the web app, perform manual testing, and report issues.
+- Team → Build automation test scripts to improve coverage.
+- Volunteers → Take ownership of different repositories (React Web App, Backend Services).
+- Anagha & Trilok → Automation responsibility for Web App repo.
+- Sharanya → Track active participation and update QA roster.
+
+
+### Challenges/Blockers:
+
+- Firefox pipeline has multiple test failures.
+- Lack of ownership in backend test automation.
+- Lack of clarity on Kanban board ownership and updates.
+
+### Suggestions:
+
+- Active contributors only to remain in QA group (Sharanya to monitor).
+- Focus more on end-to-end integration testing vs only component testing.
+- Increase automation coverage for reliability.
+- Learn backend/API testing using Postman.
+- Watch resources on Monolithic vs Microservices for better understanding.
+- Standardize error messages with error codes.
+
+### Action Item: 
+
+- Saketh → Resolve Firefox failures.
+- Abhinay → Re-run pipeline after fixes.
+- Sharanya → Track active members, update QA group, create QA ownership matrix.
+- Anagha & Trilok → Work on automation for Web App repo.
+- Volunteers → Step up for backend automation tasks (Java/Python microservices).
+- Team → Aim for high code coverage metrics, report branch-wise % coverage.
+
+### Decisions Made:
+
+- Selenium with PyTest confirmed as automation tool.
+- QA will support DevSecOps by integrating tests into pipelines.
+- Automation & code coverage are primary QA focus areas.
+- Each repo will have designated QA ownership for accountability.
+- MoM will continue to be maintained after every team meeting.
+
+</details>
+
+---
+<details> 
+
 <summary>Meeting - 09/12/2025</summary>
 
 ### Date & Time:
