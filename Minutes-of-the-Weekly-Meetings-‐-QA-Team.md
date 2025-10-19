@@ -19,6 +19,72 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
+<summary>Meeting - 10/03/2025</summary>
+
+### Date & Time:
+- 10/03/2025 | 11:30AM PST
+
+### Meeting Lead:
+Oscar, Sharanya
+
+### Attendees:
+- Thrilok
+- Akhil
+- Saketh
+- Mayur
+- Janhavi
+- Sai Divya
+
+### Topics Discussed:
+
+- Mobile App SDK Setup
+
+--Saket has not yet set up the SDK and needs more time to learn it.The SDK is required before mobile testing can begin. Current testing is being done locally on a React Native app.
+
+- Manual Testing Tasks
+
+--Several members are assigned to manual testing. Manual testing coordination will now be handled by Abhi Kusuma. Manual testing is planned to start next week.
+
+- Automation Testing
+
+--Janhavi is working on dashboard automation using Python, PyTest, and Selenium. Rao suggested creating shared QA test accounts for automation instead of using personal credentials.The team discussed false positives in automation results (Firefox vs. Chrome). Oscar advised focusing on manual testing until automation issues are resolved.
+
+- Team Coordination and Roles
+
+Sharanya is acting as Project Manager, coordinating QA and HR-related responsibilities. Janhavi and Divya are working on dashboard automation, but Janhavi will now assist with mobile testing. New QA members have joined.
+
+- Mobile Testing Preparation
+
+--Documentation for mobile testing will be provided by the mobile app team on Monday. Team members are encouraged to research the mobile app and testing requirements while waiting for the SDK setup.
+
+- Kanban and Management Tracking
+
+-- Mayur Jain is developing a Kanban board to track QA team processes and task progress.
+
+- Team Assignments and Pairing
+
+--Saket and Trilok will collaborate on mobile app testing. Akhil is in touch with Abhi regarding manual testing coordination.
+
+- Follow-ups and Communication
+
+All QA members are instructed to ping Oscar directly for support or clarifications.Sharanya will manage new joiners and redirect them to Oscar for task allocation.
+
+### Action Item: 
+
+- Saket to set up the SDK for the mobile app as soon as possible.
+- Abhi Kusuma to coordinate manual testing starting next week.
+- Rao / Oscar to create and share QA testing accounts and credentials for automation testing.
+- Mobile app team to provide documentation for mobile app testing by Monday.
+- Saket, Trilok, and Janavi to prepare mobile testing scenarios and test cases before the SDK setup is complete.
+- QA team to focus on manual testing until automation issues (false positives) are resolved.
+- All new or existing members to ping Oscar directly for guidance, task clarification, or support.
+- Sharanya to redirect new joiners to Oscar and oversee onboarding and task assignments.
+
+</details>
+
+---
+<details> 
+
 <summary>Meeting - 09/19/2025</summary>
 
 ### Date & Time:
