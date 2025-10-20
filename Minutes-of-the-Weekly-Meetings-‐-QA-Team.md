@@ -19,7 +19,7 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 <details>
 
-<summary>Meeting - 10/03/2025</summary>
+<summary>Meeting -10/17/2025</summary>
 
 ### Date & Time:
 - 10/17/2025 | 11:30AM PST
