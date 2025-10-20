@@ -39,71 +39,72 @@ Rao, Sharanya
 
 ### Topics Discussed:
 
-- 1. Web and Mobile App Testing 
--- Current focus is on web app testing. Future planning required for mobile app testing. Emphasis on manual testing when developers finish front-end work. 
+1 Web and Mobile App Testing 
+- Current focus is on web app testing. Future planning required for mobile app testing. Emphasis on manual testing when developers finish front-end work. 
 
-- 2. Manual Testing Workflow 
--- QA engineers must verify that implementations match product manager requirements.Example: Volunteer registration flow — ensuring correct role-based access control. 
--- Missing functionality example: Document upload and replacement on profile page. 
+2 Manual Testing Workflow 
+- QA engineers must verify that implementations match product manager requirements.Example: Volunteer registration flow — ensuring correct role-based access control. 
+- Missing functionality example: Document upload and replacement on profile page. 
 
-- 3. Product Management Collaboration 
--- Product managers, business analysts, UX/UI engineers, and QA testers will collaborate.
--- Each wiki page (under “Product Repo → Wiki → 1.0 MVP Pages”) will list responsible team members: QA Tester (Sharanya & Oscar to assign) 
+3 Product Management Collaboration 
+- Product managers, business analysts, UX/UI engineers, and QA testers will collaborate.
+- Each wiki page (under “Product Repo → Wiki → 1.0 MVP Pages”) will list responsible team members: QA Tester (Sharanya & Oscar to assign) 
 
-- 4. Testing Ownership and Sign-off
--- Before 1.0 MVP release, QA testers must sign off on verified pages. 
--- Manual testing should later transition to automation for scalability. 
+4 Testing Ownership and Sign-off
+- Before 1.0 MVP release, QA testers must sign off on verified pages. 
+- Manual testing should later transition to automation for scalability. 
 
-- 5. Automation Framework and Stack 
--- QA team must decide on a single automation technology stack. 
--- Document chosen tools and frameworks in the QA Wiki (e.g., Selenium, Cypress, etc.). 
--- Add a new wiki page describing QA tools, automation framework, and usage standards. 
+5 Automation Framework and Stack 
+- QA team must decide on a single automation technology stack. 
+- Document chosen tools and frameworks in the QA Wiki (e.g., Selenium, Cypress, etc.). 
+- Add a new wiki page describing QA tools, automation framework, and usage standards. 
 
-- 6. QA Dashboard Review 
--- Current QA dashboard shows open/closed bugs but may not reflect meaningful testing metrics. 
--- Need better structure — list of pages, test ownership, manual vs automated status. 
--- ML testing section needs clarification (created by Mayur — to follow up). 
+6 QA Dashboard Review 
+- Current QA dashboard shows open/closed bugs but may not reflect meaningful testing metrics. 
+- Need better structure — list of pages, test ownership, manual vs automated status. 
+- ML testing section needs clarification (created by Mayur — to follow up). 
 
-- 7. Test Case Documentation 
--- QA should develop test specifications for each page:  Identify fields (e.g., date of birth, gender, address, etc.)  Write test cases for validation, incorrect input, localization checks, etc. 
--- Mention whether testing is manual or automated. 
+7 Test Case Documentation 
+- QA should develop test specifications for each page:Identify fields (e.g., date of birth, gender, address, etc.) 
+- Write test cases for validation, incorrect input, localization checks, etc. 
+- Mention whether testing is manual or automated. 
 
-- 8. Localization (I18N, L10N, A11Y) 
--- I18N (Internationalization): Support for multiple languages (12 total, including Arabic and Urdu). 
--- L10N (Localization): Ensure labels and translations are accurate for each locale. 
--- A11Y (Accessibility): Accessibility support for diverse users. 
+8 Localization (I18N, L10N, A11Y) 
+- I18N (Internationalization): Support for multiple languages (12 total, including Arabic and Urdu). 
+- L10N (Localization): Ensure labels and translations are accurate for each locale. 
+- A11Y (Accessibility): Accessibility support for diverse users. 
 -- QA to verify translated UI text and layout alignment for right-to-left languages (Arabic, Urdu). 
 
-- 9. Native Language Involvement 
--- Oscar to assist with Spanish translations. Mirza to assist with Urdu translations and right-to-left layout validation. Product wiki has a “Language Support” table — team members to add names next to their languages 
+9 Native Language Involvement 
+- Oscar to assist with Spanish translations. Mirza to assist with Urdu translations and right-to-left layout validation. Product wiki has a “Language Support” table ; team members to add names next to their languages 
 
-- 10. Tool Evaluation (Selenium vs Playwright vs Cypress) 
--- Selenium has issues with Firefox browser compatibility. Playwright is open-source and currently being tested. Cypress is an alternative if compatibility or tool issues persist. The team will finalize one tool for organization-wide testing to avoid fragmentation. 
+10 Tool Evaluation (Selenium vs Playwright vs Cypress) 
+- Selenium has issues with Firefox browser compatibility. Playwright is open-source and currently being tested. Cypress is an alternative if compatibility or tool issues persist. The team will finalize one tool for organization-wide testing to avoid fragmentation. 
 
-- 11. Testing Approach Discussion 
--- Debate between use case–based testing vs page-based testing. 
--- Use case–based testing (like login, signup, create help request) may create shorter, more meaningful scripts. 
--- Page-based testing (used earlier with Selenium) has longer tests but ensures full page coverage. 
--- Decision pending after research and demo.
+11 Testing Approach Discussion 
+- Debate between use case–based testing vs page-based testing. 
+- Use case–based testing (like login, signup, create help request) may create shorter, more meaningful scripts. 
+- Page-based testing (used earlier with Selenium) has longer tests but ensures full page coverage. 
+- Decision pending after research and demo.
 
-- 12. Use Case Examples 
--- “Create Help Request” use case includes multiple dynamic fields depending on category (e.g., tutoring, food assistance). 
--- Each help category triggers additional fields and requires separate validation. 
+12 Use Case Examples 
+- “Create Help Request” use case includes multiple dynamic fields depending on category (e.g., tutoring, food assistance). 
+- Each help category triggers additional fields and requires separate validation. 
 
-- 13. Task Ownership and Documentation 
--- QA testers to be assigned by use case. Reference existing test case matrices from Selenium phase as a starting point. A new use case list will be created after the demo. 
+13 Task Ownership and Documentation 
+- QA testers to be assigned by use case. Reference existing test case matrices from Selenium phase as a starting point. A new use case list will be created after the demo. 
 
-- 14. Playwright Code & Repository 
--- DevSecOps team implemented initial smoke tests (only 5 lines verifying page titles).These tests are limited and won’t meet current QA needs. Playwright tests are being built under the dev branch of the mobile app repo. Code generation (“codegen”) feature in Playwright will be used for automation.
+14 Playwright Code & Repository 
+- DevSecOps team implemented initial smoke tests (only 5 lines verifying page titles).These tests are limited and won’t meet current QA needs. Playwright tests are being built under the dev branch of the mobile app repo. Code generation (“codegen”) feature in Playwright will be used for automation.
 
-- 15. Demo Planning 
+15 Demo Planning 
 -- Oscar will host a Playwright demo session for the team. Discussion around forming a “Manual Testing” group to coordinate the demo. Sharanya will coordinate scheduling via poll. 
 
-- 16. Technical Notes 
--- Playwright supports JavaScript and TypeScript—the current setup uses TypeScript. The team may switch to JavaScript if needed. Unit tests will remain separate from the main automation scripts. 
+16 Technical Notes 
+- Playwright supports JavaScript and TypeScript—the current setup uses TypeScript. The team may switch to JavaScript if needed. Unit tests will remain separate from the main automation scripts. 
 
-- 17. Collaboration with DevSecOps
--- DevSecOps Issue #44 requests end-to-end integration testing using Playwright. Rao requested that either Oscar or Leif handle it (Leif is on vacation). Sharanya will ask the DevSecOps member to forward details to Oscar.
+17 Collaboration with DevSecOps
+- DevSecOps Issue #44 requests end-to-end integration testing using Playwright. Rao requested that either Oscar or Leif handle it (Leif is on vacation). Sharanya will ask the DevSecOps member to forward details to Oscar.
 
 ### Action Item: 
 
