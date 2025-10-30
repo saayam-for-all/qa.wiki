@@ -1,4 +1,4 @@
-# 🧪 QA Testing & Validation Dashboard
+# 🧪 QA Dashboard
 
 | Repository Name | Branch Name | QA Support | Test Coverage | Automation Status       | Internationalization Verified | Functional Validations | Open QA Bugs | Closed QA Bugs | Regression Status | QA POC  |
 |-----------------|-------------|------------|---------------|-------------------------|-------------------------------|-----------------------|--------------|----------------|------------------|---------|
