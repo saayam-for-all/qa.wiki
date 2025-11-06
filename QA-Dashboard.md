@@ -1,8 +1,8 @@
 # 🧪 QA Dashboard
 
-| Repository Name | Branch Name | QA Support | Test Coverage | Automation Status       | Internationalization Verified | Functional Validations | Open QA Bugs | Closed QA Bugs | Regression Status | QA POC  |
-|-----------------|-------------|------------|---------------|-------------------------|-------------------------------|-----------------------|--------------|----------------|------------------|---------|
-| webapp          | main        | ✅ Yes     | 60%           | ⏳ Playwright in Progress | ⏳ Chinese/Hindi/Spanish Testing | ✅ Forms & Flows Tested | 15           | 7              | ⚠️ Partial       | Rashmi  |
+| Use Case | Resource | Issue | Manual Testing Status| Automation Status       | Remarks |
+|----------|----------|-------|----------------------|-------------------------|---------|
+| Login | SriAbinay Kusuma | #41 | In Progress | Not Started | |
 | mobileapp       | main        | ❌ No      | ❌ Not Completed | ❌ None                | ❌ Not Started                | ⚠️ Basic UI Only      | 20           | 3              | ❌ Fail           | -       |
 | volunteer       | main        | ⚠️ Partial | -             | ❌ None                 | ❌ Not Started                | ⚠️ APIs Partially Tested | 5          | 2              | ⏳ In Progress   | Arjun   |
 | ai              | main        | ⚠️ Partial | -             | ❌ None                 | ❌ Not Started                | ⚠️ ML APIs Not Validated | 2          | 1              | ⏳ In Progress   | Divya   |
