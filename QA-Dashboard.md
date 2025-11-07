@@ -1,32 +1,32 @@
 # 🧪 QA Dashboard
+## 🧪 QA Dashboard
 
 | Use Case | Resource | Issue | Manual Testing Status | Automation Status | Remarks |
 |-----------|-----------|--------|------------------------|-------------------|----------|
-| Login | SriAbinay Kusuma | #41 | In Progress | Not Started | Not Started |
-| Sign up | Sai Divyasree | #44 | - | ❌ None | ❌ Not Started |
-| Donate | Mirza Abbas | #45 | - | ❌ None | ❌ Not Started |
-| Contact Us | SriAbinay Kusuma | - | - | ❌ None | ❌ Not Started |
-| Profile | Janhavi | #43 | - | ❌ None | ❌ Not Started |
-| Footer Hyperlinks | SriAbinay Kusuma | - | - | ❌ None | ❌ Not Started |
-| Create Help Request | Akhil Gundampalli Thirupalu | #48 | - | ❌ None | ❌ Not Started |
-| Become a Volunteer | Yashwanth | #46 | - | ❌ None | ❌ Not Started |
-| Notifications | Shriya Bhandekar | #47 | - | ❌ None | ❌ Not Started |
-| Home Page | Surya Teja Bodapati | #52 | - | ❌ None | ❌ Not Started |
-| Admin Dashboards | Thrilok Gopidinne | #49 | - | ❌ None | ❌ Not Started |
-| About Us | Shivam Dhir | #50 | - | ❌ None | ❌ Not Started |
-| Volunteer Services | Aravind Chitiprolu | #53 | - | ❌ None | ❌ Not Started |
-| Forgot Password | Utkarsha Gawade | #51 | - | ❌ None | ❌ Not Started |
-| Breadcrumbs UI | Dheeraj Atmakuri | #54 | - | ❌ None | ❌ Not Started |
-| Request Details | Harshitha Thokala, Nischala Kari | #55 | - | ❌ None | ❌ Not Started |
-| Request Details > Voluntary Organizations | Vishnu Kadiyala | #56 | - | ❌ None | ❌ Not Started |
+| Login | SriAbinay Kusuma | #41 | <span style="color:orange;">In Progress</span> | <span style="color:gray;">Not Started</span> | <span style="color:gray;">Not Started</span> |
+| Sign up | Sai Divyasree | #44 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Donate | Mirza Abbas | #45 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Contact Us | SriAbinay Kusuma | - | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Profile | Janhavi | #43 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Footer Hyperlinks | SriAbinay Kusuma | - | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Create Help Request | Akhil Gundampalli Thirupalu | #48 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Become a Volunteer | Yashwanth | #46 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Notifications | Shriya Bhandekar | #47 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Home Page | Surya Teja Bodapati | #52 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Admin Dashboards | Thrilok Gopidinne | #49 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| About Us | Shivam Dhir | #50 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Volunteer Services | Aravind Chitiprolu | #53 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Forgot Password | Utkarsha Gawade | #51 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Breadcrumbs UI | Dheeraj Atmakuri | #54 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Request Details | Harshitha Thokala, Nischala Kari | #55 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Request Details > Voluntary Organizations | Vishnu Kadiyala | #56 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 
+---
 
-## 🔑 Legend  
-
-- 🟢 Green = Ready / Stable  
-- 🟡 Yellow = Partial / Needs Work  
-- 🔴 Red = Blocked / High Risk  
-- ✅ Yes = Completed / Available  
-- ❌ No = Not Completed / Missing  
-- ⏳ In Progress = Work Ongoing  
-- ⚠️ Not Integrated / Partial = Setup pending or partially done  
+### 🔍 Legend
+| Symbol | Meaning | Color |
+|---------|----------|--------|
+| ✅ | Completed | <span style="color:green;">Green</span> |
+| ⚠️ | Partial | <span style="color:orange;">Orange</span> |
+| ❌ | Not Started / None / Not Completed | <span style="color:red;">Red</span> |
+| ⏳ | In Progress | <span style="color:gray;">Gray</span> |
