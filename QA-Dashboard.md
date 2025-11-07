@@ -25,7 +25,7 @@
 ### 🔍 Legend
 | Symbol | Meaning | Color |
 |---------|----------|--------|
-| ✅ | Completed | <span style="color:green;">Green</span> |
-| ⚠️ | Partial | <span style="color:orange;">Orange</span> |
-| ❌ | Not Started / None / Not Completed | <span style="color:red;">Red</span> |
-| ⏳ | In Progress | <span style="color:gray;">Gray</span> |
+| ✅ | Completed
+| ⚠️ | Partial
+| ❌ | Not Started / None / Not Completed
+| ⏳ | In Progress
