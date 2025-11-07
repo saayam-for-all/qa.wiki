@@ -23,8 +23,8 @@
 ---
 
 ### 🔍 Legend
-| Symbol | Meaning | Color |
-|---------|----------|--------|
+| Symbol | Meaning |
+|---------|----------|
 | ✅ | Completed
 | ⚠️ | Partial
 | ❌ | Not Started / None / Not Completed
