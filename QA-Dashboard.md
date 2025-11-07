@@ -1,5 +1,4 @@
 # 🧪 QA Dashboard
-## 🧪 QA Dashboard
 
 | Use Case | Resource | Issue | Manual Testing Status | Automation Status | Remarks |
 |-----------|-----------|--------|------------------------|-------------------|----------|
