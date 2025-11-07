@@ -1,15 +1,8 @@
 # 🧪 QA Dashboard
 
-## 🧪 QA Dashboard
-
 | Use Case | Resource | Issue | Manual Testing Status | Automation Status | Remarks |
 |-----------|-----------|--------|------------------------|-------------------|----------|
 | Login | SriAbinay Kusuma | #41 | In Progress | Not Started | Not Started |
-| mobileapp | main | ❌ No | ❌ Not Completed | ❌ None | ❌ Not Started |
-| volunteer | main | ⚠️ Partial | - | ❌ None | ❌ Not Started |
-| ai | main | ⚠️ Partial | - | ❌ None | ❌ Not Started |
-| ml | main | ❌ No | - | ❌ None | ❌ Not Started |
-| request | main | ❌ No | - | ❌ None | ❌ Not Started |
 | Sign up | Sai Divyasree | #44 | - | ❌ None | ❌ Not Started |
 | Donate | Mirza Abbas | #45 | - | ❌ None | ❌ Not Started |
 | Contact Us | SriAbinay Kusuma | - | - | ❌ None | ❌ Not Started |
