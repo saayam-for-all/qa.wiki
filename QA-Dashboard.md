@@ -11,7 +11,7 @@
 | Create Help Request | Akhil Thirupalu | #48 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Become a Volunteer | Yashwanth | #46 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Notifications | Shriya Bhandekar | #47 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
-| Home Page | Surya Teja Bodapati | #52 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Home Page | Surya Bodapati | #52 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Admin Dashboards | Thrilok Gopidinne | #49 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | About Us | Shivam Dhir | #50 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Volunteer Services | Aravind Chitiprolu | #53 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
