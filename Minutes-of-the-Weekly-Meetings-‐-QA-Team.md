@@ -35,7 +35,7 @@ Saumya Prasad,
 Thrilok Gopidinne,
 Divya,
 Trideep,
-Arvind
+Aravind Chitiprolu
 
 ## Topics Discussed
 - **Team Roles & Responsibilities:** QA testers to know assigned pages, ensure page headers, coordinate with PMs/UI team.  
