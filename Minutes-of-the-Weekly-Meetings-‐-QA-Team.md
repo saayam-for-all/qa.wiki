@@ -42,7 +42,7 @@ Arvind
 - **Web vs Mobile Testing:** Differences between web and mobile apps, test both for compatibility, mobile browser testing demonstrated.  
 - **Internationalization & Localization (i18n & l10n):** Test across all supported languages, use Google Translate & keyword mapping, file bugs for English text in non-English pages.  
 - **Testing Methodologies & Best Practices:** Create test specifications, understand tech stack, ensure thorough, confident testing.  
-- **Achievements, Priorities & Challenges:** Saranya updated 1.2 page, Divya working on Playwright tests; priorities in web/mobile and i18n/l10n testing; challenges with knowledge gaps and untranslated strings.  
+- **Achievements, Priorities & Challenges:** Sharanya updated 1.2 page, Divya working on Playwright tests; priorities in web/mobile and i18n/l10n testing; challenges with knowledge gaps and untranslated strings.  
 - **Collaboration Needs:** Coordinate with PMs for requirements and UI team for page headers/translations.  
 - **Open Questions:** Developing full test specs for each page; approach for testing all 12 supported languages.  
 
