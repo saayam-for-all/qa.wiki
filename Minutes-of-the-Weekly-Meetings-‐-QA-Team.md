@@ -20,7 +20,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 <details>
 
-<summary> Meeting -11/07/2025 </summary>
+<summary> Meeting - 11/07/2025 </summary>
 
 ### Date & Time:
 - 11/07/2025 | 11:30AM PST
