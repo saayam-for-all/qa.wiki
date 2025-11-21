@@ -5,7 +5,7 @@
 | Login | SriAbinay Kusuma | #41 | <span style="color:orange;">In Progress</span> | <span style="color:gray;">Not Started</span> | <span style="color:gray;">Not Started</span> |
 | Sign up | Sai Divyasree | #44 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Donate | Mirza Abbas | #45 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
-| Contact Us | SriAbinay Kusuma | - | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
+| Contact Us | Abinay Kusuma | - | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Profile | Janhavi | #43 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Footer Hyperlinks | SriAbinay Kusuma | - | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
 | Create Help Request | Akhil Gundampalli Thirupalu | #48 | - | <span style="color:red;">❌ None</span> | <span style="color:red;">❌ Not Started</span> |
