@@ -29,56 +29,22 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 Rao, Sharanya
 
 ### Attendees:
-Abhinay Kusuma
 
-Saumya Prasad
-
-Thrilok
-
-Divya
-
-Trideep
-
+Abhinay Kusuma,
+Saumya Prasad,
+Thrilok Gopidinne,
+Divya,
+Trideep,
 Arvind
 
-## 1. Introductions & Setup
-- Emphasis on strict QA processes to prevent application issues.
-- Profile updates: Abhi → Abhinay.
-- Vijay Kotian introduced (will not continue).
-- Saranya praised for updating the 1.2 page.
-
-## 2. Team Roles & Responsibilities
-- QA testers must know assigned dashboard pages and responsibilities.
-- Importance of page headers on all pages; missing headers → file bug.
-- Coordination with Product Managers (PMs) and UI team required for requirements and translations.
-
-## 3. Testing Web vs Mobile Applications
-- Web apps accessed via browser; mobile apps require download/install.
-- Both versions must be tested for compatibility & functionality.
-- Rao demonstrated mobile browser testing.
-
-## 4. Internationalization & Localization (i18n & l10n)
-- Test applications across all supported languages.
-- Use Google Translate & keyword mapping for testing.
-- English text in non-English pages → file bug.
-
-## 5. Testing Methodologies & Best Practices
-- Create test specifications based on requirement specifications.
-- QA testers to understand the technology stack & ask questions if unsure.
-- Emphasis on confidence and thorough testing.
-
-## 6. Achievements, Priorities & Challenges
-- **Achievements:** Saranya updated 1.2 page; Divya working on Playwright tests.
-- **Priorities:** Testing web/mobile apps, i18n/l10n, QA processes.
-- **Challenges:** Unfamiliarity with i18n/l10n, untranslated strings, web vs mobile knowledge gaps.
-
-## 7. Collaboration Needs
-- QA engineers to coordinate with PMs for requirements.
-- Work with UI team for page headers and translations.
-
-## 8. Open Questions
-- Developing comprehensive test specifications for each page.
-- Testing approach for all 12 supported languages.
+## Topics Discussed
+- **Team Roles & Responsibilities:** QA testers to know assigned pages, ensure page headers, coordinate with PMs/UI team.  
+- **Web vs Mobile Testing:** Differences between web and mobile apps, test both for compatibility, mobile browser testing demonstrated.  
+- **Internationalization & Localization (i18n & l10n):** Test across all supported languages, use Google Translate & keyword mapping, file bugs for English text in non-English pages.  
+- **Testing Methodologies & Best Practices:** Create test specifications, understand tech stack, ensure thorough, confident testing.  
+- **Achievements, Priorities & Challenges:** Saranya updated 1.2 page, Divya working on Playwright tests; priorities in web/mobile and i18n/l10n testing; challenges with knowledge gaps and untranslated strings.  
+- **Collaboration Needs:** Coordinate with PMs for requirements and UI team for page headers/translations.  
+- **Open Questions:** Developing full test specs for each page; approach for testing all 12 supported languages.  
 
 ### Action Items
 
