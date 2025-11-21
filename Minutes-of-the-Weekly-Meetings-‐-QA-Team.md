@@ -17,6 +17,21 @@ Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
+
+<details>
+
+<summary> Meeting -11/07/2025 </summary>
+
+### Date & Time:
+- 11/07/2025 | 11:30AM PST
+
+### Meeting Lead:
+Rao, Sharanya
+
+### Attendees:
+
+</details>
+
 <details>
 
 <summary>Meeting -10/17/2025</summary>
