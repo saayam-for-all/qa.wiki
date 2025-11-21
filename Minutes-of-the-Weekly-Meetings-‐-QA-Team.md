@@ -36,8 +36,6 @@ Divya
 Trideep
 Arvind
 
-# QA Team Meeting – Topics Discussed
-
 ## 1. Introductions & Setup
 - Emphasis on strict QA processes to prevent application issues.
 - Profile updates: Abhi → Abhinay.
