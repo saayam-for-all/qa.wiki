@@ -30,10 +30,15 @@ Rao, Sharanya
 
 ### Attendees:
 Abhinay Kusuma
+
 Saumya Prasad
+
 Thrilok
+
 Divya
+
 Trideep
+
 Arvind
 
 ## 1. Introductions & Setup
