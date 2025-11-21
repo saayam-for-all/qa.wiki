@@ -84,8 +84,6 @@ Arvind
 5. Team to learn about internationalization (i18n) and localization (l10n) concepts and apply them during testing.
 6. Trideep to file a bug report for dashboards missing page titles.
 
-***
-
 </details>
 
 ---
