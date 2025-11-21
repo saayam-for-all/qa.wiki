@@ -29,6 +29,64 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 Rao, Sharanya
 
 ### Attendees:
+Abhinay Kusuma
+Saumya Prasad
+Thrilok
+Divya
+Trideep
+Arvind
+
+# QA Team Meeting – Topics Discussed
+
+## 1. Introductions & Setup
+- Emphasis on strict QA processes to prevent application issues.
+- Profile updates: Abhi → Abhinay.
+- Vijay Kotian introduced (will not continue).
+- Saranya praised for updating the 1.2 page.
+
+## 2. Team Roles & Responsibilities
+- QA testers must know assigned dashboard pages and responsibilities.
+- Importance of page headers on all pages; missing headers → file bug.
+- Coordination with Product Managers (PMs) and UI team required for requirements and translations.
+
+## 3. Testing Web vs Mobile Applications
+- Web apps accessed via browser; mobile apps require download/install.
+- Both versions must be tested for compatibility & functionality.
+- Rao demonstrated mobile browser testing.
+
+## 4. Internationalization & Localization (i18n & l10n)
+- Test applications across all supported languages.
+- Use Google Translate & keyword mapping for testing.
+- English text in non-English pages → file bug.
+
+## 5. Testing Methodologies & Best Practices
+- Create test specifications based on requirement specifications.
+- QA testers to understand the technology stack & ask questions if unsure.
+- Emphasis on confidence and thorough testing.
+
+## 6. Achievements, Priorities & Challenges
+- **Achievements:** Saranya updated 1.2 page; Divya working on Playwright tests.
+- **Priorities:** Testing web/mobile apps, i18n/l10n, QA processes.
+- **Challenges:** Unfamiliarity with i18n/l10n, untranslated strings, web vs mobile knowledge gaps.
+
+## 7. Collaboration Needs
+- QA engineers to coordinate with PMs for requirements.
+- Work with UI team for page headers and translations.
+
+## 8. Open Questions
+- Developing comprehensive test specifications for each page.
+- Testing approach for all 12 supported languages.
+
+### Action Items
+
+1. Divya to continue integrating end-to-end tests with Playwright, focusing on the sign-up page.
+2. Rao to share the definition and differences between web apps and mobile apps with the QA group.
+3. Sharanya to ensure all team members know their assigned dashboard pages and responsibilities.
+4. Arvind to be assigned to test Admin and Super Admin dashboards, with guidance from Trideep.
+5. Team to learn about internationalization (i18n) and localization (l10n) concepts and apply them during testing.
+6. Trideep to file a bug report for dashboards missing page titles.
+
+***
 
 </details>
 
