@@ -28,7 +28,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 ### Meeting Lead:
 Rao, Sharanya
 
-###Attendees:
+### Attendees:
 
 ## Topics Discussed 
 
