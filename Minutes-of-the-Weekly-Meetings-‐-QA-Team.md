@@ -20,6 +20,26 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 <details>
 
+<summary> Meeting - 11/20/2025 </summary>
+
+### Date & Time:
+- 11/20/2025 | 11:30AM PST
+
+### Meeting Lead:
+Rao, Sharanya
+
+###Attendees:
+
+## Topics Discussed 
+
+### Action Items
+
+</details>
+
+---
+
+<details>
+
 <summary> Meeting - 11/07/2025 </summary>
 
 ### Date & Time:
@@ -41,9 +61,6 @@ Aravind Chitiprolu
 
 ### 1. Introductions & Setup
 - Emphasis on strict QA processes to prevent issues.  
-- Profile updates: Abhi → Abhinay.  
-- Vijay Kotian introduced (will not continue).  
-- Saranya praised for updating the 1.2 page.  
 
 ### 2. Team Roles & Responsibilities
 - QA testers must know assigned dashboard pages and responsibilities.  
@@ -72,7 +89,7 @@ Aravind Chitiprolu
 - Emphasis on confidence and thorough testing.  
 
 ### 7. Achievements & Priorities
-- Saranya updated 1.2 page; Divya working on Playwright tests.  
+- Sharanya updated 1.2 MVP page; Divya working on Playwright tests.  
 - Priorities: testing web/mobile apps, i18n/l10n, proper QA processes.  
 
 ### 8. Challenges & Collaboration
@@ -91,7 +108,7 @@ Aravind Chitiprolu
 3. Sharanya to ensure all team members know their assigned dashboard pages and responsibilities.
 4. Arvind to be assigned to test Admin and Super Admin dashboards, with guidance from Trideep.
 5. Team to learn about internationalization (i18n) and localization (l10n) concepts and apply them during testing.
-6. Trideep to file a bug report for dashboards missing page titles.
+6. Thrilok to file a bug report for dashboards missing page titles.
 
 </details>
 
