@@ -30,9 +30,9 @@ Rao, Sharanya
 
 ### Attendees:
 
-### Topics Discussed 
+### Topics Discussed: 
 
-### Action Items
+### Action Items:
 
 </details>
 
