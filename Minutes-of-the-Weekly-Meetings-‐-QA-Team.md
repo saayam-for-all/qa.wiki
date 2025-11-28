@@ -30,6 +30,14 @@ Rao, Sharanya
 
 ### Attendees:
 
+Saumya Prasad,
+Thrilok Gopidinne, 
+Mayur Jain, 
+Abhi Kusuma, 
+Pasi Suryahasini, 
+Jaspreet Singh, 
+Aravind Chittiprolu 
+
 ### Topics Discussed: 
 
 ### Action Items:
