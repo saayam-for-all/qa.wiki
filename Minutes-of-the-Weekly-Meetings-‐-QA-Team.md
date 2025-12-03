@@ -123,7 +123,7 @@ Rao, Sharanya
 - Run tests periodically to detect issues early.
 - Ensure consistency with US English labels during testing.
 
-Priority field updated to include 4 values: Low, Medium, High, Critical (instead of previous 3)
+Priority field update to include 4 values: Low, Medium, High, Critical (instead of previous 3)
 
 </details>
 
