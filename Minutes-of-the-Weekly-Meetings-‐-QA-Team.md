@@ -33,7 +33,7 @@ Rao, Sharanya
 - Saumya Prasad
 - Thrilok Gopidinne
 - Mayur Jain
-- Abhi Kusuma 
+- Abhinay Kusuma 
 - Pasi Suryahasini
 - Jaspreet Singh 
 - Aravind Chittiprolu 
@@ -70,15 +70,13 @@ Rao, Sharanya
 
 ### 5. Filter Logic & UI Enhancements
 
-New logic for table columns:
+- New logic for table columns:
 
-Single filter selection → hide entire redundant column, show numeric badge.
+* Single filter selection → hide entire redundant column, show numeric badge.
+* Multiple selections → display full column.
 
-Multiple selections → display full column.
-
-Enum values (status, priority, categories) must match backend definitions.
-
-Tests must always use US English labels to avoid localization issues.
+- Enum values (status, priority, categories) must match backend definitions.
+- Tests must always use US English labels to avoid localization issues.
 
 ### 6. Synthetic Testing Framework
 
@@ -123,12 +121,11 @@ Rao, Sharanya
 
 ### Attendees:
 
-Abhinay Kusuma,
-Saumya Prasad,
-Thrilok Gopidinne,
-Divya,
-Trideep,
-Aravind Chitiprolu
+- Abhinay Kusuma
+- Saumya Prasad
+- Thrilok Gopidinne
+- Divya
+- Aravind Chitiprolu
 
 ## Topics Discussed
 
