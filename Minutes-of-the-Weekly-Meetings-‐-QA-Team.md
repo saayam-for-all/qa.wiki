@@ -123,7 +123,10 @@ Rao, Sharanya
 - Run tests periodically to detect issues early.
 - Ensure consistency with US English labels during testing.
 
-Priority field update to include 4 values: Low, Medium, High, Critical (instead of previous 3)
+
+- Priority field update to include 4 values: Low, Medium, High, Critical (instead of previous 3)
+- Sharanya to take ownership of all synthetic test cases and ensure they run periodically on EC2.
+- Validate synthetic test workflows including form submission and email verification.
 
 </details>
 
