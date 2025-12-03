@@ -123,6 +123,10 @@ Rao, Sharanya
 - Run tests periodically to detect issues early.
 - Ensure consistency with US English labels during testing.
 
+### All Participants
+
+- Use GitHub tasks for coordination.
+- Monitor notifications and ensure alignment on assigned tasks.
 
 - Priority field update to include 4 values: Low, Medium, High, Critical (instead of previous 3)
 - Sharanya to take ownership of all synthetic test cases and ensure they run periodically on EC2.
