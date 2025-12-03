@@ -103,9 +103,27 @@ Rao, Sharanya
 - Use WhatsApp for quick clarification and issue escalation
 - Maintain open channels for faster sync between team members
 
-### Action Items:
+## Action Items:
 
+### Sriabhinay Kusuma
 
+- Contact Varun Prakash for clarity on Issue #57 (E2E test flow + S3 upload).
+- Ensure team code changes do not break CI before pushing.
+- Review teammates’ code prior to PR submissions.
+
+### Thrilok Gopidinne
+
+- Fix Firefox timeout issues in Playwright test scripts.
+- Coordinate with Sriabhinay for review and CI validation.
+- Push dashboard scripts only after verifying CI stability.
+
+### QA Group
+
+- Write and maintain synthetic test scripts for critical workflows.
+- Run tests periodically to detect issues early.
+- Ensure consistency with US English labels during testing.
+
+Priority field updated to include 4 values: Low, Medium, High, Critical (instead of previous 3)
 
 </details>
 
