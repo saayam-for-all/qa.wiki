@@ -83,18 +83,18 @@ Rao, Sharanya
 - Synthetic tests simulate real user actions (form submissions, email checks, success messages).
 - Must run periodically on EC2 (every 30 minutes) for the 'Contact Us' Page
 - Aim is to detect issues before end users encounter them.
-- QA team retains full ownership of synthetic tests.
+- QA team retains full ownership of synthetic tests - Writing Tests, Maintaining Scripts, Monitoring periodic executions
 
-### 7. DevSecOps Issue #57 — E2E Integration Testing
+### 7. DevSecOps Issue #57 - E2E Integration Testing
 
 - Issue relates to Playwright-based E2E testing and uploading reports to S3.
-- Missing clarity on S3 workflow — requires coordination with issue creator.
+- Missing clarity on S3 workflow - requires coordination with issue creator.
 - Importance of understanding report storage and pipeline requirements.
 
 ### 8. CI/CD Stability & Code Push Best Practices
 
 - All code must pass local Playwright tests before pushing.
-- PR creation automatically triggers CI — prevent failures.
+- PR creation automatically triggers CI - prevent failures.
 - Firefox timeout issues identified and pending fixes.
 - Push scripts to QA repo only after verifying CI stability.
 
