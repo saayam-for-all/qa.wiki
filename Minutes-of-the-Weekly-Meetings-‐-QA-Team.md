@@ -72,8 +72,8 @@ Rao, Sharanya
 
 - New logic for table columns:
 
-* Single filter selection → hide entire redundant column, show numeric badge.
-* Multiple selections → display full column.
+1. Single filter selection → hide entire redundant column, show numeric badge.
+2. Multiple selections → display full column.
 
 - Enum values (status, priority, categories) must match backend definitions.
 - Tests must always use US English labels to avoid localization issues.
@@ -104,6 +104,8 @@ Rao, Sharanya
 - Maintain open channels for faster sync between team members
 
 ### Action Items:
+
+
 
 </details>
 
