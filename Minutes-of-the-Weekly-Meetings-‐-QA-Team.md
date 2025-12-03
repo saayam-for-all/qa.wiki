@@ -81,7 +81,7 @@ Rao, Sharanya
 ### 6. Synthetic Testing Framework
 
 - Synthetic tests simulate real user actions (form submissions, email checks, success messages).
-- Must run periodically on EC2 (every 30 minutes).
+- Must run periodically on EC2 (every 30 minutes) for the 'Contact Us' Page
 - Aim is to detect issues before end users encounter them.
 - QA team retains full ownership of synthetic tests.
 
