@@ -30,15 +30,80 @@ Rao, Sharanya
 
 ### Attendees:
 
-Saumya Prasad,
-Thrilok Gopidinne, 
-Mayur Jain, 
-Abhi Kusuma, 
-Pasi Suryahasini, 
-Jaspreet Singh, 
-Aravind Chittiprolu 
+- Saumya Prasad
+- Thrilok Gopidinne
+- Mayur Jain
+- Abhi Kusuma 
+- Pasi Suryahasini
+- Jaspreet Singh 
+- Aravind Chittiprolu 
 
-### Topics Discussed: 
+## Topics Discussed: 
+
+### 1. Dashboard Development & Role-Based Access
+- Creation of five dashboards: Super Admin, Admin, Store (STO), Volunteer, Beneficiary.
+- Each dashboard aligns with specific roles (PM, BA, UX/UI, QA, Backend, DB).
+- GitHub tasks with automatic notifications will manage collaboration and progress tracking.
+- Dashboards will display ETAs and real-time task statuses for MVP 1.0.
+
+### 2. Help Request Functionality (Self vs Other Person)
+
+- Users can submit help requests for themselves or for another person.
+- “Other person” submissions create a separate beneficiary entity.
+- All such requests appear under “Others Requests” in dashboards.
+
+### 3. Volunteer Management Workflow
+
+- Two volunteer roles:
+
+1. Lead Volunteer (manages request)
+2. Helping Volunteer (recruited for support)
+
+- Volunteer Dashboard will support filters to distinguish these roles.
+- Teams discussed volunteer recruitment and request management flows.
+
+### 4. Role Hierarchy & Access Permissions
+
+- Strict access levels: Beneficiary → Volunteer → Steward → Admin → Super Admin.
+- External roles get limited access; internal roles see system analytics and infrastructure health.
+- Ensures security while enabling appropriate workflow visibility.
+
+### 5. Filter Logic & UI Enhancements
+
+New logic for table columns:
+
+Single filter selection → hide entire redundant column, show numeric badge.
+
+Multiple selections → display full column.
+
+Enum values (status, priority, categories) must match backend definitions.
+
+Tests must always use US English labels to avoid localization issues.
+
+### 6. Synthetic Testing Framework
+
+- Synthetic tests simulate real user actions (form submissions, email checks, success messages).
+- Must run periodically on EC2 (every 30 minutes).
+- Aim is to detect issues before end users encounter them.
+- QA team retains full ownership of synthetic tests.
+
+### 7. DevSecOps Issue #57 — E2E Integration Testing
+
+- Issue relates to Playwright-based E2E testing and uploading reports to S3.
+- Missing clarity on S3 workflow — requires coordination with issue creator.
+- Importance of understanding report storage and pipeline requirements.
+
+### 8. CI/CD Stability & Code Push Best Practices
+
+- All code must pass local Playwright tests before pushing.
+- PR creation automatically triggers CI — prevent failures.
+- Firefox timeout issues identified and pending fixes.
+- Push scripts to QA repo only after verifying CI stability.
+
+### 9. Communication Protocol
+
+- Use WhatsApp for quick clarification and issue escalation
+- Maintain open channels for faster sync between team members
 
 ### Action Items:
 
