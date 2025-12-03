@@ -124,7 +124,7 @@ Rao, Sharanya
 - Abhinay Kusuma
 - Saumya Prasad
 - Thrilok Gopidinne
-- Divya
+- Sai Divya
 - Aravind Chitiprolu
 
 ## Topics Discussed
