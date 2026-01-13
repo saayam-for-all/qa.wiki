@@ -182,20 +182,18 @@ Sharanya
 
 * Pick at least one feature from the 1.0 MVP table and assign yourself as Project Manager for that feature
 * Review the GitHub issue for the assigned feature
-* Initiate communication with all members involved in the feature, either via GitHub comments or WhatsApp group → Ongoing
-* Collect ETAs from BAs, UX/UI, QA, and developers and update the MVP table accordingly → ASAP
+* Initiate communication with all members involved in the feature, either via GitHub comments or WhatsApp group
+* Collect ETAs from BAs, UX/UI, QA, and developers and update the MVP table accordingly
 * Lead weekly QA meetings when Sharanya is absent and ensure meeting notes are taken → Every Friday
-* Assist new joiners with setup, beginner tasks, and onboarding guidance → Ongoing
-* Follow up with members who are inactive or not updating GitHub issues and clean up the team table if required → Ongoing / ASAP
-* Track progress on GitHub issues and update the dashboard → Ongoing
+* Assist new joiners with setup, beginner tasks, and onboarding guidance
+* Follow up with members who are inactive or not updating GitHub issues and clean up the team table if required
+* Track progress on GitHub issues and update the dashboard
 
 ### Sriabhinay Kusuma:
 
-* Co-lead weekly meetings when Sharanya is absent → Every Friday
-* Take meeting notes and ensure progress follow-ups → Every Friday
-* Assist new joiners with setup, beginner tasks, and guidance → Ongoing
-* Monitor attendance and timesheet compliance for QA team → Ongoing
-* Track progress on GitHub issues and update dashboard → Ongoing
+* Assist new joiners with setup, beginner tasks, and guidance
+* Monitor attendance and timesheet compliance for QA team
+* Track progress on GitHub issues and update dashboard
 
 ### Sharanya MS:
 
