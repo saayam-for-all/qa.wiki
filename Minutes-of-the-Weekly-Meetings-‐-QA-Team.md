@@ -136,6 +136,13 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 ---
 <details>
 
+<summary> Meeting - 12/05/2025 </summary>
+
+</details>
+
+---
+<details>
+
 <summary> Meeting - 11/20/2025 </summary>
 
 ### Date & Time:
