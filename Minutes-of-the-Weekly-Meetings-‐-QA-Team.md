@@ -138,6 +138,45 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 <summary> Meeting - 12/05/2025 </summary>
 
+### Date & Time: 12/05/2025 11:30 AM PST
+
+### Meeting Lead:
+
+Sharanya
+
+### Attendees:
+
+- Saumya Prasad
+- Sriabhinay Kusuma
+- Sury Hasini Pasi
+- Leif Gaebler
+
+## Topics Discussed:
+
+* Signup issue and identifying the point of contact.
+* QA automation using Playwright for frontend end-to-end testing.
+* GitHub repo structure: QA repo as main working branch and E2E Playwright suite branch.
+* Leif Gaebler’s update on code coverage tasks in Web App repo:
+-- Merging four months of changes.
+-- Setting up automated code coverage reports.
+-- Future implementation in other repos.
+
+* Team coordination, attendance, and timesheet compliance.
+* Importance of taking meeting notes and ensuring follow-ups.
+* 1.0 MVP feature ownership and Project Management responsibilities:
+* Each team member must pick at least one feature from the 1.0 MVP table.
+* Assign themselves as Project Manager for that feature.
+* Coordinate with BAs, UX/UI, QA, and developers to gather updates and ETAs.
+* Onboarding new members:
+* Guide new joiners with beginner tasks and setup.
+* Connect them to senior members (e.g., Sai Divya) for assistance.
+* Cleaning up inactive members:
+* Identify those not attending meetings or updating GitHub issues.
+* Maintain timesheet compliance.
+* Communication channels:
+* GitHub issue comments (preferred).
+* Optional WhatsApp groups for collaboration.
+
 </details>
 
 ---
