@@ -157,25 +157,63 @@ Sharanya
 * QA automation using Playwright for frontend end-to-end testing.
 * GitHub repo structure: QA repo as main working branch and E2E Playwright suite branch.
 * Leif Gaebler’s update on code coverage tasks in Web App repo:
--- Merging four months of changes.
--- Setting up automated code coverage reports.
--- Future implementation in other repos.
-
+  - Merging four months of changes.
+  - Setting up automated code coverage reports.
+  - Future implementation in other repos.
 * Team coordination, attendance, and timesheet compliance.
 * Importance of taking meeting notes and ensuring follow-ups.
 * 1.0 MVP feature ownership and Project Management responsibilities:
-* Each team member must pick at least one feature from the 1.0 MVP table.
-* Assign themselves as Project Manager for that feature.
-* Coordinate with BAs, UX/UI, QA, and developers to gather updates and ETAs.
+  - Each team member must pick at least one feature from the 1.0 MVP table.
+  - Assign themselves as Project Manager for that feature.
+  - Coordinate with BAs, UX/UI, QA, and developers to gather updates and ETAs.
 * Onboarding new members:
-* Guide new joiners with beginner tasks and setup.
-* Connect them to senior members (e.g., Sai Divya) for assistance.
+  - Guide new joiners with beginner tasks and setup.
+  - Connect them to senior members (e.g., Sai Divya) for assistance.
 * Cleaning up inactive members:
-* Identify those not attending meetings or updating GitHub issues.
-* Maintain timesheet compliance.
+  - Identify those not attending meetings or updating GitHub issues.
+  -  Maintain timesheet compliance.
 * Communication channels:
-* GitHub issue comments (preferred).
-* Optional WhatsApp groups for collaboration.
+  - GitHub issue comments (preferred).
+  - Optional WhatsApp groups for collaboration.
+
+## Action Items
+
+### Saumya Prasad:
+
+* Pick at least one feature from the 1.0 MVP table and assign yourself as Project Manager for that feature
+* Review the GitHub issue for the assigned feature
+* Initiate communication with all members involved in the feature, either via GitHub comments or WhatsApp group → Ongoing
+* Collect ETAs from BAs, UX/UI, QA, and developers and update the MVP table accordingly → ASAP
+* Lead weekly QA meetings when Sharanya is absent and ensure meeting notes are taken → Every Friday
+* Assist new joiners with setup, beginner tasks, and onboarding guidance → Ongoing
+* Follow up with members who are inactive or not updating GitHub issues and clean up the team table if required → Ongoing / ASAP
+* Track progress on GitHub issues and update the dashboard → Ongoing
+
+### Sriabhinay Kusuma:
+
+* Co-lead weekly meetings when Sharanya is absent → Every Friday
+* Take meeting notes and ensure progress follow-ups → Every Friday
+* Assist new joiners with setup, beginner tasks, and guidance → Ongoing
+* Monitor attendance and timesheet compliance for QA team → Ongoing
+* Track progress on GitHub issues and update dashboard → Ongoing
+
+### Sharanya MS:
+
+* Oversee DevSecOps and PM responsibilities
+* Provide guidance to Saumya and Sriabhinay on meeting management, MVP feature coordination, and team follow-ups
+
+### Leif Gaebler:
+
+* Merge four months of changes in Web App repo → Next week
+* Set up and finalize automated code coverage reports in Web App repo → Next week
+* Expand code coverage reports to other repos after trial run → Ongoing
+* Collaborate with QA team as required → Ongoing
+
+### Team (QA members / other contributors):
+* PR approvals to go to Abhinay → Ongoing
+* Minor setup issues → refer to Sai Divya → Ongoing
+* Ensure GitHub issue updates, attendance, and task progress → Ongoing
+
 
 </details>
 
