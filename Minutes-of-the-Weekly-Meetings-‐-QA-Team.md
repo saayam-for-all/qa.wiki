@@ -29,7 +29,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 ---
 <details>
 
-<summary> Meeting – 12/19/2025 </summary>
+<summary> Meeting – 01/16/2026 </summary>
 
 ## Date & Time
 - 01/16/2026 | 11:30 AM PST
