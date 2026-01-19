@@ -57,7 +57,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
-### 2. Issue #53 Login Page – (Volunteer Flow)
+### 2. Issue #53 Login Page – (Profile Page)
 - Originally assigned to **Yashwanth Tanguturi**.
 - Collaboration involved **Subramaniyam (BA Team)**.
 - Tracker updated to reflect changes.
