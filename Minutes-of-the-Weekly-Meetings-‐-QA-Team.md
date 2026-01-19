@@ -25,6 +25,122 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
+
+---
+<details>
+
+<summary> Meeting – 12/19/2025 </summary>
+
+## Date & Time
+- 01/16/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Mayur
+
+## Attendees
+- Thrilok Gopidinne  
+- Leif Gaebler  
+- Mugdha Joshi  
+- Deepak
+- Vyashnavi
+---
+
+## Topics Discussed
+
+### 1. Dashboard Development & Role-Based Access
+- Dashboards under development: **Super Admin, Admin** by Thrilok.
+- Ownership updates:
+  - **Super Admin & Admin Dashboards** – handled by **Thrilok**.
+  - **Store (STO), Volunteer, Beneficiary Dashboards** – transitioned to **Pasi Suryahasini**.
+- GitHub tasks are used for tracking progress with automatic notifications.
+- Dashboards will display ETAs and real-time status for MVP 1.0.
+
+---
+
+### 2. Issue #53 Login Page – (Volunteer Flow)
+- Originally assigned to **Yashwanth Tanguturi**.
+- Collaboration involved **Subramaniyam (BA Team)**.
+- Ownership updated:
+  - **Siddi Patil** removed from assignment.
+  - **Mayur Jain** assigned as the new owner.
+- Tracker updated to reflect changes.
+
+---
+### 2. Issue #31 – Identification Step (Volunteer Flow)
+- Originally assigned to **Yashwanth Tanguturi**.
+- Collaboration involved **Subramaniyam (BA Team)**.
+- Ownership updated:
+  - **Siddi Patil** removed from assignment.
+  - **Mayur Jain** assigned as the new owner.
+- Tracker updated to reflect changes.
+
+---
+
+### 3. QA Training & Automation Progress
+- **Mugdha Joshi** completed QA environment setup.
+- Reviewed available documentation and setup procedures.
+- Currently learning automation tools including **Cypress** and **Selenium**.
+- Additional time required for environment stabilization.
+
+---
+
+### 4. Dashboard Timeline & Holiday Schedule
+- Super Admin dashboard target timeline: **January 5th**.
+- Organization on holiday break for the next two weeks.
+- Team members may continue work voluntarily.
+- Regular work resumes starting **January 5th**.
+
+---
+
+### 5. Development & Backend Updates
+- **Leif** confirmed backend updates are nearing completion.
+- Previously removed mock data has been restored.
+- Backend request-handling changes are close to finalization.
+
+---
+
+### 6. QA & Status Updates
+- **Sharanya** shared team updates:
+  - **Yashwanth** posted progress updates.
+  - **Mirza** shared updates via direct message.
+  - **Shreya** raised a PR.
+  - Awaiting update from **Abhinay**.
+
+---
+
+### 7. Automation Update – Volunteer Flow
+- **Yashwanth Tanguturi** completed end-to-end Playwright automation for the Volunteer flow.
+- GitHub repository updated with execution reports.
+- Plans to expand automation coverage to additional scenarios.
+
+---
+
+## Action Items
+
+### Mayur Jain
+- Own Issue #31 (Identification step).
+- Coordinate with QA and BA teams to complete remaining tasks.
+
+### Mugdha Joshi
+- Continue automation learning and environment setup.
+- Begin contributing to automation scripts.
+
+### Thrilok
+- Continue development of the Super Admin dashboard.
+- Align delivery timeline with January 5th target.
+
+### Sharanya
+- Track overall progress and follow up with contributors.
+- Monitor pending updates from Abhinay and others.
+
+### All Team Members
+- Use GitHub issues and comments for coordination.
+- Collaborate during the holiday window as availability permits.
+- Prepare to resume full development pace starting January 5th.
+
+</details>
+
+
 ---
 <details>
 
