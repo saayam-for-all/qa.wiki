@@ -60,13 +60,10 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 ### 2. Issue #53 Login Page – (Volunteer Flow)
 - Originally assigned to **Yashwanth Tanguturi**.
 - Collaboration involved **Subramaniyam (BA Team)**.
-- Ownership updated:
-  - **Siddi Patil** removed from assignment.
-  - **Mayur Jain** assigned as the new owner.
 - Tracker updated to reflect changes.
 
 ---
-### 2. Issue #31 – Identification Step (Volunteer Flow)
+### 3. Issue #31 – Identification Step (Volunteer Flow)
 - Originally assigned to **Yashwanth Tanguturi**.
 - Collaboration involved **Subramaniyam (BA Team)**.
 - Ownership updated:
@@ -76,19 +73,11 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
-### 3. QA Training & Automation Progress
+### 4. QA Training & Automation Progress
 - **Mugdha Joshi** completed QA environment setup.
 - Reviewed available documentation and setup procedures.
 - Currently learning automation tools including **Cypress** and **Selenium**.
 - Additional time required for environment stabilization.
-
----
-
-### 4. Dashboard Timeline & Holiday Schedule
-- Super Admin dashboard target timeline: **January 5th**.
-- Organization on holiday break for the next two weeks.
-- Team members may continue work voluntarily.
-- Regular work resumes starting **January 5th**.
 
 ---
 
