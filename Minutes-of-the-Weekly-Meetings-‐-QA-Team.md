@@ -28,6 +28,32 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary> Meeting – 03/06/2026 </summary>
+
+## Date & Time
+- 03/06/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Ashmitha
+
+## Attendees
+- Thrilok Gopidinne  
+- Mugdha Joshi  
+- Vyashnavi
+- Arvind
+
+##Topics Discussed & Action Items
+
+### 1. Playwright E2E tests - Admin Dashboard functionality #49
+- Completed Automating Scripts by Thrilok and Arvind
+- Needs to be approved
+
+### 2. Playwright E2E tests - Profile functionality #43
+- Facing Https403 error
+- Dev team needs to resolve and can be retested. 
+
+### Playwright E2E tests - Request Details > Voluntary Organizations functionality #56
+- The task has been completed by Vyashnavi
 
 <summary> Meeting – 01/16/2026 </summary>
 
