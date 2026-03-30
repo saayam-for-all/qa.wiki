@@ -28,6 +28,21 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary> Meeting – 03/20/2026 </summary>
+
+## Date & Time
+- 03/20/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Ashmitha
+
+## Topics Discussed & Action Items
+- Abhi is leaving the Org, Mugdha will be the new team lead. 
+- Discussed roles and responsibilities.
+- Git access should be given to new team members
+- Tasks should be assigned to existing team members. 
+
+<details>
 <summary> Meeting – 03/06/2026 </summary>
 
 ## Date & Time
@@ -42,7 +57,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 - Vyashnavi
 - Arvind
 
-##Topics Discussed & Action Items
+## Topics Discussed & Action Items
 
 ### 1. Playwright E2E tests - Admin Dashboard functionality #49
 - Completed Automating Scripts by Thrilok and Arvind
