@@ -44,16 +44,16 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ## Topics Discussed
 
-**Request Details ->Volunteers#66**
--Vyshnavi has connected with the BA team and is currently analyzing the issue in detail. Further updates will be shared once the analysis is completed.
+1. **Request Details ->Volunteers#66**
+- Vyshnavi has connected with the BA team and is currently analyzing the issue in detail. Further updates will be shared once the analysis is completed.
 
-**Playwright E2E Tests—Breadcrumbs UI Functionality#54**
--The required functionality has not yet been implemented. The team is currently awaiting updates and progress from the development team.
+2. **Playwright E2E Tests—Breadcrumbs UI Functionality#54**
+- The required functionality has not yet been implemented. The team is currently awaiting updates and progress from the development team.
 
-**Playwright E2E Tests—Request Details Functionality#55 , Playwright E2E Tests—Create Help Request Functionality#48 , Playwright E2E Tests—Volunteer Services Functionality#53**
+3. **Playwright E2E Tests—Request Details Functionality#55 , Playwright E2E Tests—Create Help Request Functionality#48 , Playwright E2E Tests—Volunteer Services Functionality#53**
 -All three issues have been completed. A validation request has been initiated and Thrilok will review and confirm the closure, as Abhinay is no longer with the organization
 
-Team Updates 
+4. **Team Updates **
 -Vasu Dev Akula and Namrata have recently join the team.They are currently completing onboarding activities, including training sessions and GitHub access setup.
 
 ## Action Items
