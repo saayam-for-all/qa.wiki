@@ -51,10 +51,10 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 - The required functionality has not yet been implemented. The team is currently awaiting updates and progress from the development team.
 
 3. **Playwright E2E Tests—Request Details Functionality#55 , Playwright E2E Tests—Create Help Request Functionality#48 , Playwright E2E Tests—Volunteer Services Functionality#53**
--All three issues have been completed. A validation request has been initiated and Thrilok will review and confirm the closure, as Abhinay is no longer with the organization
+- All three issues have been completed. A validation request has been initiated and Thrilok will review and confirm the closure, as Abhinay is no longer with the organization
 
-4. **Team Updates **
--Vasu Dev Akula and Namrata have recently join the team.They are currently completing onboarding activities, including training sessions and GitHub access setup.
+4. **Team Updates**
+- Vasu Dev Akula and Namrata have recently join the team.They are currently completing onboarding activities, including training sessions and GitHub access setup.
 
 ## Action Items
 - Vyshnavi to complete detailed analysis of Issue 66 and provide an update in the next meeting.
