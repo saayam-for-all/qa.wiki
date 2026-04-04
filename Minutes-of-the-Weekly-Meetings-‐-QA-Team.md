@@ -28,6 +28,45 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary> Meeting – 04/03/2026 </summary>
+
+## Date & Time
+- 04/03/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Ashmitha, Pallavi
+
+## Attendees
+- Thrilok Gopidinne  
+- Namrata Joshi  
+- Vyashnavi K
+- Vasu Dev Akula
+
+## Topics Discussed
+
+**Request Details ->Volunteers#66**
+Vyshnavi has connected with the BA team and is currently analyzing the issue in detail. Further updates will be shared once the analysis is completed.
+
+**Playwright E2E Tests—Breadcrumbs UI Functionality#54**
+The required functionality has not yet been implemented. The team is currently awaiting updates and progress from the development team.
+
+**Playwright E2E Tests—Request Details Functionality#55 , Playwright E2E Tests—Create Help Request Functionality#48 , Playwright E2E Tests—Volunteer Services Functionality#53**
+All three issues have been completed. A validation request has been initiated and Thrilok will review and confirm the closure, as Abhinay is no longer with the organization
+
+Team Updates 
+Vasu Dev Akula and Namrata have recently join the team.They are currently completing onboarding activities, including training sessions and GitHub access setup.
+
+## Action Items
+- Vyshnavi to complete detailed analysis of Issue 66 and provide an update in the next meeting.
+- Development team to implement pending Breadcrumbs UI Functionality for Issue 54 and share status update with QA team.
+- Thrilok to validate and confirm closure of Issues 55, 48 and 53.
+- Vasu and Namrata to complete onboarding activities, including required trainings and access setup.
+
+
+<details>
+---
+
+<details>
 <summary> Meeting – 03/20/2026 </summary>
 
 ## Date & Time
