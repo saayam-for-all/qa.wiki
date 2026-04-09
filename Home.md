@@ -1,16 +1,17 @@
-Welcome to the qa wiki!
-
+# Welcome to the qa wiki!
+# 🚀 QA Dashboard
+_Please do not edit/change structure before reaching out to the DevSecOps team_
 | Repository | Branch | QA Resource | Manual Testing | Automation % |
 |---|---|---|---|---|
-| webapp | main |  |  |  |
-| webapp | dev |  |  |  |
-| webapp | test |  |  |  |
-| mobileapp | main |  |  |  |
-| mobileapp | dev |  |  |  |
-| mobileapp | test |  |  |  |
-| volunteer | main |  |  |  |
-| volunteer | dev |  |  |  |
-| volunteer | test |  |  |  |
+| **webapp** | main |  |  |  |
+| **webapp** | dev |  |  |  |
+| **webapp** | test |  |  |  |
+| **mobileapp** | main |  |  |  |
+| **mobileapp** | dev |  |  |  |
+| **mobileapp** | test |  |  |  |
+| **volunteer** | main |  |  |  |
+| **volunteer** | dev |  |  |  |
+| **volunteer** | test |  |  |  |
 | ai | main |  |  |  |
 | ai | dev |  |  |  |
 | ai | test |  |  |  |
