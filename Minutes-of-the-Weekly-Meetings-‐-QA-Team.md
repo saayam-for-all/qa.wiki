@@ -28,6 +28,31 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary> Meeting – 04/10/2026 </summary>
+
+## Date & Time
+- 04/10/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Sharanya, Pallavi
+
+## Attendees
+- Thrilok Gopidinne  
+- Aravind Chittiprolu
+
+## Topics Discussed
+
+- Discussed assigning QA resources for each issue on the 1.0 MVP page.
+- Issue Synthetic testing for Contact us page flow #67 has been assigned to Aravind
+
+## Action Items
+- Pallavi to share the list of active QA team members with Thrilok 
+- Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
+
+
+<details>
+---
+<details>
 <summary> Meeting – 04/03/2026 </summary>
 
 ## Date & Time
