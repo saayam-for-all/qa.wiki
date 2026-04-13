@@ -3,16 +3,16 @@ _Please do not edit/change structure before reaching out to the QA Team_
 
 | Repository | Issue | QA Resource | Manual Testing | Automation % | ETA |
 |---|---|---|---|---|---|
-| Web Page | #56 - Request Details > Voluntary Organizations |  |  |  |  |
-| Web Page | #54 - Breadcrumbs UI functionality |  |  |  |  |
-| Web Page | #53 - Volunteer Services functionality |  |  |  |  |
-| Web Page| #51 - Forgot Password functionality |  |  |  |  |
-| Web Page | #50 - About Us functionality |  |  |  |  |
-| Web Page | #49 - Admin Dashboard functionality |  |  |  |  |
-| Web Page | #47 - Notifications functionality |  |  |  |  |
-| Web Page | #46 - Become a Volunteer functionality |  |  |  |  |
-| Web Page | #45 - Donate Page functionality |  |  |  |  |
-| Web Page | #43 - Profile functionality |  |  |  |  |
-| Web Page | #67 - Contact Us Page Flow (Synthetic Testing) |  |  |  |  |
-| Web Page| #57 - E2E Integration Tests using Playwright |  |  |  |  |
-| Web Page| #2 - QA Training / General Tasks |  |  |  |  |
+| Web Page | Playwright E2E tests - Request Details > Voluntary Organizations functionality #56 |  |  |  |  |
+| Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54|  |  |  |  |
+| Web Page | Playwright E2E tests - Volunteer Services functionality #53 |  |  |  |  |
+| Web Page| Playwright E2E tests - Forgot Password functionality #51 |  |  |  |  |
+| Web Page | Playwright E2E tests - About Us functionality #50 |  |  |  |  |
+| Web Page | Playwright E2E tests - Admin Dashboard functionality #49 |  |  |  |  |
+| Web Page | Playwright E2E tests - Notifications functionality #47|  |  |  |  |
+| Web Page | Playwright E2E tests - Become a volunteer functionality #46 |  |  |  |  |
+| Web Page | Playwright E2E tests - Donate page functionality #45 |  |  |  |  |
+| Web Page | Playwright E2E tests - Profile functionality #43|  |  |  |  |
+| Web Page | Synthetic testing for Contact us page flow #67 |  |  |  |  |
+| Web Page| Build End-to-End Integration Tests using Playwright #57|  |  |  |  |
+| Web Page| #QA-Training #2 / General Tasks |  |  |  |  |
