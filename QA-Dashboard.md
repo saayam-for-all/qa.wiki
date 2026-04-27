@@ -13,6 +13,6 @@ _Please do not edit/change structure before reaching out to the QA Team_
 | Web Page | Playwright E2E tests - Become a volunteer functionality #46 |  |  |  |  |
 | Web Page | Playwright E2E tests - Donate page functionality #45 |  |  |  |  |
 | Web Page | Playwright E2E tests - Profile functionality #43|  |  |  |  |
-| Web Page | Synthetic testing for Contact us page flow #67 |  |  |  |  |
+| Web Page | Synthetic testing for Contact us page flow #67 | Aravind Chitiprolu |  |  |  |
 | Web Page| Build End-to-End Integration Tests using Playwright #57|  |  |  |  |
 | Web Page| #QA-Training #2 / General Tasks |  |  |  |  |
