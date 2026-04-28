@@ -6,7 +6,7 @@ _Please do not edit/change structure before reaching out to the QA Team_
 | Web Page | Playwright E2E tests - Request Details > Voluntary Organizations functionality #56 |  |  |  |  |
 | Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54|  |  |  |  |
 | Web Page | Playwright E2E tests - Volunteer Services functionality #53 |  |  |  |  |
-| Web Page| Playwright E2E tests - Forgot Password functionality #51 |  |  |  |  |
+| Web Page| Playwright E2E tests - Forgot Password functionality #51 |Vasu Akula  |  |  |  |
 | Web Page | Playwright E2E tests - About Us functionality #50 |  |  |  |  |
 | Web Page | Playwright E2E tests - Admin Dashboard functionality #49 |Thrilok Gopidinne|Completed|90%|Completed|
 | Web Page | Playwright E2E tests - Notifications functionality #47|  |  |  |  |
