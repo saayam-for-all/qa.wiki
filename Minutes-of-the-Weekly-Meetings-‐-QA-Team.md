@@ -34,8 +34,8 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 Maurvika Jadhav
 
 ## Attendees
-Vasu Dev Akula
-Yamini Yukta
+- Vasu Dev Akula
+- Yamini Yukta
 
 ## Topics Discussed
 
