@@ -24,8 +24,30 @@ Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
+---
+<summary>Meeting - 05/22/2026</summary>
 
+## Date & Time
+22 May 2026
 
+## Meeting Lead
+Maurvika Jadhav
+
+## Attendees
+Vasu Dev Akula
+Yamini Yukta
+
+## Topics Discussed
+
+- Vasu Dev Akula required assistance regarding the “Forgot Password” page task assigned to him. He needed support and clarification from the Developer Lead to proceed further with the task. Although he had previously reached out to the Developer Lead, no response had been received at the time of discussion. A follow-up attempt was also made from my end; however, a response is still pending.
+- Yamini Yukta required assistance with the assignment process for her “Onboarding and Training” issue. Guidance and support were provided to ensure the issue was successfully assigned and tracked appropriately.
+
+## Action Items
+
+- Follow up with the Developer Lead regarding the pending support request for the “Forgot Password” page task.
+- Continue providing assistance related to onboarding and issue assignment whenever required.
+
+</details>
 ---
 <details>
 <summary> Meeting – 04/10/2026 </summary>
@@ -2238,5 +2260,3 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 </details>
 
 ---
-
-</details>
