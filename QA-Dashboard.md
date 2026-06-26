@@ -3,8 +3,8 @@ _Please do not edit/change structure before reaching out to the QA Team_
 
 | Repository | Issue | QA Resource | Manual Testing | Automation % | ETA |
 |---|---|---|---|---|---|
-| Web Page | Playwright E2E tests - Request Details > Voluntary Organizations functionality #56 |  |  |  |  |
-| Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54|  |  |  |  |
+| Web Page | Playwright E2E tests - Request Details > Voluntary Organizations functionality #56 | Nirupama Vadapalli |  |  |  |
+| Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54| Nirupama Vadapalli |  |  |  |
 | Web Page | Playwright E2E tests - Volunteer Services functionality #53 |  |  |  |  |
 | Web Page| Playwright E2E tests - Forgot Password functionality #51 |Vasu Akula  |  |  |  |
 | Web Page | Playwright E2E tests - About Us functionality #50 |  |  |  |  |
