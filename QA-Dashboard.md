@@ -4,8 +4,8 @@ _Please do not edit/change structure before reaching out to the QA Team_
 | Repository | Issue | QA Resource | Manual Testing | Automation % | ETA |
 |---|---|---|---|---|---|
 | Web Page | Playwright E2E tests - Request Details > Voluntary Organizations functionality #56 | Nirupama Vadapalli | Completed | 100% | completed |
-| Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54| Nirupama Vadapalli | Completed | 100% | completed |
-| Web Page | Playwright E2E tests - Volunteer Services functionality #53 |Vyshnavi Kothakota  |  |  |  |
+| Web Page | Playwright E2E tests - Breadcrumbs UI functionality #54| Nirupama Vadapalli | Completed | 87.5% | completed |
+| Web Page | Playwright E2E tests - Volunteer Services functionality #53 |Vyshnavi Kothakota  |  | 66.7% |  |
 | Web Page| Playwright E2E tests - Forgot Password functionality #51 |Vasu Akula  |  |  |  |
 | Web Page | Playwright E2E tests - About Us functionality #50 |Vasu Akula  |  |  |  |
 | Web Page | Playwright E2E tests - Admin Dashboard functionality #49 |Thrilok Gopidinne|Completed|90%|Completed|
