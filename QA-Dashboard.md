@@ -1,5 +1,9 @@
 # QA Dashboard
 
+> ⚠️ **Note:** This table reflects live sprint status. Please do not edit ownership, status, or ETA fields without confirming with the QA Lead or the relevant team member first — incorrect updates here can confuse sprint planning.
+
+| Issue | Manual Owner | ... |
+
 | Issue | Manual Owner | Manual Status | Automation Owner | Automation Status | % | ETA |
 |---|---|---|---|---|---|---|
 | [#56 Voluntary Organizations](https://github.com/saayam-for-all/qa/issues/56) | Nirupama Vadapalli | ✅ Done | Nirupama Vadapalli | ✅ Done | 100% | Completed |
