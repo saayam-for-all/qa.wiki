@@ -14,4 +14,4 @@
 | #43 Profile | Lavisha Chhatwani | 🟡 In Progress | TBD | ⚪ Not started | — | TBD |
 | #67 Synthetic Testing — Contact Us | Unassigned | ⚪ Backlog | Unassigned | ⚪ Backlog | 0% | TBD |
 | #57 Build E2E Integration Tests | Nirupama Vadapalli | 🟡 In Progress | Nirupama Vadapalli | 🟡 In Progress | — | TBD |
-| QA-Training #2 / General Tasks | Thrilok Gopidinne | N/A | Thrilok Gopidinne | N/A | — | Closed (left org) |
+| QA-Training #2 / General Tasks | NA | N/A | NA| N/A | — | NA |
