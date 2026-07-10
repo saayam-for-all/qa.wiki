@@ -1,6 +1,6 @@
 # QA Dashboard
 
-> ⚠️ **Note:** This table reflects live sprint status. Please do not edit ownership, status, or ETA fields without confirming with the QA Lead or the relevant team member first — incorrect updates here can confuse sprint planning.
+> ⚠️ **Note:** This table reflects live sprint status. Please do not edit ownership, status, or ETA fields without confirming with the QA TEAM or the relevant team member first — incorrect updates here can confuse sprint planning.
 >
 > 🖥️ **Testing Environment:** [test-saayam.netlify.app](url) | Chrome, Firefox, Safari | Desktop & Mobile
 
