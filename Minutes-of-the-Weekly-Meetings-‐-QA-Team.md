@@ -32,8 +32,8 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 10 Jul 2026
 
 ## Meeting Lead
-Pallavi Sonawane
-Nirupama Vadapalli
+- Pallavi Sonawane
+- Nirupama Vadapalli
 
 ## Attendees
 - Vasu Dev Akula
