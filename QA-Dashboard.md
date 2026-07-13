@@ -13,7 +13,7 @@
 | [#50 About Us](https://github.com/saayam-for-all/qa/issues/50) | Vasu Akula | 🟡 In Progress | 🖥️ Web | Vasu Akula | ⚪ Not started | — | — | TBD |
 | [#49 Admin Dashboard](https://github.com/saayam-for-all/qa/issues/49) | Thrilok Gopidinne | ✅ Done | 🖥️ Web | Thrilok Gopidinne | ✅ Done | 🖥️ Web | 90% | Closed (left org) |
 | [#47 Notifications](https://github.com/saayam-for-all/qa/issues/47) | Namrata Joshi | 🟡 In Progress | 🖥️ Web | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
-| [#46 Become a Volunteer](https://github.com/saayam-for-all/qa/issues/46) | Unassigned | ⚪ Not started | — | Nirupama Vadapalli | 🟡 In Progress | 🖥️ Web | 20% | TBD |
+| [#46 Become a Volunteer](https://github.com/saayam-for-all/qa/issues/46) | Rosrathphimean Ou | ⚪11.8% | — | Nirupama Vadapalli | 🟡 In Progress | 🖥️ Web | 20% | TBD |
 | [#45 Donate Page](https://github.com/saayam-for-all/qa/issues/45) | Sriharsha Kotamarthi |  ✅ Done | 🖥️ Web | Sriharsha Kotamarthi | ✅ Done | 🖥️ Web \| 📱 Mobile |100% | TBD |
 | [#43 Profile](https://github.com/saayam-for-all/qa/issues/43) | Lavisha Chhatwani | 🟡 In Progress | 🖥️ Web | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#67 Synthetic Testing — Contact Us](https://github.com/saayam-for-all/qa/issues/67) | Unassigned | ⚪ Backlog | — | Unassigned | ⚪ Backlog | — | 0% | TBD |
