@@ -26,7 +26,7 @@
 | [#54 Log In Page](https://github.com/saayam-for-all/ba/issues/54) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
 | [#55 Sign-Up Page](https://github.com/saayam-for-all/ba/issues/55) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
 | [#56 Forget Password Page](https://github.com/saayam-for-all/ba/issues/56) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
-| [#57 Bread-crumbs UI](https://github.com/saayam-for-all/ba/issues/57) | Vasu Akula | ⚪ Not started | — | Vasu Akula | ⚪ Not started | — | — | TBD |
+| [#57 Bread-crumbs UI](https://github.com/saayam-for-all/ba/issues/57) |Nirupama Vadapalli| ⚪In process| — | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#111 Beneficiary Dashboard — Add Emergency Contact Button](https://github.com/saayam-for-all/prod/issues/111) | Lavisha Chhatwani | ⚪ Not started | — | Lavisha Chhatwani | ⚪ Not started | — | — | TBD |
 | [#25 Request Details — More Information](https://github.com/saayam-for-all/ba/issues/25) | Nirupama Vadapalli | ⚪ Not started | — | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#67 Google Integration](https://github.com/saayam-for-all/ba/issues/67) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
