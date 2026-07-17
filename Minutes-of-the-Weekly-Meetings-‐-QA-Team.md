@@ -26,6 +26,33 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 ---
 
+<summary>Meeting - 07/17/2026</summary>
+
+## Date & Time
+17 Jul 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama Vadapalli
+
+## Attendees
+- Vasu Dev Akula
+
+## Topics Discussed
+
+- Task #44: Reviewed the defect raised with the development team. The defect was closed because it needs to be logged in the Volunteer repository instead of the current repository. A new defect will be raised in the Volunteer repository.
+- Task #50: Discussed the defect raised with the development team. The task will remain open until the development team resolves the issue. The expected resolution is by Tuesday.
+
+## Action Items
+
+- Vasu has to raise a new defect for Task #44 in the Volunteer repository.
+- Track the progress of the defect for Task #50 and verify the fix once it is delivered.
+
+
+</details>
+
+---
+
 <summary>Meeting - 07/10/2026</summary>
 
 ## Date & Time
