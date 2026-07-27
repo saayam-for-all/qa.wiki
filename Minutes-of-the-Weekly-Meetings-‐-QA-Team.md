@@ -24,6 +24,40 @@ Attendees: Vijayanth Bonda, Oscar, Saurabh Hirve, and Pratik Baldota
 Topics Discussed: Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution.
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
+
+---
+
+<summary>Meeting - 07/24/2026</summary>
+
+## Date & Time
+24 Jul 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama Vadapalli
+
+## Attendees
+- Vasu Dev Akula
+- Shubham Salunke
+- Sriharsha Kotamarthi
+
+## Topics Discussed
+
+- Create Help Request -> Food and Essentials (#28): Few bugs were identified. Shubham will create bug requests for the Development team.
+- About Us Page (#1661): Vasu raised a bug. The BA team confirmed the functionality is correct, but the page alignment needs verification. The team is reviewing the issue.
+- Playwright E2E Testing: Sriharsha shared progress on Playwright End-to-End tests for the Volunteer Services functionality. Task Profile -> Preferences Page#2 has been completed.
+- Build End-to-End Integration Tests using Playwright (#57): Nirupama is working on this task along with the Request Page testing.
+
+## Action Items
+
+- Shubham: Create and submit bug requests for Task #28 to the Development team.
+- Vasu: Follow up on the alignment issue for the About Us Page (#1661) with the BA and Development teams.
+- Sriharsha: Continue Playwright E2E testing for Volunteer Services and share progress updates.
+- Nirupama: Continue work on Task #57 and Request Page integration tests.
+
+
+</details>
+
 ---
 
 <summary>Meeting - 07/17/2026</summary>
