@@ -1,4 +1,4 @@
-**QA at Saayam For All**
+**QA At Saayam For All**
 
 ## **About the Platform**
 Saayam For All is a 501(c)(3) nonprofit building an "Uber for Help" platform—a web and mobile application that connects individuals in need with volunteers and organizations assisting with food, shelter, healthcare, education, and more.
