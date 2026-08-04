@@ -70,13 +70,13 @@ flowchart LR
     style E fill:#fef3c7,stroke:#d97706,color:#0f172a
 ```
 
-**Severity vs. priority.** Testers report *severity* — what broke and how widely it hurts. *Priority* — the P0–P3 number that decides fix order — is set by developers and leads at triage. Describing impact well is the tester's job; ranking it against everything else is not.
+**Severity vs. Priority.** If requirements are unclear at any point, ask the PM or BA before writing test cases—never guess the intent. Updating the QA Dashboard is a prerequisite for sign-off, not a separate step.
 
 ---
 
 ## What We Test
 
-Every issue is assessed against each category below, whether or not all apply.
+Every issue is assessed against each category below, regardless of whether all apply.
 
 ### Functional — does it do the right thing?
 
@@ -136,8 +136,7 @@ flowchart LR
     style S fill:#e2e8f0,stroke:#94a3b8,color:#0f172a
 ```
 
-A release decision is an objective checklist, not a judgment call. Any single red answer blocks shipment.
-
+**A Go may still have documented exceptions, each with a named owner and a target completion date recorded in the sign-off comment. No exception is left open-ended.**
 
 ## Health Metrics
 
@@ -151,6 +150,17 @@ Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
 | Core journey automation coverage | — |
 | Builds signed off without exception (last 5 releases) | — |
 
+
+## How We Work
+
+QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves in Scrum sprints, tracked on a Kanban-style board that spans all Saayam repositories.
+1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
+2. **Test the matrix, not your machine.** A desktop Chrome pass is not a pass.
+3. **Report severity, not priority.** Describe impact and blast radius; the P-number is set by devs and leads at triage.
+4. **Automate stable paths only.** Brittle tests against churning screens erode trust faster than no suite at all.
+5. **Escalate security privately.** Always — never in a public issue or pull request.
+6. **Document in the wiki or a commentable Google Doc.** Not in circulated Office attachments.
+7. **Keep the board current.** An issue's state on the Kanban board is the single source of truth for its status.
 ---
 
-*Procedural depth belongs in sub-pages; this page is the map. Raise corrections as an issue or PR in the QA repo, or at the Friday 11:30 meeting.*
+***Procedural depth belongs in sub-pages; this page is the map. Raise corrections as an issue or PR in the QA repo, or at the Friday 11:30 meeting.***
