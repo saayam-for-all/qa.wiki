@@ -104,6 +104,11 @@ Every issue is assessed against each category below, regardless of whether all a
 
 **Execution methods:** black box, white box, grey box · manual and automated.
 
+
+**Findings go to a lead privately — never into a public issue or pull request.**
+
+**Execution methods:** black box, white box, grey box · manual and automated.
+
 ### Security
 
 Auth boundaries, session handling, input sanitisation, PII exposure. **Findings go to a lead privately — never into a public issue or pull request.**
