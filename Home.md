@@ -8,7 +8,7 @@ Saayam For All is a 501(c)(3) nonprofit building an "Uber for Help" platform—a
 | **Test App** | [test-saayam.netlify.app](https://test-saayam.netlify.app/) | Latest features for testing |
 | **Production App** | [saayam.netlify.app](https://saayam.netlify.app/) | Live production environment |
 | **GitHub Repository** | [github.com/saayam-for-all](https://github.com/saayam-for-all/) | Source code and project files |
-| **GitHub Repository** | [github.com/saayam-for-all](https://github.com/saayam-for-all/) | Source code and project files |
+
 ### 💡 **Getting Started**
 Before touching any code or testing, please take these initial steps:
 1. Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
