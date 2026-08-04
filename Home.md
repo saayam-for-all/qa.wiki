@@ -1,2 +1,156 @@
-# Welcome to the QA wiki!
-_Please do not edit/change structure before reaching out to the QA Team_
+# QA at Saayam For All
+
+Saayam For All is an open-source platform that connects people who need help with volunteers who can give it. Because a real person on the other end may be in genuine need, a broken request form is not a cosmetic bug — it is someone who did not get help. That is what QA exists to prevent.
+
+This page explains what our QA team does, how we test, and how decisions get made. It is written for anyone — you do not need a testing background to follow it.
+
+---
+
+## What QA Testing Is
+
+Quality Assurance is the practice of verifying that software behaves as intended **before** users encounter it. It is not just clicking around looking for bugs. It covers:
+
+- **Prevention** — reviewing requirements and designs before code is written, so ambiguity is caught early.
+- **Verification** — checking that each feature does what it was specified to do.
+- **Validation** — checking that the feature actually solves the user's real problem.
+- **Regression protection** — making sure new work does not break what already worked.
+
+A defect caught at the requirements stage costs a fraction of one caught in production. That principle — **shift left** — drives most of how we operate.
+
+---
+
+## Who We Are
+
+| Role | Who | What they own |
+|---|---|---|
+| **Project Manager** | Pallavi Sonawane, Nirupama Vadapalli | Scope, milestones, cross-team alignment |
+| **TPM / QA Lead** | Nirupama Vadapalli, Sriharsha Kotamarthi | Test strategy, bug triage, Go/No-Go calls, backlog health |
+| **Manual QA Tester** | QA team | Test case design, edge cases, functional / smoke / regression across the device matrix |
+| **Automation Engineer (SDET)** | QA team | Playwright suites in the QA repo, run via GitHub Actions |
+
+### Who to contact
+
+| Area | Contact | Channel |
+|---|---|---|
+| Test strategy & bug triage | Nirupama Vadapalli, Sriharsha Kotamarthi | Tag the GitHub issue, or QA WhatsApp |
+| Requirements & scope | Pallavi Sonawane, Nirupama Vadapalli | QA WhatsApp |
+| **Security findings** | Leads only | **Private channel — never GitHub or WhatsApp** |
+| Escalation | Org Lead / Scrum | If no reply from Leads or PM within 48 hours |
+
+> **Security rule:** if you are unsure whether something counts as a security issue, treat it as one. Report privately first; we can always downgrade it later.
+
+### Links
+
+- **QA repository:** https://github.com/saayam-for-all/qa
+- **Test environment:** https://test-saayam.netlify.app/
+- **Browser & device matrix:** Chrome, Firefox, Safari — desktop and mobile
+- **Team meeting:** Fridays, 11:30 AM
+
+---
+
+## How a Defect Moves
+
+```mermaid
+flowchart LR
+    A([Issue assigned]) --> B[Review<br/>requirements]
+    B --> C[Write<br/>test cases]
+    C --> D[Execute<br/>on matrix]
+    D --> E{Defect<br/>found?}
+
+    E -->|Yes| F[File: steps,<br/>logs, severity]
+    F --> G[Triage sets<br/>P0–P3]
+    G --> H[Fix + retest]
+    H --> E
+
+    E -->|No| J[Automate<br/>stable paths]
+    J --> K([Sign-off])
+
+    style A fill:#e2e8f0,stroke:#94a3b8,color:#0f172a
+    style K fill:#0f766e,stroke:#0f766e,color:#fff
+    style E fill:#fef3c7,stroke:#d97706,color:#0f172a
+```
+
+**Severity vs. priority.** Testers report *severity* — what broke and how widely it hurts. *Priority* — the P0–P3 number that decides fix order — is set by developers and leads at triage. Describing impact well is the tester's job; ranking it against everything else is not.
+
+---
+
+## What We Test
+
+Every issue is assessed against each category below, whether or not all apply.
+
+### Functional — does it do the right thing?
+
+| Type | What it checks |
+|---|---|
+| Unit | Individual functions. Developer-owned; QA reviews coverage gaps. |
+| Integration | Seams between frontend, backend, and third-party services. |
+| Interface / API | Status codes, payload shape, auth, error handling. |
+| System | The full build on the test environment before each release. |
+| Smoke | Quick first pass on every deploy. If it fails, testing stops. |
+| Sanity | Focused re-check after a fix, before the defect is closed. |
+| Regression | Did new work break old work? Automated where stable, manual where the screen is still changing. |
+| Acceptance | The core journey, walked as a real requester and as a real volunteer. |
+
+### Non-functional — does it do it *well*?
+
+| Type | What it checks |
+|---|---|
+| Compatibility | Chrome, Firefox, Safari — desktop and mobile. Every issue, every time. |
+| Accessibility | Keyboard navigation, focus order, ARIA roles, colour contrast, screen reader pass. |
+| Usability | Can someone complete the core journey with no guidance? |
+| Responsive / UI | Overflow, tap target size, readability at mobile widths. |
+| Performance | Page load, time to interactive, API latency. |
+| Load | Realistic requester and volunteer traffic against core endpoints. |
+| Stress | Does it fail gracefully under pressure, or fall over? |
+| Volume | Long request lists, bulk records, deep histories. |
+| Reliability | Sustained sessions without state loss or silent logout. |
+| Localisation | Copy accuracy; date, number, and name formatting. |
+
+### Security
+
+Auth boundaries, session handling, input sanitisation, PII exposure. **Findings go to a lead privately — never into a public issue or pull request.**
+
+**Execution methods:** black box, white box, grey box · manual and automated.
+
+---
+
+## Release Go / No-Go
+
+```mermaid
+flowchart LR
+    S([Build ready]) --> A{P0 / P1<br/>on core?}
+    A -->|No| B{Smoke<br/>passing?}
+    B -->|Yes| C{Matrix<br/>covered?}
+    C -->|Yes| D{Security<br/>clear?}
+    D -->|Yes| E{Dashboard<br/>current?}
+    E -->|Yes| G([GO])
+
+    A -->|Yes| N([NO-GO])
+    B -->|No| N
+    C -->|No| N
+    D -->|No| N
+    E -->|No| N
+
+    style G fill:#0f766e,stroke:#0f766e,color:#fff
+    style N fill:#b91c1c,stroke:#b91c1c,color:#fff
+    style S fill:#e2e8f0,stroke:#94a3b8,color:#0f172a
+```
+
+A release decision is an objective checklist, not a judgment call. Any single red answer blocks shipment.
+
+
+## Health Metrics
+
+Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
+
+| Metric | Current |
+|---|---|
+| Open defects by severity | — |
+| Defects escaped to production (last 30 days) | — |
+| Median time from file to fix | — |
+| Core journey automation coverage | — |
+| Builds signed off without exception (last 5 releases) | — |
+
+---
+
+*Procedural depth belongs in sub-pages; this page is the map. Raise corrections as an issue or PR in the QA repo, or at the Friday 11:30 meeting.*
