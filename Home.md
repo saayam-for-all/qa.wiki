@@ -29,15 +29,15 @@ This page outlines what our QA team does, how we execute our testing processes, 
 
 **💡 Getting Started**
 
-Before touching any code or testing, please take these initial steps:
+1. Before touching any code or testing, please take these initial steps:
 
-Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
+1. Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
 
-Create an account.
+1. Create an account.
 
-Submit a test help request and explore the available categories.
+1. Submit a test help request and explore the available categories.
 
-Understanding the product from a user's perspective is the first step to effective testing.
+1. Understanding the product from a user's perspective is the first step to effective testing.
 
 **Why QA Matters Here**
 
