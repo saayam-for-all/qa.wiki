@@ -1,14 +1,31 @@
 **QA at Saayam For All**
 
-**About the Platform**
+## **About the Platform**
+Saayam For All is a 501(c)(3) nonprofit building an "Uber for Help" platform—a web and mobile application that connects individuals in need with volunteers and organizations assisting with food, shelter, healthcare, education, and more.
 
-Saayam For All is a** 501(c)(3) nonprofit** building an "Uber for Help" platform—a web and mobile application that connects individuals in need with volunteers and organizations assisting with food, shelter, healthcare, education, and more.
+| Resource | Link | Description |
+| :--- | :--- | :--- |
+| **Test App** | [test-saayam.netlify.app](https://test-saayam.netlify.app/) | Latest features for testing |
+| **Production App** | [saayam.netlify.app](https://saayam.netlify.app/) | Live production environment |
+| **GitHub Repository** | [github.com/saayam-for-all](https://github.com/saayam-for-all/) | Source code and project files |
+| **GitHub Repository** | [github.com/saayam-for-all](https://github.com/saayam-for-all/) | Source code and project files |
+### 💡 **Getting Started**
+Before touching any code or testing, please take these initial steps:
+1. Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
+2. Create an account.
+3. Submit a test help request and explore the available categories. 
 
-Test App (Latest Features): [test-saayam.netlify.app](https://test-saayam.netlify.app/)
+Understanding the product from a user's perspective is the first step to effective testing.
 
-Production App: [saayam.netlify.app](https://saayam.netlify.app/)
+---
 
-GitHub Repository: [github.com/saayam-for-all](https://github.com/saayam-for-all/)
+## Why QA Matters Here
+Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists to prevent.
+
+---
+
+## About This Guide
+This page outlines what our QA team does, how we execute our testing processes, and how quality decisions are made. It is designed to be accessible to everyone on the team—**no prior background in testing is required** to follow or contribute to our quality practices.
 
 **💡 Getting Started**
 
