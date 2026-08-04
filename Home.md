@@ -81,7 +81,7 @@ Every issue is assessed against each category below, regardless of whether all a
 ### Functional — does it do the right thing?
 
 | Type | What it checks |
-|---|---|
+| :--- | :--- |
 | Unit | Individual functions. Developer-owned; QA reviews coverage gaps. |
 | Integration | Seams between frontend, backend, and third-party services. |
 | Interface / API | Status codes, payload shape, auth, error handling. |
@@ -94,17 +94,15 @@ Every issue is assessed against each category below, regardless of whether all a
 ### Non-functional — does it do it *well*?
 
 | Type | What it checks |
-|---|---|
+| :--- | :--- |
 | Compatibility | Chrome, Firefox, Safari — desktop and mobile. Every issue, every time. |
 | Accessibility | Keyboard navigation, focus order, ARIA roles, colour contrast, screen reader pass. |
-| Usability | Can someone complete the core journey with no guidance? |
+| Usability | Can someone complete the core journey with no guidance or prior knowledge? |
 | Responsive / UI | Overflow, tap target size, readability at mobile widths. |
 | Performance | Page load, time to interactive, API latency. |
 | Load | Realistic requester and volunteer traffic against core endpoints. |
-| Stress | Does it fail gracefully under pressure, or fall over? |
-| Volume | Long request lists, bulk records, deep histories. |
-| Reliability | Sustained sessions without state loss or silent logout. |
-| Localisation | Copy accuracy; date, number, and name formatting. |
+| Stress | Does it degrade gracefully under pressure, or fall over entirely? |
+| Volume | Long request
 
 ### Security
 
@@ -112,6 +110,18 @@ Auth boundaries, session handling, input sanitisation, PII exposure. **Findings 
 
 **Execution methods:** black box, white box, grey box · manual and automated.
 
+---
+
+## How We Work
+
+QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves in Scrum sprints, tracked on a Kanban-style board that spans all Saayam repositories.
+1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
+2. **Test the matrix, not your machine.** A desktop Chrome pass is not a pass.
+3. **Report severity, not priority.** Describe impact and blast radius; the P-number is set by devs and leads at triage.
+4. **Automate stable paths only.** Brittle tests against churning screens erode trust faster than no suite at all.
+5. **Escalate security privately.** Always — never in a public issue or pull request.
+6. **Document in the wiki or a commentable Google Doc.** Not in circulated Office attachments.
+7. **Keep the board current.** An issue's state on the Kanban board is the single source of truth for its status.
 ---
 
 ## Release Go / No-Go
@@ -151,16 +161,5 @@ Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
 | Builds signed off without exception (last 5 releases) | — |
 
 
-## How We Work
-
-QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves in Scrum sprints, tracked on a Kanban-style board that spans all Saayam repositories.
-1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
-2. **Test the matrix, not your machine.** A desktop Chrome pass is not a pass.
-3. **Report severity, not priority.** Describe impact and blast radius; the P-number is set by devs and leads at triage.
-4. **Automate stable paths only.** Brittle tests against churning screens erode trust faster than no suite at all.
-5. **Escalate security privately.** Always — never in a public issue or pull request.
-6. **Document in the wiki or a commentable Google Doc.** Not in circulated Office attachments.
-7. **Keep the board current.** An issue's state on the Kanban board is the single source of truth for its status.
----
 
 ***Procedural depth belongs in sub-pages; this page is the map. Raise corrections as an issue or PR in the QA repo, or at the Friday 11:30 meeting.***
