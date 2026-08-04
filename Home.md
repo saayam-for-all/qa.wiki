@@ -2,7 +2,7 @@
 
 Saayam For All is an open-source platform that connects people who need help with volunteers who can give it. Because a real person on the other end may be in genuine need, a broken request form is not a cosmetic bug — it is someone who did not get help. That is what QA exists to prevent.
 
-This page explains what our QA team does, how we test, and how decisions get made. It is written for anyone — you do not need a testing background to follow it.
+This page explains what our QA team does, how we test, and how decisions get made. It is written for anyone — you do not need a background in testing to follow it.
 
 ---
 
@@ -102,7 +102,9 @@ Every issue is assessed against each category below, regardless of whether all a
 | Performance | Page load, time to interactive, API latency. |
 | Load | Realistic requester and volunteer traffic against core endpoints. |
 | Stress | Does it degrade gracefully under pressure, or fall over entirely? |
-| Volume | Long request
+| Volume | Long request lists, bulk records, deep histories. |
+| Reliability | Sustained sessions without state loss or silent logout. |
+| Localisation | Copy accuracy; date, number, and name formatting. |
 
 ### Security
 
