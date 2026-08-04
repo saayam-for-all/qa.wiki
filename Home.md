@@ -78,33 +78,31 @@ flowchart LR
 
 Every issue is assessed against each category below, regardless of whether all apply.
 
-### Functional — does it do the right thing?
+| Category | Type | What it checks |
+| :--- | :--- | :--- |
+| **Functional** | Unit | Individual functions. Developer-owned; QA reviews coverage gaps. |
+| | Integration | Seams between frontend, backend, and third-party services. |
+| | Interface / API | Status codes, payload shape, auth, error handling. |
+| | System | The full build on the test environment before each release. |
+| | Smoke | Quick first pass on every deploy. If it fails, testing stops. |
+| | Sanity | Focused re-check after a fix, before the defect is closed. |
+| | Regression | Did new work break old work? Automated where stable, manual where the screen is still changing. |
+| | Acceptance | The core journey, walked as a real requester and as a real volunteer. |
+| **Non-functional** | Compatibility | Chrome, Firefox, Safari — desktop and mobile. Every issue, every time. |
+| | Accessibility | Keyboard navigation, focus order, ARIA roles, colour contrast, screen reader pass. |
+| | Usability | Can someone complete the core journey with no guidance or prior knowledge? |
+| | Responsive / UI | Overflow, tap target size, readability at mobile widths. |
+| | Performance | Page load, time to interactive, API latency. |
+| | Load | Realistic requester and volunteer traffic against core endpoints. |
+| | Stress | Does it degrade gracefully under pressure, or fall over entirely? |
+| | Volume | Long request lists, bulk records, deep histories. |
+| | Reliability | Sustained sessions without state loss or silent logout. |
+| | Localisation | Copy accuracy; date, number, and name formatting. |
+| **Security** | Security | Auth boundaries, session handling, input sanitisation, PII exposure. |
 
-| Type | What it checks |
-| :--- | :--- |
-| Unit | Individual functions. Developer-owned; QA reviews coverage gaps. |
-| Integration | Seams between frontend, backend, and third-party services. |
-| Interface / API | Status codes, payload shape, auth, error handling. |
-| System | The full build on the test environment before each release. |
-| Smoke | Quick first pass on every deploy. If it fails, testing stops. |
-| Sanity | Focused re-check after a fix, before the defect is closed. |
-| Regression | Did new work break old work? Automated where stable, manual where the screen is still changing. |
-| Acceptance | The core journey, walked as a real requester and as a real volunteer. |
+**Findings go to a lead privately — never into a public issue or pull request.**
 
-### Non-functional — does it do it *well*?
-
-| Type | What it checks |
-| :--- | :--- |
-| Compatibility | Chrome, Firefox, Safari — desktop and mobile. Every issue, every time. |
-| Accessibility | Keyboard navigation, focus order, ARIA roles, colour contrast, screen reader pass. |
-| Usability | Can someone complete the core journey with no guidance or prior knowledge? |
-| Responsive / UI | Overflow, tap target size, readability at mobile widths. |
-| Performance | Page load, time to interactive, API latency. |
-| Load | Realistic requester and volunteer traffic against core endpoints. |
-| Stress | Does it degrade gracefully under pressure, or fall over entirely? |
-| Volume | Long request lists, bulk records, deep histories. |
-| Reliability | Sustained sessions without state loss or silent logout. |
-| Localisation | Copy accuracy; date, number, and name formatting. |
+**Execution methods:** black box, white box, grey box · manual and automated.
 
 ### Security
 
