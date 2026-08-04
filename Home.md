@@ -1,12 +1,37 @@
-# QA at Saayam For All
+**QA at Saayam For All**
 
-Saayam For All is an open-source platform that connects people who need help with volunteers who can give it. Because a real person on the other end may be in genuine need, a broken request form is not a cosmetic bug — it is someone who did not get help. That is what QA exists to prevent.
+**About the Platform**
 
-This page explains what our QA team does, how we test, and how decisions get made. It is written for anyone — you do not need a background in testing to follow it.
+Saayam For All is a** 501(c)(3) nonprofit** building an "Uber for Help" platform—a web and mobile application that connects individuals in need with volunteers and organizations assisting with food, shelter, healthcare, education, and more.
+
+Test App (Latest Features): [test-saayam.netlify.app](https://test-saayam.netlify.app/)
+
+Production App: [saayam.netlify.app](https://saayam.netlify.app/)
+
+GitHub Repository: [github.com/saayam-for-all](https://github.com/saayam-for-all/)
+
+**💡 Getting Started**
+
+Before touching any code or testing, please take these initial steps:
+
+Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
+
+Create an account.
+
+Submit a test help request and explore the available categories.
+
+Understanding the product from a user's perspective is the first step to effective testing.
+
+**Why QA Matters Here**
+
+Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists to prevent.
+
+**About This Guide**
+This page outlines what our QA team does, how we execute our testing processes, and how quality decisions are made. It is designed to be accessible to everyone on the team—no prior background in testing is required to follow or contribute to our quality practices.
 
 ---
 
-## What QA Testing Is
+## **What QA Testing Is**
 
 Quality Assurance is the practice of verifying that software behaves as intended **before** users encounter it. It is not just clicking around looking for bugs. It covers:
 
@@ -19,27 +44,29 @@ A defect caught at the requirements stage costs a fraction of one caught in prod
 
 ---
 
-## Who We Are
+##** Who We Are**
 
 | Role | Who | What they own |
 |---|---|---|
 | **Project Manager** | Pallavi Sonawane, Nirupama Vadapalli | Scope, milestones, cross-team alignment |
 | **TPM / QA Lead** | Nirupama Vadapalli, Sriharsha Kotamarthi | Test strategy, bug triage, Go/No-Go calls, backlog health |
-| **Manual QA Tester** | QA team | Test case design, edge cases, functional / smoke / regression across the device matrix |
+| **Manual QA Tester** | QA team | Test case design, edge cases, functional / smoke/regression across the device matrix |
 | **Automation Engineer (SDET)** | QA team | Playwright suites in the QA repo, run via GitHub Actions |
 
-### Who to contact
-
+**### Who to contact**
 | Area | Contact | Channel |
-|---|---|---|
+| :--- | :--- | :--- |
 | Test strategy & bug triage | Nirupama Vadapalli, Sriharsha Kotamarthi | Tag the GitHub issue, or QA WhatsApp |
 | Requirements & scope | Pallavi Sonawane, Nirupama Vadapalli | QA WhatsApp |
 | **Security findings** | Leads only | **Private channel — never GitHub or WhatsApp** |
-| Escalation | Org Lead / Scrum | If no reply from Leads or PM within 48 hours |
+| Escalation | Rao Bhethanabotla (Org Lead / Scrum) | Escalation only — if no reply from Leads or PM within 48 hours |
+| Offer letters | Sharanya Gowda | WhatsApp |
+| Access issues | Access Hub | [Google Form](#) |
 
-> **Security rule:** if you are unsure whether something counts as a security issue, treat it as one. Report privately first; we can always downgrade it later.
 
-### Links
+**> **Security rule:**** if you are unsure whether something counts as a security issue, treat it as one. Report privately first; we can always downgrade it later.
+
+###** Links**
 
 - **QA repository:** https://github.com/saayam-for-all/qa
 - **Test environment:** https://test-saayam.netlify.app/
@@ -48,7 +75,7 @@ A defect caught at the requirements stage costs a fraction of one caught in prod
 
 ---
 
-## How a Defect Moves
+**## How a Defect Moves**
 
 ```mermaid
 flowchart LR
@@ -74,7 +101,7 @@ flowchart LR
 
 ---
 
-## What We Test
+**## What We Test**
 
 Every issue is assessed against each category below, regardless of whether all apply.
 
@@ -99,13 +126,13 @@ Every issue is assessed against each category below, regardless of whether all a
 | | Reliability | Sustained sessions without state loss or silent logout. |
 | | Localisation | Copy accuracy; date, number, and name formatting. |
 
-### Security
+###** Security**
 
 **Findings go to a lead privately** — never into a public issue or pull request.
 
 **Execution methods:** black box, white box, grey box · manual and automated.
 
-## How We Work
+## **How We Work**
 
 QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves through Scrum sprints, tracked on a Kanban-style board spanning all Saayam repositories.
 1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
@@ -117,7 +144,7 @@ QA at Saayam runs downstream of development. When a feature is coded and ready f
 7. **Keep the board current.** An issue's state on the Kanban board is the single source of truth for its status.
 ---
 
-## Release Go / No-Go
+## **Release Go / No-Go**
 
 ```mermaid
 flowchart LR
@@ -141,7 +168,7 @@ flowchart LR
 
 **A Go may still have documented exceptions, each with a named owner and a target completion date recorded in the sign-off comment. No exception is left open-ended.**
 
-## Health Metrics
+##** Health Metrics**
 
 Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
 
@@ -151,8 +178,20 @@ Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
 | Defects escaped to production (last 30 days) | — |
 | Median time from file to fix | — |
 | Core journey automation coverage | — |
-| Builds signed off without exception (last 5 releases) | — |
+| Builds signed off without exception (last 5 releases) | — 
+### Useful Links
 
+|** Resource | Link |**
+| :--- | :--- |
+| Test app | https://test-saayam.netlify.app |
+| Production app | https://saayam.netlify.app |
+| QA repository | https://github.com/saayam-for-all/qa |
+| Data repo issues | https://github.com/saayam-for-all/data/issues |
+| New volunteer onboarding | [[text](url)](https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding) |
+| Architecture |[Architecture](https://github.com/saayam-for-all/docs/wiki/Architecture) |
+| Access Hub form | [Google Form](https://forms.gle/Mg8J3fSvA7AAHVxq5)|
+| Saayam YouTube | https://youtube.com/@SaayamForAll1 |
 
+**Browser & device matrix:** Chrome, Firefox, Safari — desktop and mobile
+**Team meeting:** Fridays, 11:30 AM
 
-***Procedural depth belongs in sub-pages; this page is the map. Raise corrections as an issue or PR in the QA repo, or at the Friday 11:30 meeting.***
