@@ -179,19 +179,22 @@ Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
 | Median time from file to fix | — |
 | Core journey automation coverage | — |
 | Builds signed off without exception (last 5 releases) | — 
+
 ### Useful Links
 
-|** Resource | Link |**
+| Resource | Link |
 | :--- | :--- |
-| Test app | https://test-saayam.netlify.app |
-| Production app | https://saayam.netlify.app |
-| QA repository | https://github.com/saayam-for-all/qa |
-| Data repo issues | https://github.com/saayam-for-all/data/issues |
-| New volunteer onboarding | [[text](url)](https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding) |
-| Architecture |[Architecture](https://github.com/saayam-for-all/docs/wiki/Architecture) |
-| Access Hub form | [Google Form](https://forms.gle/Mg8J3fSvA7AAHVxq5)|
-| Saayam YouTube | https://youtube.com/@SaayamForAll1 |
+| Test app | [test-saayam.netlify.app](https://test-saayam.netlify.app) |
+| Production app | [saayam.netlify.app](https://saayam.netlify.app) |
+| QA repository | [saayam-for-all/qa](https://github.com/saayam-for-all/qa) |
+| Data repo issues | [saayam-for-all/data/issues](https://github.com/saayam-for-all/data/issues) |
+| New volunteer onboarding | [Onboarding wiki](https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding) |
+| Architecture | [Architecture wiki](https://github.com/saayam-for-all/docs/wiki/Architecture) |
+| Access Hub form | [Google Form](https://forms.gle/Mg8J3fSvA7AAHVxq5) |
+| Saayam YouTube | [@SaayamForAll1](https://youtube.com/@SaayamForAll1) |
 
 **Browser & device matrix:** Chrome, Firefox, Safari — desktop and mobile
+
+**Team meeting:** Fridays, 11:30 AM
 **Team meeting:** Fridays, 11:30 AM
 
