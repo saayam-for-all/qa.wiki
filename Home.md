@@ -98,28 +98,16 @@ Every issue is assessed against each category below, regardless of whether all a
 | | Volume | Long request lists, bulk records, deep histories. |
 | | Reliability | Sustained sessions without state loss or silent logout. |
 | | Localisation | Copy accuracy; date, number, and name formatting. |
-| **Security** | Security | Auth boundaries, session handling, input sanitisation, PII exposure. |
-
-**Findings go to a lead privately — never into a public issue or pull request.**
-
-**Execution methods:** black box, white box, grey box · manual and automated.
-
-
-**Findings go to a lead privately — never into a public issue or pull request.**
-
-**Execution methods:** black box, white box, grey box · manual and automated.
 
 ### Security
 
-Auth boundaries, session handling, input sanitisation, PII exposure. **Findings go to a lead privately — never into a public issue or pull request.**
+**Findings go to a lead privately** — never into a public issue or pull request.
 
 **Execution methods:** black box, white box, grey box · manual and automated.
 
----
-
 ## How We Work
 
-QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves in Scrum sprints, tracked on a Kanban-style board that spans all Saayam repositories.
+QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves through Scrum sprints, tracked on a Kanban-style board spanning all Saayam repositories.
 1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
 2. **Test the matrix, not your machine.** A desktop Chrome pass is not a pass.
 3. **Report severity, not priority.** Describe impact and blast radius; the P-number is set by devs and leads at triage.
