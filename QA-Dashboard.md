@@ -15,7 +15,7 @@
 | [#47 Notifications](https://github.com/saayam-for-all/qa/issues/47) | Namrata Joshi | 🟡 In Progress | 🖥️ Web | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#46 Become a Volunteer](https://github.com/saayam-for-all/qa/issues/46) | Rosrathphimean Ou | ⚪11.8% | — | Nirupama Vadapalli | 🟡 In Progress | 🖥️ Web | 20% | TBD |
 | [#45 Donate Page](https://github.com/saayam-for-all/qa/issues/45) | Sriharsha Kotamarthi |  ✅ Done | 🖥️ Web | Sriharsha Kotamarthi | ✅ Done | 🖥️ Web \| 📱 Mobile |100% | TBD |
-| [#43 Profile](https://github.com/saayam-for-all/qa/issues/43) | Lavisha Chhatwani | 🟡 In Progress | 🖥️ Web | Lavisha Chhatwani| ⚪ Not started | — | — | TBD |
+| [#43 Profile](https://github.com/saayam-for-all/qa/issues/43) | Rohith Ankalla | 🟡 In Progress | 🖥️ Web | Rohith Ankalla| ⚪ Not started | — | — | TBD |
 | [#67 Synthetic Testing — Contact Us](https://github.com/saayam-for-all/qa/issues/67) | Unassigned | ⚪ Backlog | — | Unassigned | ⚪ Backlog | — | 0% | TBD |
 | [#57 Build E2E Integration Tests](https://github.com/saayam-for-all/qa/issues/57) | Nirupama Vadapalli | 🟡 In Progress | 🖥️ Web | Nirupama Vadapalli | 🟡 In Progress | 🖥️ Web | — | TBD |
 | [QA-Training #2 / General Tasks](https://github.com/saayam-for-all/qa/issues/2) | N/A | N/A | — | N/A | N/A | — | — | N/A |  [#28 Food and Essentials](https://github.com/saayam-for-all/ba/issues/28) | Rosrathphimean Ou | ⚪ Not started | — | Rosrathphimean Ou | ⚪ Not started | — | — | TBD |
