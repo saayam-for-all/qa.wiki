@@ -31,18 +31,10 @@ This page outlines what our QA team does, how we execute our testing processes, 
 
 **Why QA Matters Here**
 
-Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists to prevent.
-
-**About This Guide**
-This page outlines what our QA team does, how we execute our testing processes, and how quality decisions are made. It is designed to be accessible to everyone on the team—no prior background in testing is required to follow or contribute to our quality practices.
+Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists 
 
 ---
 
-## **What QA Testing Is**
-
-Quality Assurance is the practice of verifying that software behaves as intended **before** users encounter it. It is not just clicking around looking for bugs. It covers:
-
-- **Prevention** — reviewing requirements and designs before code is written, so ambiguity is caught early.
 - **Verification** — checking that each feature does what it was specified to do.
 - **Validation** — checking that the feature actually solves the user's real problem.
 - **Regression protection** — making sure new work does not break what already worked.
