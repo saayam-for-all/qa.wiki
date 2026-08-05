@@ -29,10 +29,6 @@ This page outlines what our QA team does, how we execute our testing processes, 
 
 1. Understanding the product from a user's perspective is the first step to effective testing.
 
-**Why QA Matters Here**
-
-Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists 
-
 ---
 
 - **Verification** — checking that each feature does what it was specified to do.
