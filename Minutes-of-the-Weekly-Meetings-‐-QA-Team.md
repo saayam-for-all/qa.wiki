@@ -27,6 +27,48 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
+<summary>Meeting - 08/07/2026</summary>
+
+## Date & Time
+07 Aug 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+
+## Attendees
+- Vasu Dev Akula
+- Rohith Ankalla
+- Sriharsha Kotamarthi
+
+## Topics Discussed
+
+- Issue #165 – Unable to upload Profile Photo in Profile page: Bug was created and assigned to a developer. Vasu is coordinating with the developer to resolve the issue.
+- Issue #71 – Update Volunteer's Location: Sriharsha completed the issue using the thread and Geo Spatial API.
+- Issue #72 – Communication With Users: Sriharsha is currently working on communication functionality for text, call, and video through WhatsApp.
+- Rohith recently joined the QA team, completed his initial task, and is currently working on Issue #43 – Playwright E2E tests – Profile functionality.
+
+## Action Items
+
+- Vasu: Monitor developer progress and validate the fix for Issue #165 once available
+- Sriharsha: Complete Issue #72 – Communication With Users.
+
+
+</details>
+
+---
+
+<summary>Meeting - 07/17/2026</summary>
+
+## Date & Time
+17 Jul 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama Vadapalli
+
+## Attendees
+- Vasu Dev Akula
+
 <summary>Meeting - 07/24/2026</summary>
 
 ## Date & Time
