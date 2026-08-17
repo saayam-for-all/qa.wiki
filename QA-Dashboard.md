@@ -23,8 +23,8 @@
 | [#44 Profile Photo Page](https://github.com/saayam-for-all/ba/issues/44) | Vasu Akula | 🟡 In Progress | 🖥️ Web | Vasu Akula | ⚪ Not started | — | — | TBD |
 | [#48 Change Password Page](https://github.com/saayam-for-all/ba/issues/48) | Nirupama Vadapalli | ⚪ Not started | — | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#50 Skills Page](https://github.com/saayam-for-all/ba/issues/50) | Sriharsha Kotamarthi | ⚪ Not started | — | Sriharsha Kotamarthi | ⚪ Not started | — | — | TBD |
-| [#54 Log In Page](https://github.com/saayam-for-all/ba/issues/54) | Ritika Munibabu | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
-| [#55 Sign-Up Page](https://github.com/saayam-for-all/ba/issues/55) | Ritika Munibabu | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
+| [#54 Log In Page](https://github.com/saayam-for-all/ba/issues/54) | Ritika Munibabu | ⚪ Not started | — | Ritika Munibabu| ⚪ Not started | — | — | TBD |
+| [#55 Sign-Up Page](https://github.com/saayam-for-all/ba/issues/55) | Ritika Munibabu | ⚪ Not started | — | Ritika Munibabu | ⚪ Not started | — | — | TBD |
 | [#56 Forget Password Page](https://github.com/saayam-for-all/ba/issues/56) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
 | [#57 Bread-crumbs UI](https://github.com/saayam-for-all/ba/issues/57) |Nirupama Vadapalli| ⚪In process| — | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#111 Beneficiary Dashboard — Add Emergency Contact Button](https://github.com/saayam-for-all/prod/issues/111) | Rohith Ankalla | ⚪ Not started | — | Rohith Ankalla | ⚪ Not started | — | — | TBD |
