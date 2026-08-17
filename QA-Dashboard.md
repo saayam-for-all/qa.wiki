@@ -30,4 +30,4 @@
 | [#111 Beneficiary Dashboard — Add Emergency Contact Button](https://github.com/saayam-for-all/prod/issues/111) | Rohith Ankalla | ⚪ Not started | — | Rohith Ankalla | ⚪ Not started | — | — | TBD |
 | [#25 Request Details — More Information](https://github.com/saayam-for-all/ba/issues/25) | Nirupama Vadapalli | ⚪ Not started | — | Nirupama Vadapalli | ⚪ Not started | — | — | TBD |
 | [#67 Google Integration](https://github.com/saayam-for-all/ba/issues/67) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
-| [#68 Facebook Integration](https://github.com/saayam-for-all/ba/issues/68) | Vyshnavi Kothakota | ⚪ Not started | — | Vyshnavi Kothakota | ⚪ Not started | — | — | TBD |
+| [#68 Facebook Integration](https://github.com/saayam-for-all/ba/issues/68) | Rosrathphimean Ou | ⚪ Not started | — | Rosrathphimean Ou | ⚪ Not started | — | — | TBD |
