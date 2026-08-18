@@ -9,14 +9,14 @@
 | [#24](https://github.com/saayam-for-all/ba/issues/24)| Request Details | Emergency Contact | — | Not Started | — | Not Started | 0% | TBD |
 | [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | — | Not Started | — | Not Started | 0% | TBD |
 | [#28](https://github.com/saayam-for-all/ba/issues/28)| Create Help Request | Food and Essentials | — | Not Started | — | Not Started | 0% | TBD |
-| 27 | Create Help Request | Healthcare & Wellbeing | — | Not Started | — | Not Started | 0% | TBD |
-| 28 | Profile | Change Password Page | — | Not Started | — | Not Started | 0% | TBD |
-| 29 | Profile | Skills Page | — | Not Started | — | Not Started | 0% | TBD |
-| 30 | Home | Log In Page | — | Not Started | — | Not Started | 0% | TBD |
-| 31 | Home | Sign-Up Page | — | Not Started | — | Not Started | 0% | TBD |
-| 32 | Home | Forget Password Page | — | Not Started | — | Not Started | 0% | TBD |
-| 33 | Bread-Crumbs UI | Bread-Crumbs UI | — | Not Started | — | Not Started | 0% | TBD |
-| 34 | Integration with Google | Login Page \| Signup | — | Not Started | — | Not Started | 0% | TBD |
-| 35 | Integration with Facebook | Login Page \| Signup | — | Not Started | — | Not Started | 0% | TBD |
-| 36 | Volunteer Location | Update Volunteer's location by calling thread and using Geo Spatial API | — | Not Started | — | Not Started | 0% | TBD |
-| 37 | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button | — | Not Started | — | Not Started | 0% | TBD |
+| [#29](https://github.com/saayam-for-all/ba/issues/29) | Create Help Request | Healthcare & Wellbeing | — | Not Started | — | Not Started | 0% | TBD |
+| [#48](https://github.com/saayam-for-all/ba/issues/48) | Profile | Change Password Page | — | Not Started | — | Not Started | 0% | TBD |
+| [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | — | Not Started | — | Not Started | 0% | TBD |
+| [#54](https://github.com/saayam-for-all/ba/issues/54) | Home | Log In Page | — | Not Started | — | Not Started | 0% | TBD |
+| [#55](https://github.com/saayam-for-all/ba/issues/55) | Home | Sign-Up Page | — | Not Started | — | Not Started | 0% | TBD |
+| [#56](https://github.com/saayam-for-all/ba/issues/56) | Home | Forget Password Page | — | Not Started | — | Not Started | 0% | TBD |
+| [#57](https://github.com/saayam-for-all/ba/issues/57)| Bread-Crumbs UI | Bread-Crumbs UI | — | Not Started | — | Not Started | 0% | TBD |
+| [#67](https://github.com/saayam-for-all/ba/issues/67) | Integration with Google | Login Page \| Signup | — | Not Started | — | Not Started | 0% | TBD |
+| [#68](https://github.com/saayam-for-all/ba/issues/68) | Integration with Facebook | Login Page \| Signup | — | Not Started | — | Not Started | 0% | TBD |
+| [#71](https://github.com/saayam-for-all/ba/issues/71)| Volunteer Location | Update Volunteer's location by calling thread and using Geo Spatial API | — | Not Started | — | Not Started | 0% | TBD |
+| [#111](https://github.com/saayam-for-all/prod/issues/111) | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button | — | Not Started | — | Not Started | 0% | TBD |
