@@ -6,9 +6,9 @@
 
 | Issue ID | Module | Functionality | Manual Owner | Manual Status | Automation Owner | Automation Status | ⚙️ Auto Tested On% | ETA |
 |---:|---|---|---|---|---|---|---:|---|
-| 24 | Request Details | Emergency Contact | — | Not Started | — | Not Started | 0% | TBD |
-| 25 | Request Details | More Information | — | Not Started | — | Not Started | 0% | TBD |
-| 26 | Create Help Request | Food and Essentials | — | Not Started | — | Not Started | 0% | TBD |
+| [#24](https://github.com/saayam-for-all/ba/issues/24)| Request Details | Emergency Contact | — | Not Started | — | Not Started | 0% | TBD |
+| [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | — | Not Started | — | Not Started | 0% | TBD |
+| [#28](https://github.com/saayam-for-all/ba/issues/28)| Create Help Request | Food and Essentials | — | Not Started | — | Not Started | 0% | TBD |
 | 27 | Create Help Request | Healthcare & Wellbeing | — | Not Started | — | Not Started | 0% | TBD |
 | 28 | Profile | Change Password Page | — | Not Started | — | Not Started | 0% | TBD |
 | 29 | Profile | Skills Page | — | Not Started | — | Not Started | 0% | TBD |
