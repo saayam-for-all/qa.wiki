@@ -7,12 +7,12 @@
 | Issue ID | Module | Functionality | Manual Owner | Manual Status | Automation Owner | Automation Status | ⚙️ Auto Tested On% | ETA |
 |---:|---|---|---|---|---|---|---:|---|
 | [#24](https://github.com/saayam-for-all/ba/issues/24)| Request Details | Emergency Contact | Nirupama Vadapalli| Not Started | Nirupama Vadapalli| Not Started | 0% | TBD |
-| [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | Rosrathphimean Ou | Not Started | Rosrathphimean Ou | Not Started | 0% | TBD |
+| [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | Sanvitha Reddy | Not Started | Sanvitha Reddy | Not Started | 0% | TBD |
 | [#28](https://github.com/saayam-for-all/ba/issues/28)| Create Help Request | Food and Essentials | Sriharsha Kotamarthi | Not Started | Sriharsha Kotamarthi | Not Started | 0% | TBD |
 | [#29](https://github.com/saayam-for-all/ba/issues/29) | Create Help Request | Healthcare & Wellbeing | Rohith Ankalla | Not Started | Rohith Ankalla | Not Started | 0% | TBD |
 | [#48](https://github.com/saayam-for-all/ba/issues/48) | Profile | Change Password Page | Ritika Munibabu | Not Started | Ritika Munibabu | Not Started | 0% | TBD |
 | [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | Vasu dev Akula | Not Started |Vasu dev Akula | Not Started | 0% | TBD |
-| [#54](https://github.com/saayam-for-all/ba/issues/54) | Home | Log In Page |  | Not Started | | Not Started | 0% | TBD |
+| [#54](https://github.com/saayam-for-all/ba/issues/54) | Home | Log In Page | Rosrathphimean Ou | Not Started |Rosrathphimean Ou | Not Started | 0% | TBD |
 | [#55](https://github.com/saayam-for-all/ba/issues/55) | Home | Sign-Up Page | | Not Started |  | Not Started | 0% | TBD |
 | [#56](https://github.com/saayam-for-all/ba/issues/56) | Home | Forget Password Page | Sriharsha Kotamarthi | Not Started | Sriharsha Kotamarthi | Not Started | 0% | TBD |
 | [#57](https://github.com/saayam-for-all/ba/issues/57)| Bread-Crumbs UI | Bread-Crumbs UI |  | Not Started |  | Not Started | 0% | TBD |
