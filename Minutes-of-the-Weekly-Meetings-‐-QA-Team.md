@@ -27,6 +27,32 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
+<summary>Meeting - 08/21/2026</summary>
+
+## Date & Time
+21 Aug 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+
+## Attendees
+- Nirupama Vadapalli
+
+## Topics Discussed
+
+- Discussed task assignments with Nirupama and reviewed the current QA testing progress and next steps.
+- Two new volunteers have joined the QA team.
+- Sriharsha has completed the task. Communication With Users (text, call, video through WhatsApp)#72
+
+## Action Items
+
+- New volunteers will complete the required training. After training, they will start working on the assigned tasks.
+- Continue monitoring QA testing progress and task completion.
+
+
+</details>
+---
+
 <summary>Meeting - 08/07/2026</summary>
 
 ## Date & Time
