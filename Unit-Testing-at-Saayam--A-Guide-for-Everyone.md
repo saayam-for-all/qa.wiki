@@ -1,8 +1,8 @@
 # Saayam QA Guide: Unit Testing
 
-Welcome to the Saayam unit testing guide. This page explains what unit testing is, how it is organised across our repositories, and how we track testing health as a team.
+Welcome to the Saayam Unit Testing Guide. This page explains what unit testing is, how it is organized across our repositories, and how we monitor testing health as a team.
 
-Quality at Saayam is not owned by one person. Engineers write the tests, QA tracks the coverage, and product and design rely on the results when deciding what is safe to ship. This guide is written so that anyone on the project — regardless of technical background — can follow along.
+At Saayam, quality is a shared responsibility. Engineers write the tests, QA tracks the coverage, and the product and design teams rely on the results when determining what is safe to ship. This guide is designed so that anyone involved in the project—regardless of their technical background—can follow along.
 
 Please review the section relevant to your role before contributing.
 
@@ -10,9 +10,9 @@ Please review the section relevant to your role before contributing.
 
 ## The Division of Responsibilities
 
-- **Engineers** — write and maintain unit tests alongside the code they ship. A feature is not complete without them.
-- **QA** — maintains the Unit Test Inventory, monitors pass rates and coverage trends, and raises the alarm when a repository drifts.
-- **Product / Tech Leads** — define acceptance criteria clearly enough that they can actually be tested.
+- **Engineers** — Write and maintain unit tests alongside the code they ship. A feature is not complete without them.
+- **QA** — Maintains the Unit Test Inventory, monitors pass rates and coverage trends, and raises the alarm when a repository drifts.
+- **Product / Tech Leads** — Define acceptance criteria clearly enough that they can actually be tested.
 
 ---
 
