@@ -17,6 +17,6 @@
 | [#56](https://github.com/saayam-for-all/ba/issues/56) | Home | Forget Password Page | Sriharsha Kotamarthi | Not Started | Sriharsha Kotamarthi | Not Started | 0% | TBD |
 | [#57](https://github.com/saayam-for-all/ba/issues/57)| Bread-Crumbs UI | Bread-Crumbs UI |  | Not Started |  | Not Started | 0% | TBD |
 | [#67](https://github.com/saayam-for-all/ba/issues/67) | Integration with Google | Login Page \| Signup | | Not Started | | Not Started | 0% | TBD |
-| [#68](https://github.com/saayam-for-all/ba/issues/68) | Integration with Facebook | Login Page \| Signup |Rosrathphimean  | In progress |  | Not Started | 0% | TBD |
+| [#68](https://github.com/saayam-for-all/ba/issues/68) | Integration with Facebook | Login Page \| Signup |Rosrathphimean  | In progress |Rosrathphimean  | Not Started | 0% | TBD |
 | [#71](https://github.com/saayam-for-all/ba/issues/71)| Volunteer Location | Update Volunteer's location by calling thread and using Geo Spatial API |  | Not Started |   | Not Started | 0% | TBD |
 | [#111](https://github.com/saayam-for-all/prod/issues/111) | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button |  | Not Started |  | Not Started | 0% | TBD |
