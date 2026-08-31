@@ -27,6 +27,36 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
+<summary>Meeting - 08/28/2026</summary>
+
+## Date & Time
+28 Aug 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+
+## Attendees
+- Vasu Dev Akula 
+- Phimean Ou
+- Sriharsha Kotamarthi
+
+## Topics Discussed
+
+- Issue #50 – Profile → Skills Page: Vasu has started working on the issue. A bug was identified and created; however, it was closed as the issue requires a request to be raised with the Microservices API team.
+- Issue #68 – Integration with Facebook → Login/Signup Page: Phimean is working on the issue. The IDP test environment has the required option, but the normal test environment does not. Phimean is checking with the developer and will create a bug if required.
+- Issue #29 – Create Help Request → Healthcare & Wellbeing: Phimean has scheduled a call with the BA to discuss the issue and clarify the requirements.
+- Issue #54 – Home → Log In Page: Sriharsha has completed the manual testing for this task.
+
+## Action Items
+
+- Vasu: Raise a request with the Microservices API team for Issue #50.
+- Phimean: Check with the developer regarding the missing option in the normal test environment for Issue #68 and create a bug if required. Attend the scheduled call with the BA to clarify requirements for Issue #29.
+
+
+</details>
+---
+
+
 <summary>Meeting - 08/21/2026</summary>
 
 ## Date & Time
