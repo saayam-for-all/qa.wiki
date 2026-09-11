@@ -27,6 +27,43 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 
+<summary>Meeting - 09/11/2026</summary>
+
+## Date & Time
+11 Sep 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama 
+
+## Attendees
+- Phimean Ou
+- Lavisha Chhatwani
+- Gowtham Prasath
+- Shailee Dave
+
+## Topics Discussed
+
+- Issue #68 – Phimean: Manual testing has been completed, and bugs have been identified and created.
+- Issue #29 – Phimean: Two bugs were created. BA mentioned that the overall issue is closed. I will confirm with the BA whether the issue can officially be considered closed.
+- Issues #54 (Signup Page) & #55 (Login Page): Both issues are planned to be moved to production this week.
+- Issue #65: Rashmi from the Development team is currently working on this issue.
+- New Joiner QA Process: Discussed the QA testing process with new joiners, including:
+* How and where to perform testing.
+* QA testing workflow and expectations.
+* Pull request process and the requirement to create PRs in the QA repository only.
+
+## Action Items
+
+- Pallavi: Confirm with BA the closure status of Issue #29.
+- QA/Dev Team: Proceed with Issues #54 and #55 for production deployment this week.
+- Rashmi (Dev): Continue working on Issue #65.
+
+
+</details>
+---
+
+
 <summary>Meeting - 08/28/2026</summary>
 
 ## Date & Time
