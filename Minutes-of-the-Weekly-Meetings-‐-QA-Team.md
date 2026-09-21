@@ -30,6 +30,39 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 <summary>Meeting - 09/11/2026</summary>
 
 ## Date & Time
+18 Sep 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama 
+- Alisha awat
+
+## Attendees
+- Rohith Ankalla
+- Shailee Dave
+- Vasu
+- Pragna Dalta
+
+## Topics Discussed
+
+- Home → Sign-Up Page – Issue #55 : Vasu is currently working on this task.A defect #1859 has been raised with the Development team.
+Vasu is coordinating with the Development team to resolve the defect and complete the task.
+- Profile → Sign Off Page – Issue #53 :Pragna is currently working on this issue. The task is targeted to be moved to Production in the upcoming week.
+- Emergency Contact Button – Issue #111 : Rohith has completed the manual testing. He has now started working on the automation testing for this task.
+- New QA PM Onboarding: Alisha has recently joined as a PM for the QA team. Her roles and responsibilities were discussed, including coordination and ongoing QA team activities.
+
+
+## Action Items
+
+- Vasu: Coordinate with Development to resolve the defect and complete the task.
+- Rohith: Continue automation testing after completing manual testing.
+
+</details>
+---
+
+<summary>Meeting - 09/11/2026</summary>
+
+## Date & Time
 11 Sep 2026
 
 ## Meeting Lead
