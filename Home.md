@@ -1,195 +1,339 @@
-**QA At Saayam For All**
 
-## **About the Platform**
-Saayam For All is a 501(c)(3) nonprofit building an "Uber for Help" platform—a web and mobile application that connects individuals in need with volunteers and organizations assisting with food, shelter, healthcare, education, and more.
+## Welcome to QA Automation! 👋
 
-| Resource | Link | Description |
-| :--- | :--- | :--- |
-| **Test App** | [test-saayam.netlify.app](https://test-saayam.netlify.app/) | Latest features for testing |
-| **Production App** | [saayam.netlify.app](https://saayam.netlify.app/) | Live production environment |
-| **GitHub Repository** | [github.com/saayam-for-all](https://github.com/saayam-for-all/) | Source code and project files |
+**Saayam For All** is a nonprofit platform that connects people who need help (food, shelter, healthcare, education) with volunteers ready to step in.
 
-## Why QA Matters Here
-Saayam For All is an open-source platform connecting people who need help with volunteers ready to give it. Because a real person on the other end may be in genuine need, a broken request form is never just a cosmetic bug—it represents someone who might not receive help when it matters most. That is the critical issue our QA process exists to prevent.
+To keep everything running smoothly, we use **Playwright**. Think of Playwright as a helpful digital assistant that opens a web browser, clicks buttons, types text, and checks that pages load properly just like a real user would.
 
----
+### 💛 Why Your Work Matters
 
-## About This Guide
-This page outlines what our QA team does, how we execute our testing processes, and how quality decisions are made. It is designed to be accessible to everyone on the team—**no prior background in testing is required** to follow or contribute to our quality practices.
+If a button stops working on our website, someone in need might not be able to ask for help. Playwright automatically checks every page across different web browsers and mobile screen sizes before updates go live, keeping the platform reliable for everyone.
 
-**💡 Getting Started**
+### 🛠️ What You'll Be Doing
 
-1. Before touching any code or testing, please take these initial steps:
+1. **Write** simple tests for a specific webpage.
+2. **Run** the tests to see if the page behaves as expected.
+3. **Report** bugs if anything looks broken or out of place.
 
-1. Go to [test-saayam.netlify.app](https://test-saayam.netlify.app/).
+**Zero experience? ** No problem.** Follow these steps **in order** your very first task will take about **2 hours**. Let's dive in! 🚀
 
-1. Create an account.
+> ⚠️ **Follow every step. ** Don't guess.** Any doubt → stop and ask your Lead.
 
-1. Submit a test help request and explore the available categories.
-
-1. Understanding the product from a user's perspective is the first step to effective testing.
-
----
-
-- **Verification** — checking that each feature does what it was specified to do.
-- **Validation** — checking that the feature actually solves the user's real problem.
-- **Regression protection** — making sure new work does not break what already worked.
-
-A defect caught at the requirements stage costs a fraction of one caught in production. That principle — **shift left** — drives most of how we operate.
-
----
-
-##** Who We Are**
-
-| Role | Who | What they own |
-|---|---|---|
-| **Project Manager** | Pallavi Sonawane, Nirupama Vadapalli | Scope, milestones, cross-team alignment |
-| **TPM / QA Lead** | Nirupama Vadapalli, Sriharsha Kotamarthi | Test strategy, bug triage, Go/No-Go calls, backlog health |
-| **Manual QA Tester** | QA team | Test case design, edge cases, functional / smoke/regression across the device matrix |
-| **Automation Engineer (SDET)** | QA team | Playwright suites in the QA repo, run via GitHub Actions |
-
-**### Who to contact**
-| Area | Contact | Channel |
-| :--- | :--- | :--- |
-| Test strategy & bug triage | Nirupama Vadapalli, Sriharsha Kotamarthi | Tag the GitHub issue, or QA WhatsApp |
-| Requirements & scope | Pallavi Sonawane, Nirupama Vadapalli | QA WhatsApp |
-| **Security findings** | Leads only | **Private channel — never GitHub or WhatsApp** |
-| Escalation | Rao Bhethanabotla (Org Lead / Scrum) | Escalation only — if no reply from Leads or PM within 48 hours |
-| Offer letters | Sharanya Gowda | WhatsApp |
-| Access issues | Access Hub | [Google Form](#) |
-
-
-**> **Security rule:**** if you are unsure whether something counts as a security issue, treat it as one. Report privately first; we can always downgrade it later.
-
-###** Links**
-
-- **QA repository:** https://github.com/saayam-for-all/qa
-- **Test environment:** https://test-saayam.netlify.app/
-- **Browser & device matrix:** Chrome, Firefox, Safari — desktop and mobile
-- **Team meeting:** Fridays, 11:30 AM
-
----
-
-**## How a Defect Moves**
-
-```mermaid
-flowchart LR
-    A([Issue assigned]) --> B[Review<br/>requirements]
-    B --> C[Write<br/>test cases]
-    C --> D[Execute<br/>on matrix]
-    D --> E{Defect<br/>found?}
-
-    E -->|Yes| F[File: steps,<br/>logs, severity]
-    F --> G[Triage sets<br/>P0–P3]
-    G --> H[Fix + retest]
-    H --> E
-
-    E -->|No| J[Automate<br/>stable paths]
-    J --> K([Sign-off])
-
-    style A fill:#e2e8f0,stroke:#94a3b8,color:#0f172a
-    style K fill:#0f766e,stroke:#0f766e,color:#fff
-    style E fill:#fef3c7,stroke:#d97706,color:#0f172a
-```
-
-**Severity vs. Priority.** If requirements are unclear at any point, ask the PM or BA before writing test cases—never guess the intent. Updating the QA Dashboard is a prerequisite for sign-off, not a separate step.
-
----
-
-**## What We Test**
-
-Every issue is assessed against each category below, regardless of whether all apply.
-
-| Category | Type | What it checks |
-| :--- | :--- | :--- |
-| **Functional** | Unit | Individual functions. Developer-owned; QA reviews coverage gaps. |
-| | Integration | Seams between frontend, backend, and third-party services. |
-| | Interface / API | Status codes, payload shape, auth, error handling. |
-| | System | The full build on the test environment before each release. |
-| | Smoke | Quick first pass on every deploy. If it fails, testing stops. |
-| | Sanity | Focused re-check after a fix, before the defect is closed. |
-| | Regression | Did new work break old work? Automated where stable, manual where the screen is still changing. |
-| | Acceptance | The core journey, walked as a real requester and as a real volunteer. |
-| **Non-functional** | Compatibility | Chrome, Firefox, Safari — desktop and mobile. Every issue, every time. |
-| | Accessibility | Keyboard navigation, focus order, ARIA roles, colour contrast, screen reader pass. |
-| | Usability | Can someone complete the core journey with no guidance or prior knowledge? |
-| | Responsive / UI | Overflow, tap target size, readability at mobile widths. |
-| | Performance | Page load, time to interactive, API latency. |
-| | Load | Realistic requester and volunteer traffic against core endpoints. |
-| | Stress | Does it degrade gracefully under pressure, or fall over entirely? |
-| | Volume | Long request lists, bulk records, deep histories. |
-| | Reliability | Sustained sessions without state loss or silent logout. |
-| | Localisation | Copy accuracy; date, number, and name formatting. |
-
-###** Security**
-
-**Findings go to a lead privately** — never into a public issue or pull request.
-
-**Execution methods:** black box, white box, grey box · manual and automated.
-
-## **How We Work**
-
-QA at Saayam runs downstream of development. When a feature is coded and ready for release, it is logged in the QA repository, and the PM assigns it to a tester. That tester reads the BRD, the existing test cases, and the known issues for the area before executing anything. Work moves through Scrum sprints, tracked on a Kanban-style board spanning all Saayam repositories.
-1. **Start from the BRD, not the screen.** Read the requirement, existing test cases, and known issues before you test. If the BRD is unclear or missing, ask the PM or BA — never infer intent from the UI.
-2. **Test the matrix, not your machine.** A desktop Chrome pass is not a pass.
-3. **Report severity, not priority.** Describe impact and blast radius; the P-number is set by devs and leads at triage.
-4. **Automate stable paths only.** Brittle tests against churning screens erode trust faster than no suite at all.
-5. **Escalate security privately.** Always — never in a public issue or pull request.
-6. **Document in the wiki or a commentable Google Doc.** Not in circulated Office attachments.
-7. **Keep the board current.** An issue's state on the Kanban board is the single source of truth for its status.
----
-
-## **Release Go / No-Go**
-
-```mermaid
-flowchart LR
-    S([Build ready]) --> A{P0 / P1<br/>on core?}
-    A -->|No| B{Smoke<br/>passing?}
-    B -->|Yes| C{Matrix<br/>covered?}
-    C -->|Yes| D{Security<br/>clear?}
-    D -->|Yes| E{Dashboard<br/>current?}
-    E -->|Yes| G([GO])
-
-    A -->|Yes| N([NO-GO])
-    B -->|No| N
-    C -->|No| N
-    D -->|No| N
-    E -->|No| N
-
-    style G fill:#0f766e,stroke:#0f766e,color:#fff
-    style N fill:#b91c1c,stroke:#b91c1c,color:#fff
-    style S fill:#e2e8f0,stroke:#94a3b8,color:#0f172a
-```
-
-**A Go may still have documented exceptions, each with a named owner and a target completion date recorded in the sign-off comment. No exception is left open-ended.**
-
-##** Health Metrics**
-
-Reported by the QA Lead at the Friday meeting and mirrored on the QA Dashboard.
-
-| Metric | Current |
+| What | Where |
 |---|---|
-| Open defects by severity | — |
-| Defects escaped to production (last 30 days) | — |
-| Median time from file to fix | — |
-| Core journey automation coverage | — |
-| Builds signed off without exception (last 5 releases) | — 
+| 📌 All Pull Requests go to | [[saayam-for-all/qa](https://github.com/saayam-for-all/qa)](https://github.com/saayam-for-all/qa) → branch **`test`** |
+| 🌐 Test website | [[test-saayam.netlify.app](https://test-saayam.netlify.app/)](https://test-saayam.netlify.app) (never test on the live site) |
+| 📝 Your tasks | [[QA Issues](https://github.com/saayam-for-all/qa/issues)](https://github.com/saayam-for-all/qa/issues) |
 
-### Useful Links
+---
 
-| Resource | Link |
-| :--- | :--- |
-| Test app | [test-saayam.netlify.app](https://test-saayam.netlify.app) |
-| Production app | [saayam.netlify.app](https://saayam.netlify.app) |
-| QA repository | [saayam-for-all/qa](https://github.com/saayam-for-all/qa) |
-| Data repo issues | [saayam-for-all/data/issues](https://github.com/saayam-for-all/data/issues) |
-| New volunteer onboarding | [Onboarding wiki](https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding) |
-| Architecture | [Architecture wiki](https://github.com/saayam-for-all/docs/wiki/Architecture) |
-| Access Hub form | [Google Form](https://forms.gle/Mg8J3fSvA7AAHVxq5) |
-| Saayam YouTube | [@SaayamForAll1](https://youtube.com/@SaayamForAll1) |
+## 🔁 How It Works (the big picture)
 
-**Browser & device matrix:** Chrome, Firefox, Safari — desktop and mobile
+```
+Your branch ──PR──▶ test ──▶ ⚙️ Auto Check runs tests ──▶ ✅ Lead merges
+```
 
-**Team meeting:** Fridays, 11:30 AM
-**Team meeting:** Fridays, 11:30 AM
+- You only ever send PRs to **`test`**. Nothing else.
+- **Auto Check** = GitHub runs your tests by itself and shows ✅ green (pass) or ❌ red (fail) on your PR.
+- The Lead merges when the Auto Check is green.
 
+---
+
+## Step 1: Try the App
+
+1. Open [[test-saayam.netlify.app](https://test-saayam.netlify.app/)]
+2. Create an account
+3. Submit a test help request
+4. Click every menu and page
+
+---
+
+## Step 2: Get Your Task
+
+1. Open [[QA Issues](https://github.com/saayam-for-all/qa/issues)](https://github.com/saayam-for-all/qa/issues)
+2. Find the issue **assigned to you**
+3. Write down the issue number (example: `#42`)
+
+---
+
+## Step 3: Fork the Repo
+
+1. Open [[github.com/saayam-for-all/qa](https://github.com/saayam-for-all/qa)](https://github.com/saayam-for-all/qa)
+2. Click **Fork** (top right) → **Create fork**
+
+---
+
+## Step 4: Open Codespace
+
+1. Go to **your fork**: `github.com/YOUR_USERNAME/qa`
+2. Click green **`<> Code`** → **Codespaces** → **Create codespace on test**
+3. Wait 1–2 minutes. The terminal is at the bottom.
+
+---
+
+## Step 5: Setup (copy → paste → Enter)
+
+Replace `YOUR_USERNAME` with your GitHub name. Run each line one by one:
+
+```bash
+git remote set-url origin https://github.com/YOUR_USERNAME/qa.git
+git remote add upstream https://github.com/saayam-for-all/qa.git
+git fetch upstream
+git checkout test
+git pull upstream test
+npm install
+npx playwright install --with-deps chromium firefox webkit
+```
+
+---
+
+## Step 6: Make Your Branch
+
+Always make a **new branch** for each task:
+
+```bash
+git checkout -b feature/about-page-tests
+```
+
+(Change `about-page` to your page name.)
+
+---
+
+## Step 7: Write Your Test
+
+1. Open the `tests` folder on the left
+2. Right-click → **New File** → name it after your page, like `about-page.spec.js`
+3. Paste this and change the **2 lines marked ←**:
+
+```javascript
+const { test, expect } = require('@playwright/test');
+
+const PAGE = '/about';        // ← your page
+const HEADING = 'About Us';   // ← main heading on that page
+
+test.describe('Page check', () => {
+  test.beforeEach(async ({ page }) => { await page.goto(PAGE); });
+
+  test('page opens', async ({ page }) => {
+    await expect(page).toHaveURL(new RegExp(PAGE));
+  });
+
+  test('heading is visible', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: HEADING })).toBeVisible();
+  });
+
+  test('no broken images', async ({ page }) => {
+    await page.waitForLoadState('networkidle');
+    for (const img of await page.locator('img').all()) {
+      expect(await img.evaluate(e => e.naturalWidth > 0)).toBe(true);
+    }
+  });
+
+  test('no undefined / null / NaN text', async ({ page }) => {
+    const text = await page.locator('body').innerText();
+    expect(text).not.toMatch(/\bundefined\b|\bnull\b|\bNaN\b/);
+  });
+});
+```
+
+✅ **Rule:** Always use `/about`, never a full website link.
+💡 **Click a button:** `await page.getByRole('button', { name: 'Submit' }).click();`
+💡 **Type in a box:** `await page.getByLabel('Email').fill('test@example.com');`
+
+---
+
+## Step 8: Run the Test
+
+```bash
+npx playwright test tests/about-page.spec.js
+```
+
+It runs on **6 browsers**: Chrome, Firefox, Safari desktop and mobile.
+
+---
+
+## Step 9: Check Failures
+
+For each failure, open the page yourself and try it:
+
+| What you see | What to do |
+|---|---|
+| Page works fine for you | Your test is wrong → fix your test |
+| Page is really broken | It's a bug → report it (Step 10) |
+
+Same error on all 6 browsers = **one bug**, not six.
+
+---
+
+## Step 10: Report a Bug
+
+Create a new issue and fill in:
+
+```
+Page:
+Steps:
+Expected:
+Actual:
+Browsers:
+Screenshot:
+```
+
+- ❌ Don't add P0 / P1 / P2
+- 🔒 Security problem? **Don't post it.** Tell your Lead privately.
+
+---
+
+## Step 11: Push Your Work
+
+```bash
+unset GITHUB_TOKEN
+gh auth login
+gh auth setup-git
+git add tests/about-page.spec.js
+git commit -m "test: add Playwright tests for #42"
+git push -u origin feature/about-page-tests
+```
+
+For `gh auth login`, choose: **GitHub.com → HTTPS → Yes → Login with a web browser**.
+
+⚠️ Always push **before** closing Codespace or your work is lost.
+
+---
+
+## Step 12: Open a Pull Request
+
+**FROM:** your fork → your branch
+**TO:** `saayam-for-all/qa` → **`test`**
+
+### Easy way
+1. Open your fork: `github.com/YOUR_USERNAME/qa`
+2. Click green **Compare & pull request**
+
+### If you don't see that button
+1. Open [[github.com/saayam-for-all/qa/compare](https://github.com/saayam-for-all/qa/compare)](https://github.com/saayam-for-all/qa/compare)
+2. Click **compare across forks**
+3. Set the 4 boxes:
+
+| Box | Choose |
+|---|---|
+| base repository | `saayam-for-all/qa` |
+| base | `test` |
+| head repository | `YOUR_USERNAME/qa` |
+| compare | your branch |
+
+### Fill in the PR
+- **Title:** `test: add Playwright tests for #42`
+- **Description:**
+  ```
+  Closes #42
+
+  What I tested:
+  - Page opens
+  - Heading visible
+  - No broken images
+  - No undefined/null / NaN text
+
+  Bugs found: (link or "None")
+  ```
+- Click **Create pull request**
+
+---
+
+## Step 13: After the PR
+
+- ⚙️ The Auto Check runs your tests automatically (see the **Checks** box at the bottom of your PR)
+- ❌ **Red?** Fix your file, then:
+  ```bash
+  git add tests/about-page.spec.js
+  git commit -m "fix: update tests"
+  git push
+  ```
+  The PR updates by itself. **Don't open a new PR. ****
+- ✅ **Green?** Share the PR link with your Lead. The Lead merges it.
+
+🎉 **Done!**
+
+---
+
+## 🆘 Stuck? Quick Fixes
+
+| Problem | Fix |
+|---|---|
+| `403 Forbidden` on push | Redo Step 5 (remotes) + Step 11 (login) |
+| `require is not defined` | Config must be named `playwright.config.cjs` |
+| "resolved to 2 elements" | Be more specific add `{ exact: true }` |
+| Timeout | Check the button/text name on the real page |
+| "There isn't anything to compare" | Use **compare across forks**, pick your fork + your branch |
+| PR shows files you didn't change | Base must be **`test`** |
+| Terminal stuck on paste | Open a new terminal tab (**+**) |
+
+**Still stuck? ** Stop and ask your Lead. **** Asking is always okay. **
+
+---
+
+## ✅ Before You Submit
+
+- [ ] One `.spec.js` file in `tests/.`
+- [ ] Only `/page` paths, no full links
+- [ ] Ran on all 6 browsers
+- [ ] Bugs reported (only once each)
+- [ ] PR goes to **`test`**
+- [ ] PR says `Closes #NN.`
+
+---
+
+# 🔒 For Leads Only One-Time Setup
+
+Do this once. After that, your only job is merging green PRs.
+
+### 1. Make `test` the default branch
+**Settings → General → Default branch → ⇄ → `test` → Update**
+
+### 2. Protect `test`
+**Settings → Rules → Rulesets → New branch ruleset**
+- Name: `protect-test` · Enforcement: **Active**
+- Bypass list: **leads only**
+- Target: include pattern `test.`
+- Tick: **Restrict deletions**, **Block force pushes**, **Require a pull request**, **Require status checks → `playwright`**
+- **Create**
+
+### 3. Remove `dev`
+- Copy `LICENSE` into `test` if it isn't there
+- **Branches → `dev` → 🗑️ Delete**
+
+### 4. Add the Auto Check
+Create `.github/workflows/pr-check.yml` on `test`:
+
+```yaml
+name: PR Check
+on:
+  pull_request:
+    branches: [test]
+jobs:
+  playwright:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          npm ci || npm install
+          npx playwright install --with-deps chromium firefox webkit
+      - name: Block wrong files
+        run: |
+          BAD=$(git diff --name-only origin/test...HEAD | grep -E 'node_modules|playwright-report|test-results' || true)
+          if [ -n "$BAD" ]; then echo "Remove: $BAD"; exit 1; fi
+      - name: Run changed tests
+        run: |
+          FILES=$(git diff --name-only origin/test...HEAD -- 'tests/*.spec.js' | tr '\n' ' ')
+          if [ -n "$FILES" ]; then npx playwright test $FILES --reporter=html; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: playwright-report, path: playwright-report/ }
+```
+
+### 5. Weekly (5 minutes)
+- Open [[Pull requests](https://github.com/saayam-for-all/qa/pulls)](https://github.com/saayam-for-all/qa/pulls)
+- Auto Check ✅ green → **Squash and merge**
+- Spot-check one random PR for quality
