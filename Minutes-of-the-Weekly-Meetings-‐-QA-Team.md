@@ -57,7 +57,8 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 - Vasu: Coordinate with Development to resolve the defect and complete the task.
 - Rohith: Continue automation testing after completing manual testing.
 
-</details>
+</details> 
+
 ---
 
 <detail>
@@ -95,7 +96,9 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 
 </details>
+
 ---
+
 <detail>
 
 <summary>Meeting - 08/28/2026</summary>
