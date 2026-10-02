@@ -26,7 +26,7 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 ---
-
+<detail>
 <summary>Meeting - 09/11/2026</summary>
 
 ## Date & Time
@@ -60,6 +60,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 ---
 
+<detail>
 <summary>Meeting - 09/11/2026</summary>
 
 ## Date & Time
@@ -95,7 +96,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-
+<detail>
 
 <summary>Meeting - 08/28/2026</summary>
 
@@ -125,7 +126,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-
+<detail>
 
 <summary>Meeting - 08/21/2026</summary>
 
@@ -152,7 +153,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-
+<detail>
 <summary>Meeting - 08/07/2026</summary>
 
 ## Date & Time
@@ -182,7 +183,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 
 ---
-
+<detail>
 <summary>Meeting - 07/17/2026</summary>
 
 ## Date & Time
@@ -227,7 +228,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 
 ---
-
+<detail>
 <summary>Meeting - 07/17/2026</summary>
 
 ## Date & Time
@@ -254,7 +255,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 
 ---
-
+<detail>
 <summary>Meeting - 07/10/2026</summary>
 
 ## Date & Time
@@ -287,7 +288,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 
 ---
-
+<detail>
 <summary>Meeting - 05/22/2026</summary>
 
 ## Date & Time
@@ -335,7 +336,7 @@ Maurvika Jadhav
 - Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
 
 
-<details>
+</details>
 ---
 <details>
 <summary> Meeting – 04/03/2026 </summary>
@@ -373,7 +374,7 @@ Maurvika Jadhav
 - Vasu and Namrata to complete onboarding activities, including required trainings and access setup.
 
 
-<details>
+</details>
 ---
 
 <details>
