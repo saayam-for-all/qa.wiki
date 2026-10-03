@@ -27,35 +27,40 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
-<summary>Meeting - 09/18/2026</summary>
+<summary>Meeting - 10/02/2026</summary>
 
 ## Date & Time
-18 Sep 2026
+02 Oct 2026
 
 ## Meeting Lead
 - Pallavi Sonawane
 - Nirupama 
-- Alisha awat
+- Alisha Rawat
+- Jeevan Deep Borugadda (Project Manager Lead)
 
 ## Attendees
 - Rohith Ankalla
 - Shailee Dave
 - Vasu
-- Pragna Dalta
+- Vyshnavi
+- Kamlesh
 
 ## Topics Discussed
 
-- Home → Sign-Up Page – Issue #55 : Vasu is currently working on this task.A defect #1859 has been raised with the Development team.
-Vasu is coordinating with the Development team to resolve the defect and complete the task.
-- Profile → Sign Off Page – Issue #53 :Pragna is currently working on this issue. The task is targeted to be moved to Production in the upcoming week.
-- Emergency Contact Button – Issue #111 : Rohith has completed the manual testing. He has now started working on the automation testing for this task.
-- New QA PM Onboarding: Alisha has recently joined as a PM for the QA team. Her roles and responsibilities were discussed, including coordination and ongoing QA team activities.
+- Emergency Contact Button – Issue #111: Rohith provided an update on the task. He completed the manual testing but encountered an issue while creating a service request. He coordinated with the BA team regarding the issue. Nirupama asked him to recheck the issue, record a 5-second video demonstrating the issue, upload it to GitHub, and follow up with her.
+- Profile Photo Page - Issue #44: Kamlesh, a new team member, provided an update on his assigned task. He completed the manual testing for the issue. The first four test cases were successful, while TC05 failed. He needs to upload the relevant details/evidence to GitHub and coordinate with Nirupama for further guidance.
+- Sign-Up Page – Issue #55: Vasu is continuing to work on this task. The previously reported Defect #1869 is still open, and Vasu is currently waiting for clarification regarding the defect. Once clarified, he will proceed with the task. Vasu is also scheduled to work on Issue #56.
+- Forget Password Page - Issue #56: Vyshnavi also worked on this issue and completed the manual testing. She encountered an issue and communicated the details to the BA team. As Vasu is now working on Issue #56, Vyshnavi will hand over all the relevant information and findings to him to ensure continuity and avoid duplication of work. Vyshnavi has now moved on to Issue #68.
+- Project Guidance and Expectations: Jeevan, the Project Manager Lead, provided guidance to Alisha, Pallavi, and Nirupama regarding the team's upcoming activities, responsibilities, coordination, and expectations. The discussion focused on how the team should proceed with ongoing QA activities and coordination moving forward.
 
 
 ## Action Items
 
-- Vasu: Coordinate with Development to resolve the defect and complete the task.
-- Rohith: Continue automation testing after completing manual testing.
+- Rohith: Recheck the service request issue for Issue #111, record a 5-second video demonstrating the issue, upload it to GitHub, and follow up with Nirupama.
+- Kamlesh: Upload the relevant evidence/details for the failed TC05 under Issue #44 to GitHub and coordinate with Nirupama for further action.
+- Vasu: Follow up on the clarification for Defect #1869 under Issue #55 and proceed with Issue #56.
+- Vyshnavi: Hand over all findings and information related to Issue #56 to Vasu and continue working on Issue #68.
+- Alisha, Pallavi & Nirupama: Follow the guidance and expectations shared by Jeevan regarding upcoming QA activities and team coordination.
 
 
 </details>
@@ -69,7 +74,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 ## Meeting Lead
 - Pallavi Sonawane
 - Nirupama 
-- Alisha awat
+- Alisha Rawat
 
 ## Attendees
 - Rohith Ankalla
