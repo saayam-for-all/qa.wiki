@@ -379,7 +379,6 @@ Maurvika Jadhav
 
 </details>
 ---
-
 <details>
 <summary> Meeting – 03/20/2026 </summary>
 
@@ -395,6 +394,9 @@ Maurvika Jadhav
 - Git access should be given to new team members
 - Tasks should be assigned to existing team members. 
 
+
+</details>
+---
 <details>
 <summary> Meeting – 03/06/2026 </summary>
 
@@ -423,6 +425,10 @@ Maurvika Jadhav
 ### Playwright E2E tests - Request Details > Voluntary Organizations functionality #56
 - The task has been completed by Vyashnavi
 
+
+</details>
+---
+<details>
 <summary> Meeting – 01/16/2026 </summary>
 
 ## Date & Time
@@ -521,12 +527,10 @@ Maurvika Jadhav
 - Collaborate during the holiday window as availability permits.
 - Prepare to resume full development pace starting January 5th.
 
+
 </details>
-
-
 ---
 <details>
-
 <summary> Meeting – 12/19/2025 </summary>
 
 ## Date & Time
@@ -630,11 +634,10 @@ Maurvika Jadhav
 - Collaborate during the holiday window as availability permits.
 - Prepare to resume full development pace starting January 5th.
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary> Meeting - 12/05/2025 </summary>
 
 ### Date & Time: 12/05/2025 11:30 AM PST
@@ -713,10 +716,8 @@ Sharanya
 
 
 </details>
-
 ---
 <details>
-
 <summary> Meeting - 11/20/2025 </summary>
 
 ### Date & Time:
@@ -832,12 +833,10 @@ Rao, Sharanya
 *  Sharanya to take ownership of all synthetic test cases and ensure they run periodically on EC2.
 *  Validate synthetic test workflows including form submission and email verification.
 
+
 </details>
-
 ---
-
 <details>
-
 <summary> Meeting - 11/07/2025 </summary>
 
 ### Date & Time:
@@ -907,12 +906,10 @@ Rao, Sharanya
 5. Team to learn about internationalization (i18n) and localization (l10n) concepts and apply them during testing.
 6. Thrilok to file a bug report for dashboards missing page titles.
 
+
 </details>
-
 ---
-
 <details>
-
 <summary>Meeting -10/17/2025</summary>
 
 ### Date & Time:
@@ -1045,10 +1042,8 @@ Review existing test case matrices from the Selenium phase to identify potential
 
 
 </details>
-
 ---
 <details> 
-
 <summary>Meeting - 10/03/2025</summary>
 
 ### Date & Time:
@@ -1110,11 +1105,10 @@ All QA members are instructed to ping Oscar directly for support or clarificatio
 - All new or existing members to ping Oscar directly for guidance, task clarification, or support.
 - Sharanya to redirect new joiners to Oscar and oversee onboarding and task assignments.
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 09/19/2025</summary>
 
 ### Date & Time:
@@ -1195,11 +1189,10 @@ Rao, Sharanya
 - Each repo will have designated QA ownership for accountability.
 - MoM will continue to be maintained after every team meeting.
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 09/12/2025</summary>
 
 ### Date & Time:
@@ -1269,11 +1262,10 @@ Sharanya
 - Yashwanth to receive first formal QA task post-training.
 - Mayur to take responsibility for Kanban board updates based on GitHub issue assignments.
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 09/05/2025</summary>
 
 ### Date & Time:
@@ -1345,11 +1337,10 @@ Sharanya
 - A consolidated communication group with DevSecOps will be created to avoid confusion.
 - Kanban board to be revisited and aligned with QA team needs.
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 08/29/2025</summary>
 
 ### Date & Time:
@@ -1419,11 +1410,10 @@ Sharanya, Shivi
 - Move forward with parallel work on web and mobile app automation where feasible.
 - Oscar confirmed as an additional QA lead to support coordination and communication along and will guide Mirza in this.
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 08/22/2025</summary>
 
 ### Date & Time:
@@ -1483,11 +1473,10 @@ Sharanya
 
 - Prioritize finishing all web app automation before moving to mobile app automation.
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 08/15/2025</summary>
 
 ### Date & Time:
@@ -1569,12 +1558,10 @@ Sharanya, Ajay
 
 - Signup, login, and dashboard pages are current priority focus areas.
 
+
 </details>
-
 ---
-
 <details>
-
 <summary>Meeting - 08/08/2025</summary>
 
 ### Date & Time:
@@ -1682,11 +1669,10 @@ Rao, Sharanya
 
 - Going forward, QA team to be involved in sanity testing before production releases
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 08/01/2025</summary>
 
 ### Date & Time:
@@ -1805,11 +1791,10 @@ Ajay, Sharanya
 
 - Selenium and Pytest will be the standard tools for test automation training
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 07/25/2025</summary>
 
 ### Date & Time:
@@ -1915,10 +1900,8 @@ Shivi Sahai
 
 
 </details>
-
 ---
 <details>
-
 <summary>Meeting - 07/18/2025</summary>
 
 ### Date & Time:
@@ -1989,11 +1972,10 @@ Shivi Sahai
 - Strengthen communication using the WhatsApp group.
 - Encourage detailed and consistent documentation practices.
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 07/11/2025</summary>
 
 ### Date & Time:
@@ -2071,11 +2053,10 @@ Shivi Sahai
 - Strengthen communication using the WhatsApp group.
 - Encourage detailed and consistent documentation practices.
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 05/30/2025</summary>
 
 ### Date & Time:
@@ -2166,11 +2147,10 @@ Shivi Sahai
 
 - Encourage consistent documentation and tracking.
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 05/23/2025</summary>
 
 ### Date & Time:
@@ -2243,11 +2223,10 @@ Shivi Sahai
 
 - Use the WhatsApp group for better communication and onboarding support
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 05/16/2025</summary>
 
 ### Date & Time:
@@ -2324,11 +2303,10 @@ Shivi Sahai
 
 - Use the WhatsApp group for better communication and onboarding support
 
-</details>
 
+</details>
 ---
 <details> 
-
 <summary>Meeting - 05/09/2025</summary>
 
 ### Date & Time:
@@ -2394,11 +2372,10 @@ Shivi Sahai
 
 - Support Oscar via pair programming to ease workload and improve testing velocity.
 
-</details>
 
+</details>
 ---
 <details>  
-
 <summary>Meeting - 04/14/2025</summary>  
 
 ### Date & Time:  
@@ -2453,11 +2430,10 @@ Shivi Sahai
 * Created a **WhatsApp group** dedicated to QA training and collaboration.  
 * Improve task structure and visibility on GitHub to avoid confusion.  
 
-</details>
 
+</details>
 ---
 <details>
-
 <summary>Meeting - 04/07/2025</summary>
 
 ### Date & Time:
@@ -2524,6 +2500,6 @@ Oscar proposed creating a QA training WhatsApp group to streamline discussions a
 
 - Improve GitHub organization and promote pair working to enhance productivity and engagement.
 
-</details>
 
+</details>
 ---
