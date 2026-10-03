@@ -27,7 +27,7 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <detail>
-<summary>Meeting - 09/11/2026</summary>
+<summary>Meeting - 09/18/2026</summary>
 
 ## Date & Time
 18 Sep 2026
@@ -194,6 +194,10 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 ## Attendees
 - Vasu Dev Akula
 
+
+</details>
+---
+<detail>
 <summary>Meeting - 07/24/2026</summary>
 
 ## Date & Time
@@ -285,7 +289,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 ---
 <detail>
-<summary>Meeting - 05/22/2026</summary>
+<summary> Meeting - 05/22/2026 </summary>
 
 ## Date & Time
 22 May 2026
