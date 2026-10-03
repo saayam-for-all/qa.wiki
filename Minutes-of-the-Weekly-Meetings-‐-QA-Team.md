@@ -26,7 +26,7 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
 ---
-<detail>
+<details>
 <summary>Meeting - 09/18/2026</summary>
 
 ## Date & Time
@@ -58,9 +58,9 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 - Rohith: Continue automation testing after completing manual testing.
 
 
-</details> 
+</details>
 ---
-<detail>
+<details>
 <summary>Meeting - 09/11/2026</summary>
 
 ## Date & Time
@@ -96,7 +96,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 08/28/2026</summary>
 
 ## Date & Time
@@ -125,8 +125,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
-
+<details>
 <summary>Meeting - 08/21/2026</summary>
 
 ## Date & Time
@@ -152,7 +151,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 08/07/2026</summary>
 
 ## Date & Time
@@ -181,7 +180,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 07/17/2026</summary>
 
 ## Date & Time
@@ -197,7 +196,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 07/24/2026</summary>
 
 ## Date & Time
@@ -229,7 +228,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 07/17/2026</summary>
 
 ## Date & Time
@@ -255,7 +254,7 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 </details>
 ---
-<detail>
+<details>
 <summary>Meeting - 07/10/2026</summary>
 
 ## Date & Time
@@ -284,61 +283,6 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 - Phimen to discuss the proposed feature update for task #47 with Rao during Monday's meeting.
 - Vasu to coordinate with the development team to resolve the UI alignment issue for task #50.
 - Namrata to complete task #47 by Monday EOD.
-
-
-</details>
----
-<detail>
-
-
-</details>
----
-<details>
-<summary> Meeting – 04/10/2026 </summary>
-
-## Date & Time
-- 04/10/2026 | 11:30 AM PST
-
-## Meeting Lead
-- Sharanya, Pallavi
-
-## Attendees
-- Thrilok Gopidinne  
-- Aravind Chittiprolu
-
-## Topics Discussed
-
-- Discussed assigning QA resources for each issue on the 1.0 MVP page.
-- Issue Synthetic testing for Contact us page flow #67 has been assigned to Aravind
-
-## Action Items
-- Pallavi to share the list of active QA team members with Thrilok 
-- Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
-
-
-</details>
----
-<details>
-<summary> Meeting – 04/10/2026 </summary>
-
-## Date & Time
-- 04/10/2026 | 11:30 AM PST
-
-## Meeting Lead
-- Sharanya, Pallavi
-
-## Attendees
-- Thrilok Gopidinne  
-- Aravind Chittiprolu
-
-## Topics Discussed
-
-- Discussed assigning QA resources for each issue on the 1.0 MVP page.
-- Issue Synthetic testing for Contact us page flow #67 has been assigned to Aravind
-
-## Action Items
-- Pallavi to share the list of active QA team members with Thrilok 
-- Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
 
 
 </details>
