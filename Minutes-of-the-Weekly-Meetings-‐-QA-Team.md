@@ -289,27 +289,6 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 </details>
 ---
 <detail>
-<summary> Meeting - 05/22/2026 </summary>
-
-## Date & Time
-22 May 2026
-
-## Meeting Lead
-Maurvika Jadhav
-
-## Attendees
-- Vasu Dev Akula
-- Yamini Yukta
-
-## Topics Discussed
-
-- Vasu Dev Akula required assistance regarding the “Forgot Password” page task assigned to him. He needed support and clarification from the Developer Lead to proceed further with the task. Although he had previously reached out to the Developer Lead, no response had been received at the time of discussion. A follow-up attempt was also made from my end; however, a response is still pending.
-- Yamini Yukta required assistance with the assignment process for her “Onboarding and Training” issue. Guidance and support were provided to ensure the issue was successfully assigned and tracked appropriately.
-
-## Action Items
-
-- Follow up with the Developer Lead regarding the pending support request for the “Forgot Password” page task.
-- Continue providing assistance related to onboarding and issue assignment whenever required.
 
 
 </details>
@@ -335,6 +314,57 @@ Maurvika Jadhav
 ## Action Items
 - Pallavi to share the list of active QA team members with Thrilok 
 - Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
+
+
+</details>
+---
+<details>
+<summary> Meeting – 04/10/2026 </summary>
+
+## Date & Time
+- 04/10/2026 | 11:30 AM PST
+
+## Meeting Lead
+- Sharanya, Pallavi
+
+## Attendees
+- Thrilok Gopidinne  
+- Aravind Chittiprolu
+
+## Topics Discussed
+
+- Discussed assigning QA resources for each issue on the 1.0 MVP page.
+- Issue Synthetic testing for Contact us page flow #67 has been assigned to Aravind
+
+## Action Items
+- Pallavi to share the list of active QA team members with Thrilok 
+- Upon approval, QA resources will be assigned to each task on the 1.0 MVP page.
+
+
+</details>
+---
+<details>
+<summary> Meeting - 05/22/2026 </summary>
+
+## Date & Time
+22 May 2026
+
+## Meeting Lead
+Maurvika Jadhav
+
+## Attendees
+- Vasu Dev Akula
+- Yamini Yukta
+
+## Topics Discussed
+
+- Vasu Dev Akula required assistance regarding the “Forgot Password” page task assigned to him. He needed support and clarification from the Developer Lead to proceed further with the task. Although he had previously reached out to the Developer Lead, no response had been received at the time of discussion. A follow-up attempt was also made from my end; however, a response is still pending.
+- Yamini Yukta required assistance with the assignment process for her “Onboarding and Training” issue. Guidance and support were provided to ensure the issue was successfully assigned and tracked appropriately.
+
+## Action Items
+
+- Follow up with the Developer Lead regarding the pending support request for the “Forgot Password” page task.
+- Continue providing assistance related to onboarding and issue assignment whenever required.
 
 
 </details>
