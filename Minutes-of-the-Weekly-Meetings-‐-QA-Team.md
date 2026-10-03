@@ -57,10 +57,9 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 - Vasu: Coordinate with Development to resolve the defect and complete the task.
 - Rohith: Continue automation testing after completing manual testing.
 
+
 </details> 
-
 ---
-
 <detail>
 <summary>Meeting - 09/11/2026</summary>
 
@@ -96,11 +95,8 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 
 </details>
-
 ---
-
 <detail>
-
 <summary>Meeting - 08/28/2026</summary>
 
 ## Date & Time
@@ -184,7 +180,6 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 
 </details>
-
 ---
 <detail>
 <summary>Meeting - 07/17/2026</summary>
@@ -229,7 +224,6 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 
 </details>
-
 ---
 <detail>
 <summary>Meeting - 07/17/2026</summary>
@@ -256,7 +250,6 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 
 
 </details>
-
 ---
 <detail>
 <summary>Meeting - 07/10/2026</summary>
@@ -288,8 +281,8 @@ Vasu is coordinating with the Development team to resolve the defect and complet
 - Vasu to coordinate with the development team to resolve the UI alignment issue for task #50.
 - Namrata to complete task #47 by Monday EOD.
 
-</details>
 
+</details>
 ---
 <detail>
 <summary>Meeting - 05/22/2026</summary>
@@ -313,6 +306,7 @@ Maurvika Jadhav
 
 - Follow up with the Developer Lead regarding the pending support request for the “Forgot Password” page task.
 - Continue providing assistance related to onboarding and issue assignment whenever required.
+
 
 </details>
 ---
