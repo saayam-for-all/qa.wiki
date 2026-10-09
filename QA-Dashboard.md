@@ -7,12 +7,15 @@
 | Issue ID | Module | Functionality | Manual Owner | Manual Status | Automation Owner | Automation Status | ⚙️ Auto Tested On% | ETA |
 |---:|---|---|---|---|---|---|---:|---|
 | [#24](https://github.com/saayam-for-all/ba/issues/24)| Request Details | Emergency Contact | Nirupama Vadapalli|Completed | Nirupama Vadapalli| Not Started | 0% | TBD |
-| [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | Sanvitha Reddy | Not Started | Sanvitha Reddy | Not Started | 0% | TBD |
-| [#28](https://github.com/saayam-for-all/ba/issues/28)| Create Help Request | Food and Essentials | Sriharsha Kotamarthi | Not Started | Sriharsha Kotamarthi | Not Started | 0% | TBD |
-| [#29](https://github.com/saayam-for-all/ba/issues/29) | Create Help Request | Healthcare & Wellbeing | Rosrathphimean | Not Started | Rosrathphimean | Not Started | 0% | TBD |
+| [#25](https://github.com/saayam-for-all/ba/issues/25)| Request Details | More Information | Sriharsha Kotamarthi | Completed | Sriharsha Kotamarthi | In Progress | 0% | TBD |
+| [#28](https://github.com/saayam-for-all/ba/issues/28)| Create Help Request | Food and Essentials | Sriharsha Kotamarthi | Completed | Sriharsha Kotamarthi | In progress | 0% | TBD |
+| [#29](https://github.com/saayam-for-all/ba/issues/29) | Create Help Request | Healthcare & Wellbeing | Shubham | In Progress | Shubham | Not Started | 0% | TBD |
 | [#32](https://github.com/saayam-for-all/ba/issues/32) | Become a Volunteer | Step 3: Skills | Gowtham Prasath | In Progress | Gowtham Prasath | Not Started | 0% | TBD |
+| [#39](https://github.com/saayam-for-all/ba/issues/39) | Notifications | Notifications -> All Notifications| Ritika Munibabu | In Progress | Ritika Munibabu | Not Started | 0% | TBD |
+| [#44](https://github.com/saayam-for-all/ba/issues/44) |Profile | Profile Photo Page| Kamlesh | Completed | Kamlesh | In progress | 0% | TBD |
 | [#48](https://github.com/saayam-for-all/ba/issues/48) | Profile | Change Password Page | Ritika Munibabu | Completed | Ritika Munibabu | Not Started | 0% | TBD |
 | [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | Vasu dev Akula | In Progress |Vasu dev Akula | Not Started | 0% | TBD |
+| [#53](https://github.com/saayam-for-all/ba/issues/53) | Profile | Sign Off Page | Pragna Dalta | In Progress |VPragna Dalta | Not Started | 0% | TBD |
 | [#54](https://github.com/saayam-for-all/ba/issues/54) | Home | Log In Page | Sriharsha Kotamarthi | Completed |Sriharsha Kotamarthi | Not Started | 0% | TBD |
 | [#55](https://github.com/saayam-for-all/ba/issues/55) | Home | Sign-Up Page | | Not Started |  | Not Started | 0% | TBD |
 | [#56](https://github.com/saayam-for-all/ba/issues/56) | Home | Forget Password Page | Sriharsha Kotamarthi | Not Started | Sriharsha Kotamarthi | Not Started | 0% | TBD |
