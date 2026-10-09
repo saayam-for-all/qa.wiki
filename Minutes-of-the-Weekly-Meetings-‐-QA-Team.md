@@ -27,6 +27,40 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary>Meeting - 10/09/2026</summary>
+
+## Date & Time
+09 Oct 2026
+
+## Meeting Lead
+- Pallavi Sonawane
+- Nirupama 
+- Alisha Rawat
+
+## Attendees
+- Rohith Ankalla
+- Vyshnavi Kothakota
+- Uzair Mukadam
+
+## Topics Discussed
+
+- Emergency Contact Button – Issue #111: Rohith provided an update on manual testing. He has been facing an issue while creating a service request. Following recent API updates, he was asked to recheck the issue and share an updated video by the end of the day. He has not yet received confirmation from the BA lead regarding the status of the issue. The team advised him to follow up with the BA lead and, if no response is received, escalate the matter to the Project Manager. It was also clarified that automation testing will begin only after manual testing is completed successfully.
+- Google Login Integration - Issue #67: Vyshnavi completed manual testing for the Google login integration and shared the test results and screenshots. She reported some inconsistencies and unclear expected behaviors in the Business Requirements Document (BRD). The team clarified that testing for this issue should focus on Google login, including positive and negative test scenarios, without entering email IDs and passwords directly into the login form. Vyshnavi was asked to share the test cases and supporting evidence with Nirupama for review. Nirupama will review the findings and determine whether defects need to be raised before proceeding with automation.
+- Integration with Facebook - Issue #68: Vyshnavi reported that she did not continue testing this issue because the project team had indicated that Vasu would be handling it. She will coordinate with the relevant team members as needed to avoid duplication of work.
+- QA Guidelines, Task Allocation & Team Coordination: Nirupama emphasized completing manual testing successfully before starting automation and documenting missing test cases. The team discussed assigning QA tasks to volunteers, creating feature-specific tracking issues, conducting Monday availability polls, recording attendance, and sending reminders for QA meeting from Wednesday through Friday. Members must share progress and availability in the common group, while inactive volunteers will be followed up with and escalated to HR and Jeevan if necessary.
+
+
+## Action Items
+
+- Rohith: Recheck Issue #111 following the API updates, record and share an updated video, and follow up with the BA lead. Escalate to the Project Manager if clarification is not received.
+- Vyshnavi: Share the test cases, results, and screenshots for Issue #67 with Nirupama for review. Document any missing test scenarios and await clarification before proceeding with automation.
+- Nirupama: Review Vyshnavi's findings for Issue #67 and determine whether defects need to be raised.
+- Pallavi and Alisha: Assign volunteers to feature-specific QA issues, onboard new members, conduct weekly availability polls and attendance tracking, ensure progress updates and advance absence notifications in the common group, and follow up on inactive members, escalating repeated non-participation to HR and Jeevan.
+
+
+</details>
+---
+<details>
 <summary>Meeting - 10/02/2026</summary>
 
 ## Date & Time
