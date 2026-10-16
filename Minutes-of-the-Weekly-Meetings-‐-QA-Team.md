@@ -34,7 +34,6 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 16 Oct 2026
 
 ## Meeting Lead
-- Pallavi Sonawane
 - Nirupama 
 - Alisha Rawat
 
@@ -45,18 +44,21 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ## Topics Discussed
 
-- Emergency Contact Button – Issue #111: Rohith provided an update on manual testing. He has been facing an issue while creating a service request. Following recent API updates, he was asked to recheck the issue and share an updated video by the end of the day. He has not yet received confirmation from the BA lead regarding the status of the issue. The team advised him to follow up with the BA lead and, if no response is received, escalate the matter to the Project Manager. It was also clarified that automation testing will begin only after manual testing is completed successfully.
-- Google Login Integration - Issue #67: Vyshnavi completed manual testing for the Google login integration and shared the test results and screenshots. She reported some inconsistencies and unclear expected behaviors in the Business Requirements Document (BRD). The team clarified that testing for this issue should focus on Google login, including positive and negative test scenarios, without entering email IDs and passwords directly into the login form. Vyshnavi was asked to share the test cases and supporting evidence with Nirupama for review. Nirupama will review the findings and determine whether defects need to be raised before proceeding with automation.
-- Integration with Facebook - Issue #68: Vyshnavi reported that she did not continue testing this issue because the project team had indicated that Vasu would be handling it. She will coordinate with the relevant team members as needed to avoid duplication of work.
-- QA Guidelines, Task Allocation & Team Coordination: Nirupama emphasized completing manual testing successfully before starting automation and documenting missing test cases. The team discussed assigning QA tasks to volunteers, creating feature-specific tracking issues, conducting Monday availability polls, recording attendance, and sending reminders for QA meeting from Wednesday through Friday. Members must share progress and availability in the common group, while inactive volunteers will be followed up with and escalated to HR and Jeevan if necessary.
+- Emergency Contact Button – Issue #111: Rohith reported that he was unable to create a help request on the website, including when testing across multiple devices. Vyshnavi confirmed that the feature was working on Netlify. Alisha will inform Rohith to clear his cookies, restart his system, and try again. Rohith was also asked to complete Issue #111 by Monday and report the outcome to Nirupama.
+- Create Help Request (Housing support) - Issue #65: Uzair reported that progress on Issue #65 was delayed because the previous team member responsible for the database work had left. He was asked to follow up with the relevant team lead to identify the current person responsible and keep Alisha updated on the issue's status and any testing blockers.
+- Google Login Integration - Issue #67: Vyshnavi confirmed that manual testing was completed and the test cases were awaiting review and feedback from Nirupama. She was asked to follow the standard QA test case format and ensure that the required screenshots and test documents were uploaded to the relevant issue.
+- Become a Volunteer - Issue #32: Vyshnavi reported that Issue #32 was still in progress due to technical difficulties. She was asked to contact Nirupama for assistance and notify Alisha once the issue was completed so another task could be assigned.
+- QA Tracking, Documentation & Team Coordination: Nirupama asked Alisha to update the GitHub report tracking sheet with the latest issue statuses and review the QA dashboard. The team discussed assessing the number of active QA members, identifying the need for additional volunteers, and creating a QA wiki page documenting the testing process, test case format, and screenshot requirements. The importance of following the standard bug-reporting process was also emphasized.
+- BA Coordination & Pending Issues: The team discussed maintaining a document listing the BAs responsible for ongoing issues to make communication and follow-ups easier. Alisha will contact the BA lead, Onam, to obtain the list of active BAs working on the remaining issues. Blocked issues and pending updates, including Kalpana's message, will be shared with Nirupama for guidance.
 
 
 ## Action Items
 
-- Rohith: Recheck Issue #111 following the API updates, record and share an updated video, and follow up with the BA lead. Escalate to the Project Manager if clarification is not received.
-- Vyshnavi: Share the test cases, results, and screenshots for Issue #67 with Nirupama for review. Document any missing test scenarios and await clarification before proceeding with automation.
+- Rohith: Troubleshoot the help request functionality by clearing cookies and restarting his system, report the outcome to Nirupama, and complete Issue #111 by Monday.
+- Vyshnavi: Contact Nirupama regarding the technical difficulties with Issue #32. Upload the test case documents for Issues #32 and #67 with the required screenshots, follow the QA wiki guidelines, report any defects found during testing, and notify Alisha when Issue #32 is completed.
+- Uzair: Follow up with the relevant team lead to identify who is currently handling the database work for Issue #65 and keep Alisha updated on progress and testing blockers.
 - Nirupama: Review Vyshnavi's findings for Issue #67 and determine whether defects need to be raised.
-- Pallavi and Alisha: Assign volunteers to feature-specific QA issues, onboard new members, conduct weekly availability polls and attendance tracking, ensure progress updates and advance absence notifications in the common group, and follow up on inactive members, escalating repeated non-participation to HR and Jeevan.
+- Alisha: Update the GitHub tracking sheet and QA dashboard, review pending issues, and assess the need for additional QA members. Inform Rohith about the Netlify update and troubleshooting steps. Create a QA process wiki page and maintain a document listing the BAs responsible for ongoing issues. Forward Kalpana's message regarding blocked issues to Nirupama.
 
 
 </details>
