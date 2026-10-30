@@ -45,9 +45,9 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 - Issue Adding emergency contact button next to Create help request and Become a Volunteer button on dashboard page#111: Rohith has completed QA testing for Issue #111 and is currently following up with the BA for further updates.
 - Rohith is currently working on QA testing for Issue Home -> Sign-Up Page #55
 - QA Team Coordination:
-* Discussed the active QA volunteer list with Nirupama.
-* Announced Rohith as the new QA Lead.
-* Discussed following up with QA volunteers who have not been regularly attending team meetings to understand their availability and participation.
+Discussed the active QA volunteer list with Nirupama.
+Announced Rohith as the new QA Lead.
+Discussed following up with QA volunteers who have not been regularly attending team meetings to understand their availability and participation.
 
 
 
