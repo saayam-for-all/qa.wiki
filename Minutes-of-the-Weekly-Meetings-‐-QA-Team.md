@@ -28,6 +28,38 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary>Meeting - 10/30/2026</summary>
+
+## Date & Time
+30 Oct 2026
+
+## Meeting Lead
+- Nirupama 
+- Pallavi Sonawane
+
+## Attendees
+- Rohith Ankalla
+
+## Topics Discussed
+
+- Issue Adding emergency contact button next to Create help request and Become a Volunteer button on dashboard page#111: Rohith has completed QA testing for Issue #111 and is currently following up with the BA for further updates.
+- Rohith is currently working on QA testing for Issue Home -> Sign-Up Page #55
+- QA Team Coordination:
+* Discussed the active QA volunteer list with Nirupama.
+* Announced Rohith as the new QA Lead.
+* Discussed following up with QA volunteers who have not been regularly attending team meetings to understand their availability and participation.
+
+
+
+## Action Items
+
+- Rohith: Follow up with the BA regarding the updates for Issue #111. Continue QA testing for Issue #55.
+- Pallavi: Follow up with inactive QA volunteers to confirm their availability and continued participation.
+
+
+</details>
+---
+<details>
 <summary>Meeting - 10/16/2026</summary>
 
 ## Date & Time
