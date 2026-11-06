@@ -25,7 +25,40 @@ Topics Discussed: Reviewed the project tracker, updated outstanding issues, and 
 
 Action Items: [List of action items with assigned owners and deadlines, if applicable]
 
+---
+<details>
+<summary>Meeting - 11/06/2026</summary>
 
+## Date & Time
+6 Nov 2026
+
+## Meeting Lead 
+- Pallavi Sonawane
+- Alisha Rawat
+
+## Attendees
+- Uzair Mukadam
+- Vyshnavi Kothakota
+
+## Topics Discussed
+
+- Storage API --> Issue #65: Uzair provided an update that the storage API is functional on the backend but is yet to be integrated with the frontend. Kalpana is coordinating the work, while Yashwanth is handling the implementation. Uzair will follow up with Kalpana for an estimated completion timeline. The blocker will be discussed with the backend team if it remains unresolved.
+- QA Task Updates –-> Issues #32, #39, #67 & #71: Vaishnavi shared updates on her assigned issues. Issue #71 is currently in progress, while Issue #32 requires retesting. For Issues #39 and #67, testing has been completed, but confirmation from the BA team is pending regarding the identified issues and required development-team feedback.
+- QA Volunteer Recruitment: Pallavi and Alisha discussed onboarding additional QA volunteers. They agreed to use a shared Google Sheet to track outreach, responses, and avoid contacting the same candidates multiple times.
+- Meeting Schedule & Coordination: The team discussed changing the meeting schedule to accommodate Nirupama's availability. A poll will be shared to finalize a suitable time.
+
+
+
+## Action Items
+
+- Uzair: Follow up with Kalpana regarding the ETA for Issue #65 and update Pallavi and Alisha.
+- Vaishnavi: Retest Issue #32 and update the results.
+- Alisha: Update the PM report for Issue #39, coordinate outreach to potential QA volunteers using the shared Google Sheet, and follow up with members who have not provided updates.
+- Pallavi: Follow up with the backend team regarding Issue #65, circulate a meeting-schedule poll, and resolve the GitHub access concern with the relevant team members.
+- Alisha & Pallavi: Coordinate QA volunteer recruitment and maintain the shared outreach tracker.
+
+
+</details>
 ---
 <details>
 <summary>Meeting - 10/30/2026</summary>
