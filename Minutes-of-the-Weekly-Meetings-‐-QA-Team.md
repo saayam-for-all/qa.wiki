@@ -27,6 +27,42 @@ Action Items: [List of action items with assigned owners and deadlines, if appli
 
 ---
 <details>
+<summary>Meeting - 11/14/2026</summary>
+
+## Date & Time
+13 Nov 2026
+
+## Meeting Lead 
+- Pallavi Sonawane
+- Alisha Rawat
+
+## Attendees
+- Kamleshwarar
+- Vyshnavi Kothakota
+
+## Topics Discussed
+
+- Help Request Notifications --> BA Issue #41: Pallavi assigned the issue to Kamleshwarar, who will begin working on it and provide an update by next week. Alisha will inform the BA team about the assignment and share the expected timeline.
+- Step 3: Skills --> BA Issue #32: Vyshnavi confirmed that manual testing is complete and the identified bug has been fixed by the development team. One test case is still pending confirmation from the Project Manager. Pallavi approved proceeding with automation testing, and Kamleshwarar agreed to provide technical guidance regarding code pulling and branch details.
+- All Notifications --> BA Issue #39: Vyshnavi is awaiting feedback from the BA team regarding the previously reported issues. Rashmi has recently shared an update on the issue page, and Vyshnavi will respond to her and follow up for further clarification.
+- More Information --> BA Issue #25: Pallavi assigned Issue #25 to Vyshnavi for testing. Shriharsha (previous QA volunteer) had previously completed testing, with some test cases failing. Vyshnavi will review the issue, raise defects if required, and provide an update by next Thursday or Friday.
+- Update Volunteer's Location --> BA Issue #71: Vyshnavi reported that testing cannot proceed because the required code/API changes have not yet been deployed. She will coordinate with Nirupama to confirm the deployment status.
+- Profile Photo Page --> BA Issue #44: Kamleshwarar confirmed that manual testing and automation testing are complete. Testing was performed across three browsers, with all 11 automation test cases passing.
+- GitHub Access: Kamleshwarar will check whether he has the required GitHub pull request access for Issue #41. Pallavi will follow up if access is still unavailable.
+
+
+
+## Action Items
+
+- Alisha: Update the BA team regarding the assignment of Issue #41 and share the expected completion timeline. Ensure the QA dashboard is updated.
+- Kamleshwarar: Start working on Issue #41, verify GitHub pull request access, and assist Vyshnavi with automation for Issue #32.
+- Vyshnavi: Follow up with the BA team on Issue #39, test Issue #25 and raise defects if needed, check the deployment status of Issue #71 with Nirupama, and begin automation for Issue #32.
+- Pallavi: Follow up on Kamleshwarar's GitHub access if required and connect Vyshnavi with the BA team for Issue #25 if needed.
+
+
+</details>
+---
+<details>
 <summary>Meeting - 11/06/2026</summary>
 
 ## Date & Time
