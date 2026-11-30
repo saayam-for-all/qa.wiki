@@ -6,7 +6,7 @@
 
 | Issue ID | Module | Functionality | Manual Owner | Manual Status | Automation Owner | Automation Status | ⚙️ Auto Tested On% | ETA |
 |---:|---|---|---|---|---|---|---:|---|
-| [#94](https://github.com/saayam-for-all/qa/issues/94)| Request Details | Emergency Contact | Saksham|Completed | Saksham| Not Started | 0% | TBD |
+| [#94](https://github.com/saayam-for-all/qa/issues/94)| Request Details | Emergency Contact | Saksham|Completed | Saksham| In Progress | 90% | TBD |
 | [#95](https://github.com/saayam-for-all/qa/issues/95)| Request Details | More Information | Sriharsha Kotamarthi | Completed | Not Assigned | Not Started | 0% | TBD |
 | [#96](https://github.com/saayam-for-all/qa/issues/96)| Create Help Request | Food and Essentials | Hariom | Completed | Hariom | Not Started | 0% | TBD |
 | [#97](https://github.com/saayam-for-all/qa/issues/97) | Create Help Request | Healthcare & Wellbeing | Hariom | In Progress | Hariom | Not Started | 0% | TBD |
@@ -24,6 +24,6 @@
 | [#107](https://github.com/saayam-for-all/qa/issues/107) | Integration with Facebook | Login Page \| Signup | Adarsh | Completed | Adarsh | Not Started | 90% | TBD |
 | [#108](https://github.com/saayam-for-all/qa/issues/108) | Integration with LinkedIn | Login Page \| Signup | Ready for production | Completed | | In Progress | 90% | TBD |
 | [#109](https://github.com/saayam-for-all/qa/issues/109)| Volunteer Location | Update Volunteer's location by calling thread and using Geo Spatial API | Vyshnavi Kothakota | Completed | Vyshnavi Kothakota | Not Started | 0% | TBD |
-| [#110](https://github.com/saayam-for-all/qa/issues/110) | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button | Rohith | In progress | Rohith | Not Started | 0% | TBD |
+| [#110](https://github.com/saayam-for-all/qa/issues/110) | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button | Rohith | In progress | Rohith | In Progress | 90% | TBD |
 | [#113](https://github.com/saayam-for-all/qa/issues/113) | Integration with Google | Login Page \| Signup | Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | In Progress | 90% | TBD |
 | [#114](https://github.com/saayam-for-all/qa/issues/114) | Admin Dashboards | Steward Dashboard | | In progress |  | Not Started | 0% | TBD |
