@@ -16,7 +16,7 @@
 | [#101](https://github.com/saayam-for-all/qa/issues/101) | Profile | Change Password Page | Isan | Completed | Isan | In Progress | 90% | TBD |
 | [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | Vasu dev Akula | In Progress |Vasu dev Akula | In Progress | 90% | TBD |
 | [#53](https://github.com/saayam-for-all/ba/issues/53) | Profile | Sign Off Page | Ready for production | Completed | | In progress | 90% | TBD |
-| [#102](https://github.com/saayam-for-all/qa/issues/102) | Home | Log In Page | Ready for production | Completed | | In Progress |
+| [#102](https://github.com/saayam-for-all/qa/issues/102) | Home | Log In Page | Ready for production | Completed | | In Progress | 90% |
 | [#103](https://github.com/saayam-for-all/qa/issues/103) | Home | Sign-Up Page | Rohith | Completed | Rohith | Not Started | 0% | TBD |
 | [#104](https://github.com/saayam-for-all/qa/issues/104) | Home | Forget Password Page | Hiren | Ready for production | Hiren | In progress |90% | TBD |
 | [#105](https://github.com/saayam-for-all/qa/issues/105)| Bread-Crumbs UI | Bread-Crumbs UI |Lavisha Chhatwani | In progress | Lavisha Chhatwani | Not Started | 0% | TBD |
