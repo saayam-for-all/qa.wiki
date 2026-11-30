@@ -18,7 +18,7 @@
 | [#53](https://github.com/saayam-for-all/ba/issues/53) | Profile | Sign Off Page | Ready for production | Completed | | In progress | 90% | TBD |
 | [#102](https://github.com/saayam-for-all/qa/issues/102) | Home | Log In Page | Ready for production | Completed | | In Progress |
 | [#103](https://github.com/saayam-for-all/qa/issues/103) | Home | Sign-Up Page | Rohith | Completed | Rohith | Not Started | 0% | TBD |
-| [#104](https://github.com/saayam-for-all/qa/issues/104) | Home | Forget Password Page | Hiren | Ready for production | Hiren | In progress |0% | TBD |
+| [#104](https://github.com/saayam-for-all/qa/issues/104) | Home | Forget Password Page | Hiren | Ready for production | Hiren | In progress |90% | TBD |
 | [#105](https://github.com/saayam-for-all/qa/issues/105)| Bread-Crumbs UI | Bread-Crumbs UI |Lavisha Chhatwani | In progress | Lavisha Chhatwani | Not Started | 0% | TBD |
 | [#106](https://github.com/saayam-for-all/qa/issues/106) | Create Help Request | Housing Support | Uzair Mukadam | In progress | Uzair Mukadam | Not Started | 0% | TBD |
 | [#107](https://github.com/saayam-for-all/qa/issues/107) | Integration with Facebook | Login Page \| Signup | Adarsh | Completed | Adarsh | Not Started | 90% | TBD |
