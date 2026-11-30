@@ -12,10 +12,10 @@
 | [#97](https://github.com/saayam-for-all/qa/issues/97) | Create Help Request | Healthcare & Wellbeing | Hariom | In Progress | Hariom | Not Started | 0% | TBD |
 | [#98](https://github.com/saayam-for-all/qa/issues/98) | Become a Volunteer | Step 3: Skills | Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | Not Started | 0% | TBD |
 | [#99](https://github.com/saayam-for-all/qa/issues/99) | Notifications | Notifications -> All Notifications| Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | Not Started | 0% | TBD |
-| [#100](https://github.com/saayam-for-all/qa/issues/100) |Profile | Profile Photo Page| Kamlesh | Completed | Kamlesh | In progress | 0% | TBD |
-| [#101](https://github.com/saayam-for-all/qa/issues/101) | Profile | Change Password Page | Isan | Completed | Isan | Not Started | 0% | TBD |
-| [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | Vasu dev Akula | In Progress |Vasu dev Akula | Not Started | 0% | TBD |
-| [#53](https://github.com/saayam-for-all/ba/issues/53) | Profile | Sign Off Page | Ready for production | Completed | | In progress |
+| [#100](https://github.com/saayam-for-all/qa/issues/100) |Profile | Profile Photo Page| Kamlesh | Completed | Kamlesh | In progress | 90% | TBD |
+| [#101](https://github.com/saayam-for-all/qa/issues/101) | Profile | Change Password Page | Isan | Completed | Isan | In Progress | 90% | TBD |
+| [#50](https://github.com/saayam-for-all/ba/issues/50) | Profile | Skills Page | Vasu dev Akula | In Progress |Vasu dev Akula | In Progress | 90% | TBD |
+| [#53](https://github.com/saayam-for-all/ba/issues/53) | Profile | Sign Off Page | Ready for production | Completed | | In progress | 90% | TBD |
 | [#102](https://github.com/saayam-for-all/qa/issues/102) | Home | Log In Page | Ready for production | Completed | | In Progress |
 | [#103](https://github.com/saayam-for-all/qa/issues/103) | Home | Sign-Up Page | Rohith | Completed | Rohith | Not Started | 0% | TBD |
 | [#104](https://github.com/saayam-for-all/qa/issues/104) | Home | Forget Password Page | Hiren | Ready for production | Hiren | In progress |0% | TBD |
