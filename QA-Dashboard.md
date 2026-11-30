@@ -8,8 +8,8 @@
 |---:|---|---|---|---|---|---|---:|---|
 | [#94](https://github.com/saayam-for-all/qa/issues/94)| Request Details | Emergency Contact | Saksham|Completed | Saksham| In Progress | 90% | TBD |
 | [#95](https://github.com/saayam-for-all/qa/issues/95)| Request Details | More Information | Sriharsha Kotamarthi | Completed | Not Assigned | Not Started | 0% | TBD |
-| [#96](https://github.com/saayam-for-all/qa/issues/96)| Create Help Request | Food and Essentials | Hariom | Completed | Hariom | Not Started | 23% | TBD |
-| [#97](https://github.com/saayam-for-all/qa/issues/97) | Create Help Request | Healthcare & Wellbeing | Hariom | In Progress | Hariom | Not Started | 23% | TBD |
+| [#96](https://github.com/saayam-for-all/qa/issues/96)| Create Help Request | Food and Essentials | Hariom | Completed | Hariom | In Progress | 23% | TBD |
+| [#97](https://github.com/saayam-for-all/qa/issues/97) | Create Help Request | Healthcare & Wellbeing | Hariom | In Progress | Hariom | In Progress | 23% | TBD |
 | [#98](https://github.com/saayam-for-all/qa/issues/98) | Become a Volunteer | Step 3: Skills | Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | Not Started | 0% | TBD |
 | [#99](https://github.com/saayam-for-all/qa/issues/99) | Notifications | Notifications -> All Notifications| Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | Not Started | 0% | TBD |
 | [#100](https://github.com/saayam-for-all/qa/issues/100) |Profile | Profile Photo Page| Kamlesh | Completed | Kamlesh | In progress | 90% | TBD |
