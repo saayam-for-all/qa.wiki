@@ -21,9 +21,9 @@
 | [#104](https://github.com/saayam-for-all/qa/issues/104) | Home | Forget Password Page | Hiren | Ready for production | Hiren | In progress |0% | TBD |
 | [#105](https://github.com/saayam-for-all/qa/issues/105)| Bread-Crumbs UI | Bread-Crumbs UI |Lavisha Chhatwani | In progress | Lavisha Chhatwani | Not Started | 0% | TBD |
 | [#106](https://github.com/saayam-for-all/qa/issues/106) | Create Help Request | Housing Support | Uzair Mukadam | In progress | Uzair Mukadam | Not Started | 0% | TBD |
-| [#107](https://github.com/saayam-for-all/qa/issues/107) | Integration with Facebook | Login Page \| Signup | Adarsh | Completed | Adarsh | Not Started | 0% | TBD |
-| [#108](https://github.com/saayam-for-all/qa/issues/108) | Integration with LinkedIn | Login Page \| Signup | Ready for production | Completed | | In Progress |
+| [#107](https://github.com/saayam-for-all/qa/issues/107) | Integration with Facebook | Login Page \| Signup | Adarsh | Completed | Adarsh | Not Started | 90% | TBD |
+| [#108](https://github.com/saayam-for-all/qa/issues/108) | Integration with LinkedIn | Login Page \| Signup | Ready for production | Completed | | In Progress | 90% | TBD |
 | [#109](https://github.com/saayam-for-all/qa/issues/109)| Volunteer Location | Update Volunteer's location by calling thread and using Geo Spatial API | Vyshnavi Kothakota | Completed | Vyshnavi Kothakota | Not Started | 0% | TBD |
 | [#110](https://github.com/saayam-for-all/qa/issues/110) | Dashboards | Beneficiary Dashboard >> Add a Emergency Contact Button | Rohith | In progress | Rohith | Not Started | 0% | TBD |
-| [#113](https://github.com/saayam-for-all/qa/issues/113) | Integration with Google | Login Page \| Signup | Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | Not Started | 0% | TBD |
+| [#113](https://github.com/saayam-for-all/qa/issues/113) | Integration with Google | Login Page \| Signup | Vyshnavi Kothakota | In Progress | Vyshnavi Kothakota | In Progress | 90% | TBD |
 | [#114](https://github.com/saayam-for-all/qa/issues/114) | Admin Dashboards | Steward Dashboard | | In progress |  | Not Started | 0% | TBD |
